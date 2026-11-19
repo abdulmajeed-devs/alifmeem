@@ -1,27 +1,28 @@
 {
   "name": "alifmeem-namaz",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Namaz (prayer) timings for every city, town and village in Pakistan, on Cloudflare Workers + D1.",
+  "description": "Namaz (prayer) timings for every city in Pakistan. Node + Hono + SQLite, for a VPS.",
+  "engines": { "node": ">=22.13" },
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
+    "build": "node scripts/build.mjs",
+    "start": "node --env-file-if-exists=.env dist/server.mjs",
+    "dev": "node scripts/dev.mjs",
+    "db:build": "node scripts/build-db.mjs",
+    "refresh": "node --env-file-if-exists=.env dist/refresh.mjs",
     "typecheck": "tsc --noEmit",
-    "cf-typegen": "wrangler types",
-    "data:build": "node scripts/build-places.mjs",
-    "db:migrate:local": "wrangler d1 migrations apply alifmeem-db --local",
-    "db:migrate:remote": "wrangler d1 migrations apply alifmeem-db --remote",
-    "db:seed:local": "wrangler d1 execute alifmeem-db --local --file=data/places.sql",
-    "db:seed:remote": "wrangler d1 execute alifmeem-db --remote --file=data/places.sql",
     "verify": "node scripts/verify-engine.ts"
   },
   "dependencies": {
+    "@hono/node-server": "2.1.9",
     "adhan": "4.4.6",
-    "hono": "4.13.19"
+    "hono": "4.13.19",
+    "lru-cache": "11.5.3"
   },
   "devDependencies": {
-    "typescript": "5.9.3",
-    "wrangler": "4.164.0"
+    "@types/node": "26.6.6",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
   }
 }

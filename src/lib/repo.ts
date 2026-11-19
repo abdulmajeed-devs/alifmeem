@@ -1,15 +1,18 @@
-// D1 access: places, cached AlAdhan months, and the "which source wins" logic.
+// Data access (node:sqlite, synchronous) and the "which source wins" logic.
+import type { DatabaseSync } from 'node:sqlite';
 import { coreFromMonth, type AladhanMonth } from './aladhan.ts';
 import type { Conventions } from './config.ts';
-import { addDays, daysInMonth, ymKey, type YMD } from './date.ts';
+import { addDays, ymKey, type YMD } from './date.ts';
 import { buildDay, calculateCore, type Core, type Day } from './engine.ts';
 
 export type Place = {
   id: number; name: string; province: string; lat: number; lon: number;
-  population: number; feature: string; slug: string; tier: number;
+  population: number; elevation: number | null; feature: string;
+  is_city: number; rank: number | null; slug: string | null;
+  near_id: number | null; near_km: number | null; near_bearing: number | null;
 };
 
-const PLACE_COLS = 'id, name, province, lat, lon, population, feature, slug, tier';
+const COLS = 'id, name, province, lat, lon, population, elevation, feature, is_city, rank, slug, near_id, near_km, near_bearing';
 
 export const PROVINCE_NAMES: Record<string, string> = {
   punjab: 'Punjab',
@@ -21,87 +24,108 @@ export const PROVINCE_NAMES: Record<string, string> = {
   'azad-kashmir': 'Azad Kashmir',
 };
 
-export const getPlaceBySlug = (db: D1Database, slug: string) =>
-  db.prepare(`SELECT ${PLACE_COLS} FROM places WHERE slug = ?`).bind(slug).first<Place>();
+const rows = (r: unknown) => r as Place[];
+const row = (r: unknown) => (r as Place | undefined) ?? null;
 
-export const getPlaceById = (db: D1Database, id: number) =>
-  db.prepare(`SELECT ${PLACE_COLS} FROM places WHERE id = ?`).bind(id).first<Place>();
+export class Repo {
+  constructor(private db: DatabaseSync) {}
 
-export async function topPlaces(db: D1Database, province: string | null, limit: number) {
-  const sql = province
-    ? `SELECT ${PLACE_COLS} FROM places WHERE tier = 1 AND province = ? ORDER BY population DESC LIMIT ?`
-    : `SELECT ${PLACE_COLS} FROM places WHERE tier = 1 ORDER BY population DESC LIMIT ?`;
-  const stmt = province ? db.prepare(sql).bind(province, limit) : db.prepare(sql).bind(limit);
-  return (await stmt.all<Place>()).results;
-}
-
-/** Prefix search; big places first. Uses the (tier, search) index so each query reads few rows. */
-export async function searchPlaces(db: D1Database, q: string, limit = 10) {
-  const key = q.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').trim();
-  if (key.length < 2) return [];
-  const hi = key + '￿';
-  const sql = `SELECT ${PLACE_COLS} FROM places WHERE tier = ? AND search >= ? AND search < ? ORDER BY search LIMIT ?`;
-  const [a, b] = await db.batch<Place>([
-    db.prepare(sql).bind(1, key, hi, 50), // Tier A is small: take more, then rank by population
-    db.prepare(sql).bind(2, key, hi, limit),
-  ]);
-  const big = a.results.sort((x, y) => y.population - x.population);
-  return [...big, ...b.results].slice(0, limit);
-}
-
-/** Closest place to a coordinate (grows the search box until something is found). */
-export async function nearestPlace(db: D1Database, lat: number, lon: number) {
-  for (const box of [0.05, 0.2, 1]) {
-    const row = await db
-      .prepare(
-        `SELECT ${PLACE_COLS} FROM places
-         WHERE lat BETWEEN ?1 - ?3 AND ?1 + ?3 AND lon BETWEEN ?2 - ?3 AND ?2 + ?3
-         ORDER BY (lat - ?1) * (lat - ?1) + (lon - ?2) * (lon - ?2), tier, population DESC LIMIT 1`,
-      )
-      .bind(lat, lon, box)
-      .first<Place>();
-    if (row) return row;
+  cityBySlug(slug: string) {
+    return row(this.db.prepare(`SELECT ${COLS} FROM places WHERE is_city = 1 AND slug = ?`).get(slug));
   }
-  return null;
-}
 
-/** Per-request cache so a month view reads each AlAdhan row once. */
-export class TimesSource {
-  private months = new Map<string, Promise<AladhanMonth | null>>();
-  constructor(private db: D1Database, private conv: Conventions) {}
+  byId(id: number) {
+    return row(this.db.prepare(`SELECT ${COLS} FROM places WHERE id = ?`).get(id));
+  }
 
-  private month(placeId: number, ym: string) {
-    const key = `${placeId}:${ym}`;
-    let p = this.months.get(key);
-    if (!p) {
-      p = this.db
-        .prepare('SELECT data FROM aladhan_months WHERE place_id = ? AND ym = ?')
-        .bind(placeId, ym)
-        .first<{ data: string }>()
-        .then((r) => (r ? (JSON.parse(r.data) as AladhanMonth) : null));
-      this.months.set(key, p);
+  /** Cities ordered by importance (curated majors first). */
+  topCities(province: string | null, limit: number) {
+    return province
+      ? rows(this.db.prepare(`SELECT ${COLS} FROM places WHERE is_city = 1 AND province = ? ORDER BY rank LIMIT ?`).all(province, limit))
+      : rows(this.db.prepare(`SELECT ${COLS} FROM places WHERE is_city = 1 ORDER BY rank LIMIT ?`).all(limit));
+  }
+
+  /** All cities of a province, alphabetical (for the A–Z index). */
+  citiesAlphabetical(province: string) {
+    return rows(this.db.prepare(`SELECT ${COLS} FROM places WHERE is_city = 1 AND province = ? ORDER BY search`).all(province));
+  }
+
+  allCities() {
+    return rows(this.db.prepare(`SELECT ${COLS} FROM places WHERE is_city = 1 ORDER BY rank`).all());
+  }
+
+  /** Prefix search: cities first (by importance), then villages/towns. */
+  search(q: string, limit = 10): Place[] {
+    const key = q.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').trim();
+    if (key.length < 2) return [];
+    const hi = key + '￿';
+    const cities = rows(this.db.prepare(
+      `SELECT ${COLS} FROM places WHERE is_city = 1 AND search >= ? AND search < ? ORDER BY rank LIMIT ?`,
+    ).all(key, hi, limit));
+    if (cities.length >= limit) return cities;
+    const others = rows(this.db.prepare(
+      `SELECT ${COLS} FROM places WHERE is_city = 0 AND search >= ? AND search < ? ORDER BY search LIMIT ?`,
+    ).all(key, hi, limit - cities.length));
+    return [...cities, ...others];
+  }
+
+  /** Closest place of any kind to a coordinate. */
+  nearest(lat: number, lon: number, citiesOnly = false): Place | null {
+    for (const box of [0.03, 0.1, 0.4, 2]) {
+      const r = row(this.db.prepare(
+        `SELECT ${COLS} FROM places
+         WHERE lat BETWEEN ? AND ? AND lon BETWEEN ? AND ? ${citiesOnly ? 'AND is_city = 1' : ''}
+         ORDER BY (lat - ?) * (lat - ?) + (lon - ?) * (lon - ?) LIMIT 1`,
+      ).get(lat - box, lat + box, lon - box, lon + box, lat, lat, lon, lon));
+      if (r) return r;
     }
-    return p;
+    return null;
   }
 
-  /** AlAdhan for Tier A when cached, otherwise local calculation. */
-  async core(place: Place, date: YMD): Promise<{ core: Core; source: Day['source'] }> {
-    if (place.tier === 1) {
-      const m = await this.month(place.id, ymKey(date));
+  /** Cities nearest to a place (excluding itself), for "nearby" links. */
+  nearbyCities(p: Place, limit = 12): Place[] {
+    const box = 1.2;
+    return rows(this.db.prepare(
+      `SELECT ${COLS} FROM places WHERE is_city = 1 AND id != ?
+       AND lat BETWEEN ? AND ? AND lon BETWEEN ? AND ?
+       ORDER BY (lat - ?) * (lat - ?) + (lon - ?) * (lon - ?) LIMIT ?`,
+    ).all(p.id, p.lat - box, p.lat + box, p.lon - box, p.lon + box, p.lat, p.lat, p.lon, p.lon, limit));
+  }
+
+  aladhanMonth(placeId: number, ym: string): AladhanMonth | null {
+    const r = this.db.prepare('SELECT data FROM aladhan_months WHERE place_id = ? AND ym = ?').get(placeId, ym) as
+      | { data: string } | undefined;
+    return r ? (JSON.parse(r.data) as AladhanMonth) : null;
+  }
+}
+
+/** Per-request helper: AlAdhan for city pages when cached, otherwise local calculation. */
+export class TimesSource {
+  private months = new Map<string, AladhanMonth | null>();
+  constructor(private repo: Repo, private conv: Conventions) {}
+
+  core(place: Place, date: YMD): { core: Core; source: Day['source'] } {
+    if (place.is_city) {
+      const key = `${place.id}:${ymKey(date)}`;
+      if (!this.months.has(key)) this.months.set(key, this.repo.aladhanMonth(place.id, ymKey(date)));
+      const m = this.months.get(key);
       const core = m && coreFromMonth(m, date.d);
       if (core) return { core, source: 'aladhan' };
     }
     return { core: calculateCore(place.lat, place.lon, date), source: 'calculated' };
   }
 
-  async day(place: Place, date: YMD): Promise<Day> {
-    const [today, tomorrow] = await Promise.all([this.core(place, date), this.core(place, addDays(date, 1))]);
+  day(place: Place, date: YMD): Day {
+    const today = this.core(place, date);
+    const tomorrow = this.core(place, addDays(date, 1));
     return buildDay(today.core, tomorrow.core.fajr, this.conv, today.source);
   }
 
-  async monthDays(place: Place, y: number, m: number): Promise<{ date: YMD; day: Day }[]> {
-    const n = daysInMonth(y, m);
-    const dates = Array.from({ length: n }, (_, i) => ({ y, m, d: i + 1 }));
-    return Promise.all(dates.map(async (date) => ({ date, day: await this.day(place, date) })));
+  /** `count` consecutive days starting at `from`. */
+  days(place: Place, from: YMD, count: number): { date: YMD; day: Day }[] {
+    return Array.from({ length: count }, (_, i) => {
+      const date = addDays(from, i);
+      return { date, day: this.day(place, date) };
+    });
   }
 }

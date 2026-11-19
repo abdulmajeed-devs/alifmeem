@@ -14,8 +14,21 @@ const toMin = (s: string) => {
 
 async function fetchCalendar(lat: number, lon: number, y: number, m: number, school: 0 | 1) {
   const url = `${BASE}/calendar/${y}/${m}?latitude=${lat}&longitude=${lon}&method=1&school=${school}&timezonestring=Asia/Karachi`;
-  const res = await fetch(url, { headers: { 'User-Agent': 'alifmeem-namaz (Cloudflare Worker)' } });
-  if (!res.ok) throw new Error(`AlAdhan HTTP ${res.status}`);
+  // Retry busy responses (429/5xx) AND network errors (dropped connections, timeouts).
+  let res: Response | null = null;
+  let lastError = '';
+  for (let attempt = 0; attempt < 5; attempt++) {
+    try {
+      res = await fetch(url, { headers: { 'User-Agent': 'namaz-timings-pakistan/1.0' }, signal: AbortSignal.timeout(30_000) });
+      if (res.status !== 429 && res.status < 500) break;
+      lastError = `HTTP ${res.status}`;
+    } catch (err) {
+      res = null;
+      lastError = (err as Error).message;
+    }
+    await new Promise((r) => setTimeout(r, 3000 * 2 ** attempt)); // 3s, 6s, 12s, 24s, 48s
+  }
+  if (!res || !res.ok) throw new Error(`AlAdhan ${res ? `HTTP ${res.status}` : lastError}`);
   const body = (await res.json()) as { code: number; data: { timings: Record<string, string> }[] };
   if (body.code !== 200 || !Array.isArray(body.data)) throw new Error('AlAdhan bad payload');
   return body.data.map((d) => d.timings);

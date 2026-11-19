@@ -1,84 +1,119 @@
 # Namaz Timings Pakistan
 
-Prayer times for every city, town and village in Pakistan (~149,000 places), running entirely on Cloudflare.
+Daily prayer times for **854 city pages** in Pakistan, plus exact times for any of **~149,000 towns and villages** through search and "Use my location". It runs on Node.js with SQLite, for an Ubuntu VPS.
 
-## Stack (why each piece)
+## How it works
 
-| Piece | Cloudflare product | Why |
-|---|---|---|
-| Web server + API | **Workers** (Hono, server-rendered JSX) | One Worker serves pages and JSON; place pages are rendered on demand instead of building 149k static files |
-| CSS / client JS | **Workers Static Assets** (`public/`) | Served from the edge, no Worker CPU used |
-| Places + cached timetables | **D1** (`alifmeem-db`) | 149k places with prefix search and nearest-place lookup; AlAdhan monthly calendars for Tier A |
-| Timing updates | **Cron Trigger** every 30 min | Fills AlAdhan calendars for this month, and next month from the 20th, in small batches |
-| Speed | **Cache API** | Every page/API response is cached until the next midnight in Pakistan (PKT), then rebuilt for the new day |
+- **One template, every page.** The Node server (Hono) renders each page when it's requested. The result is cached in memory until **midnight Pakistan time**, then the date, title, times and 30-day timetable roll over automatically. No pages are pre-generated.
+- **City pages (854).**
+  - **Which places:** GeoNames places that have a population or are an administrative seat, plus notable towns from Wikidata (4+ Wikipedia articles).
+  - **Exclusions:** neighbourhoods inside big cities.
+  - **Order:** a curated list of the biggest cities comes first.
+- **Villages (~148k).** These have no page of their own. Search and "Use my location" open the nearest city page with `?near=<id>`, showing times for the exact village. Those views are `noindex` with the city as canonical, so Google sees no duplicate pages.
+- **Times.**
+  - **City pages:** AlAdhan API (Karachi method, Hanafi + Shafi'i Asr), fetched by `npm run refresh`.
+  - **Everything else, and fallback:** the same calculation done locally with the `adhan` library.
+  - **Derived times:** Sehri/Iftar, Tahajjud, Ishraq, Chasht and forbidden windows follow the conventions in `src/lib/config.ts`.
+- **Page content.**
+  - **Data-driven text** in `src/lib/content.ts`: location, daylight, nearest city comparison, Qibla, Jumu'ah, Ramadan and FAQ.
+  - **Optional articles:**
+    - `content/cities/<province>/<city>.md`
+    - `content/provinces/<province>.md`
 
-**Where times come from:**
-- **Tier A** (599 cities and district headquarters): AlAdhan API (Karachi method). Tribune and ProPakistani match it to the minute.
-- **Tier B** (148,724 towns and villages): calculated in the Worker with the `adhan` library, using the same settings. It agrees with AlAdhan within 0–2 minutes.
-- **Fallback:** if AlAdhan data for a Tier A city isn't fetched yet, that city falls back to the calculated times.
+## Project layout
 
-## Free vs paid Cloudflare plan
-
-The site is designed to work on the **Workers Free** plan:
-- **AlAdhan calls:** each cron run fetches 15 places × 2 calls. The free plan allows 50 subrequests per run.
-- **Database writes:** about 600 a month, far below D1's free quota.
-- **CPU time:** the free plan gives each request **10 ms**. Measured in Node on a dev machine, one day takes about 0.25 ms. A full month for a village takes about 6.6 ms warm, which is close to the limit before page rendering is added. Cold starts may exceed it. The edge cache absorbs repeat views.
-
-If you see CPU-limit errors, move to **Workers Paid ($5/month)**, which gives each request 30 s of CPU and 10,000 subrequests per run.
-
-## Timing settings (change without touching code)
-
-Edit `vars` in `wrangler.jsonc`, then run `npm run deploy`:
-
-| Variable | Default | Meaning |
-|---|---|---|
-| `MAGHRIB_OFFSET_MIN` | 0 | Minutes added to sunset for Maghrib/Iftar (Dawateislami uses about 2) |
-| `ISHRAQ_AFTER_SUNRISE_MIN` | 20 | When Ishraq begins |
-| `FORBIDDEN_AFTER_SUNRISE_MIN` | 15 | Forbidden window after sunrise |
-| `ZAWAL_BEFORE_DHUHR_MIN` | 5 | Zawal window before Dhuhr; Chasht ends here |
-| `FORBIDDEN_BEFORE_SUNSET_MIN` | 20 | Forbidden window before sunset |
-| `HIJRI_OFFSET_DAYS` | 0 | Shift the Umm al-Qura Hijri date (set -1 to follow Ruet-e-Hilal when it lags) |
-| `REFRESH_BATCH_PLACES` | 15 | AlAdhan places fetched per cron run (max 24 on the free plan) |
-| `REFRESH_NEXT_MONTH_FROM_DAY` | 20 | Day of the month from which next month is pre-fetched |
-
-`GET /api/status` shows the active settings and how many cities have AlAdhan data for each month.
+| Path | What |
+|---|---|
+| `src/server.tsx` | Node entry: static files and the app |
+| `src/app.tsx` | Routes, page cache, sitemap, robots.txt, JSON API |
+| `src/views.tsx` | Page templates: home, province (A–Z), city, 404 |
+| `src/lib/engine.ts` | Prayer-time engine |
+| `src/lib/content.ts` | Generated paragraphs and FAQ |
+| `src/lib/refresh.ts` | AlAdhan fetcher (`npm run refresh`) |
+| `scripts/build-db.mjs` | Builds `data/namaz.db` from GeoNames and Wikidata |
+| `db/schema.sql` | SQLite schema |
+| `public/` | CSS, JS, favicon |
 
 ## Local development
 
 ```bash
 npm install
-npm run data:build          # downloads GeoNames PK.zip, writes data/places.sql
-npm run db:migrate:local
-npm run db:seed:local       # ~30 s
-npm run dev                 # http://localhost:8787
-npm run verify              # engine vs AlAdhan + nafl formula check
+npm run db:build      # ~5 s: builds data/namaz.db (149k places, 854 cities)
+npm run build
+npm run refresh       # ~15-20 min first time: AlAdhan data for all cities
+npm run dev           # http://localhost:3000, rebuilds and restarts on change
 ```
 
-To run the cron locally, start `npx wrangler dev --test-scheduled` and open `http://localhost:8787/__scheduled?cron=*/30+*+*+*+*`.
+`npm run verify` checks the engine against AlAdhan. To test the midnight rollover, set `NOW_OVERRIDE=2026-11-19T19:01:00Z` in `.env`.
 
-## Deploy to Cloudflare (one time)
+## Settings (`.env`, see `.env.example`)
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `PORT` / `HOST` | 3000 / 127.0.0.1 | Where Node listens (nginx proxies to it) |
+| `SITE_URL` | http://localhost:3000 | Used for canonical URLs and the sitemap. **Set it to your domain** |
+| `MAGHRIB_OFFSET_MIN` | 0 | Minutes added to sunset for Maghrib/Iftar |
+| `ISHRAQ_AFTER_SUNRISE_MIN` | 20 | When Ishraq begins |
+| `FORBIDDEN_AFTER_SUNRISE_MIN` | 15 | Forbidden window after sunrise |
+| `ZAWAL_BEFORE_DHUHR_MIN` | 5 | Zawal window before Dhuhr; Chasht ends here |
+| `FORBIDDEN_BEFORE_SUNSET_MIN` | 20 | Forbidden window before sunset |
+| `HIJRI_OFFSET_DAYS` | 0 | Shift the Umm al-Qura date, e.g. -1 to follow Ruet-e-Hilal |
+| `RAMADAN_START` / `RAMADAN_EID` | (none) | First fast and Eid dates once Pakistan's Ruet-e-Hilal Committee announces them (e.g. `2027-02-09` / `2027-03-10`). Without them the Ramadan countdown uses the Umm al-Qura calendar (1 Ramadan 1448 = 8 Feb 2027). Ignored automatically after that Eid |
+| `REFRESH_NEXT_MONTH_FROM_DAY` | 20 | Day of the month from which next month is fetched |
+| `REFRESH_CONCURRENCY` | 2 | Parallel AlAdhan requests (keep low; more triggers 503 errors) |
+
+## Deploy on an Ubuntu VPS
 
 ```bash
-npx wrangler login
-npx wrangler d1 create alifmeem-db      # paste the database_id into wrangler.jsonc
-npm run db:migrate:remote
-npm run db:seed:remote
-npm run deploy
+# Node 22+ (node:sqlite is built in), nginx, certbot
+curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
+sudo apt install -y nodejs nginx certbot python3-certbot-nginx
+sudo useradd -m -s /bin/bash namaz && sudo -iu namaz
+git clone https://github.com/abdulmajeed-devs/alifmeem.git app && cd app
+npm ci && npm run db:build && npm run build && npm run refresh
+cp .env.example .env    # set SITE_URL=https://yourdomain.com
 ```
 
-Then, in the Cloudflare dashboard, add your domain under **Workers → alifmeem-namaz → Settings → Domains & Routes**. The edge cache only works on a custom domain, not on `*.workers.dev`.
+`/etc/systemd/system/namaz.service`:
 
-## API
+```ini
+[Unit]
+Description=Namaz Timings Pakistan
+After=network.target
 
-- `GET /api/search?q=lah`: places by name prefix (big cities first)
-- `GET /api/nearest?lat=31.52&lon=74.36`: closest place
-- `GET /api/times?place=punjab/lahore&date=2026-11-17`: one day; `place` can be a slug or GeoNames id
-- `GET /api/month?place=1172451&month=2026-11`: whole month
-- `GET /api/status`: settings and refresh progress
+[Service]
+User=namaz
+WorkingDirectory=/home/namaz/app
+ExecStart=/usr/bin/node --env-file-if-exists=.env dist/server.mjs
+Restart=always
+Environment=NODE_ENV=production
 
-## Attribution (required)
+[Install]
+WantedBy=multi-user.target
+```
+
+Daily AlAdhan refresh at 03:00 PKT: `namaz-refresh.service` with `ExecStart=/usr/bin/npm run refresh` and the same User/WorkingDirectory, plus `namaz-refresh.timer` with `OnCalendar=*-*-* 22:00:00 UTC` and `Persistent=true`.
+
+nginx site (then run `sudo certbot --nginx -d yourdomain.com`):
+
+```nginx
+server {
+  server_name yourdomain.com;
+  gzip on; gzip_types text/css application/javascript application/json application/xml;
+  location / { proxy_pass http://127.0.0.1:3000; proxy_set_header Host $host; proxy_set_header X-Forwarded-Proto $scheme; }
+}
+```
+
+Enable and start everything:
+
+```bash
+sudo systemctl enable --now namaz namaz-refresh.timer
+```
+
+To update: `git pull && npm ci && npm run build && sudo systemctl restart namaz`. Back up `data/namaz.db` nightly.
+
+## Attribution (required, shown in the footer)
 
 - Place data © [GeoNames](https://www.geonames.org/) (CC BY 4.0)
+- City notability from [Wikidata](https://www.wikidata.org/) (CC0)
 - Reference timings: [AlAdhan](https://aladhan.com/)
-
-Both are credited in the site footer.

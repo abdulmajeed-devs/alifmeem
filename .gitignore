@@ -7,3 +7,6 @@ worker-configuration.d.ts
 # Secrets — never commit
 githubdetails.txt
 *.token
+dist/
+data/namaz.db
+data/namaz.db-*
