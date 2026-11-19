@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+worker-configuration.d.ts
+
+# Secrets — never commit
+githubdetails.txt
+*.token
