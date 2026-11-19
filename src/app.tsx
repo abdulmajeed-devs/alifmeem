@@ -181,10 +181,12 @@ export function createApp(db: DatabaseSync) {
   app.get('/islamic-date', (c) => {
     const date = today();
     let conversion: Parameters<typeof IslamicDatePage>[0]['conv'] = null;
+    const dir = c.req.query('dir');
     const g = parseYmd(c.req.query('date'));
     const hd = Number(c.req.query('hd')), hm = Number(c.req.query('hm')), hy = Number(c.req.query('hy'));
-    if (g) conversion = { kind: 'g2h', from: g, to: hijri(g, conv.hijriOffsetDays) };
-    else if (hd && hm && hy) conversion = { kind: 'h2g', from: `${hd} ${HIJRI_MONTHS[hm - 1] ?? ''} ${hy} AH`, to: hijriToGregorian(hy, hm, hd, conv.hijriOffsetDays) };
+    const hValid = hd >= 1 && hd <= 30 && hm >= 1 && hm <= 12 && hy >= 1300 && hy <= 1600;
+    if (dir !== 'h2g' && g) conversion = { kind: 'g2h', from: g, to: hijri(g, conv.hijriOffsetDays) };
+    else if (dir !== 'g2h' && hValid) conversion = { kind: 'h2g', from: `${hd} ${HIJRI_MONTHS[hm - 1]} ${hy} AH`, input: { d: hd, m: hm, y: hy }, to: hijriToGregorian(hy, hm, hd, conv.hijriOffsetDays) };
     return c.html(<IslamicDatePage site={site} today={date} offset={conv.hijriOffsetDays} month={hijriMonthDays(date, conv.hijriOffsetDays)} conv={conversion} />);
   });
 

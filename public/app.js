@@ -134,6 +134,16 @@
   // --- Print timetable ---
   document.querySelectorAll('[data-print]').forEach((b) => b.addEventListener('click', () => window.print()));
 
+  // Date converter: only the chosen direction's fields are sent, so the URL stays short.
+  document.querySelectorAll('form.convert').forEach((form) => {
+    const sync = () => {
+      const dir = form.querySelector('input[name="dir"]:checked')?.value;
+      form.querySelectorAll('[data-dir]').forEach((f) => { f.disabled = f.dataset.dir !== dir; });
+    };
+    form.addEventListener('change', (e) => { if (e.target.name === 'dir') sync(); });
+    sync();
+  });
+
   // --- Ramadan countdown ---
   // Uses absolute timestamps from the server, recomputed from the clock every second,
   // so it stays correct in cached pages, background tabs and after the computer sleeps.

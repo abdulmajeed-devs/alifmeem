@@ -74,10 +74,12 @@ export function EventsPage(p: { site: string; today: YMD; offset: number; events
 // ---------------- Islamic date ----------------
 export function IslamicDatePage(p: {
   site: string; today: YMD; offset: number; month: { date: YMD; h: ReturnType<typeof hijri> }[];
-  conv: { kind: 'g2h'; from: YMD; to: ReturnType<typeof hijri> } | { kind: 'h2g'; from: string; to: YMD | null } | null;
+  conv: { kind: 'g2h'; from: YMD; to: ReturnType<typeof hijri> } | { kind: 'h2g'; from: string; input: { d: number; m: number; y: number }; to: YMD | null } | null;
 }) {
   const url = `${p.site}/islamic-date`;
   const h = hijri(p.today, p.offset);
+  const h2g = p.conv?.kind === 'h2g';
+  const hIn = p.conv?.kind === 'h2g' ? p.conv.input : h;
   const faq = [
     { q: 'What is the Islamic date today in Pakistan?', a: `Today, ${longDate(p.today)}, is ${h.text} by the Umm al-Qura calendar. Pakistan's date follows moon sighting by the Ruet-e-Hilal Committee and may be one day behind.` },
     { q: 'When does the Islamic day start?', a: 'The Islamic (Hijri) day begins at sunset (Maghrib), so the date changes in the evening, not at midnight.' },
@@ -95,30 +97,31 @@ export function IslamicDatePage(p: {
         </section>
 
         <Section title="Date converter" id="convert">
-          <div class="convert-grid">
-            <form class="card convert" method="get" action="/islamic-date#convert">
-              <label for="g">Gregorian to Hijri</label>
-              <div class="convert-row">
-                <input id="g" name="date" type="date" value={p.conv?.kind === 'g2h' ? ymdKey(p.conv.from) : ymdKey(p.today)} required />
-                <button class="btn" type="submit">Convert</button>
-              </div>
-              {p.conv?.kind === 'g2h' && <p class="convert-result">{longDate(p.conv.from)} = <strong>{p.conv.to.text}</strong></p>}
-            </form>
-            <form class="card convert" method="get" action="/islamic-date#convert">
-              <label for="hd">Hijri to Gregorian</label>
-              <div class="convert-row">
-                <input id="hd" name="hd" type="number" min="1" max="30" value={String(h.d)} aria-label="Hijri day" required />
+          <form class="card convert" method="get" action="/islamic-date#convert">
+            <div class="convert-switch" role="radiogroup" aria-label="Convert from">
+              <label><input type="radio" name="dir" value="g2h" checked={!h2g} /><span>Gregorian to Hijri</span></label>
+              <label><input type="radio" name="dir" value="h2g" checked={h2g} /><span>Hijri to Gregorian</span></label>
+            </div>
+            <div class="convert-row">
+              <fieldset class="convert-fields" data-dir="g2h">
+                <legend class="sr-only">Gregorian date</legend>
+                <input name="date" type="date" value={p.conv?.kind === 'g2h' ? ymdKey(p.conv.from) : ymdKey(p.today)} aria-label="Gregorian date" required />
+              </fieldset>
+              <fieldset class="convert-fields" data-dir="h2g">
+                <legend class="sr-only">Hijri date</legend>
+                <input name="hd" type="number" min="1" max="30" value={String(hIn.d)} aria-label="Hijri day" required />
                 <select name="hm" aria-label="Hijri month">
-                  {HIJRI_MONTHS.map((m, i) => <option value={String(i + 1)} selected={i + 1 === h.m}>{m}</option>)}
+                  {HIJRI_MONTHS.map((m, i) => <option value={String(i + 1)} selected={i + 1 === hIn.m}>{m}</option>)}
                 </select>
-                <input name="hy" type="number" min="1300" max="1600" value={String(h.y)} aria-label="Hijri year" required />
-                <button class="btn" type="submit">Convert</button>
-              </div>
-              {p.conv?.kind === 'h2g' && (
-                <p class="convert-result">{p.conv.to ? <>{p.conv.from} = <strong>{longDate(p.conv.to)}</strong></> : <>That Hijri date does not exist (the month has 29 days). Try the 29th.</>}</p>
-              )}
-            </form>
-          </div>
+                <input name="hy" type="number" min="1300" max="1600" value={String(hIn.y)} aria-label="Hijri year" required />
+              </fieldset>
+              <button class="btn" type="submit">Convert</button>
+            </div>
+            {p.conv?.kind === 'g2h' && <p class="convert-result" role="status">{longDate(p.conv.from)} = <strong>{p.conv.to.text}</strong></p>}
+            {p.conv?.kind === 'h2g' && (
+              <p class="convert-result" role="status">{p.conv.to ? <>{p.conv.from} = <strong>{longDate(p.conv.to)}</strong></> : <>That Hijri date does not exist (the month has 29 days). Try the 29th.</>}</p>
+            )}
+          </form>
         </Section>
 
         <Section title={`${HIJRI_MONTHS[h.m - 1]} ${h.y} calendar`}>
@@ -248,8 +251,11 @@ export function RamadanCityPage(p: {
           <p class="page-sub">{expectedLine(p.period)}</p>
           <div class="page-actions no-print"><button class="btn" type="button" data-print>Print timetable</button></div>
         </header>
-        <div class="today-grid no-print">
-          <section class="card ramadan-hero"><RamadanTimer r={p.countdown} /></section>
+        <div class="today-grid ramadan-pair no-print">
+          <section class="card">
+            <h2 class="card-title">Ramadan countdown</h2>
+            <RamadanTimer r={p.countdown} />
+          </section>
           <section class="card">
             <h2 class="card-title">First roza in {c.name}</h2>
             <table class="times compact"><tbody>

@@ -128,9 +128,9 @@ p { margin: 0; }
 .notice { padding: var(--s-3) var(--s-4); border-radius: var(--radius-sm); background: var(--accent-soft); border: 1px solid var(--accent-line); }
 .section { padding-top: var(--s-8); scroll-margin-top: var(--s-5); }
 .section:last-child { padding-bottom: var(--s-8); }
-.section + .section, .letter-group, .ayah, .surah-grid, .dua { content-visibility: auto; contain-intrinsic-size: auto 480px; }
-.ayah { contain-intrinsic-size: auto 160px; }
-.letter-group { contain-intrinsic-size: auto 220px; }
+.section + .section, .letter-group, .ayah, .surah-grid, .dua { content-visibility: auto; contain-intrinsic-block-size: auto 480px; }
+.ayah { contain-intrinsic-block-size: auto 160px; }
+.letter-group { contain-intrinsic-block-size: auto 220px; }
 .section-title { font-size: 1.5rem; font-weight: 800; letter-spacing: -.015em; margin-bottom: var(--s-2); }
 .section-lead { color: var(--muted); margin-bottom: var(--s-5); max-width: 68ch; }
 .section-title + :not(.section-lead) { margin-top: var(--s-4); }
@@ -187,6 +187,14 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 
 /* City page */
 .today-grid { display: grid; gap: var(--s-4); grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); padding-top: var(--s-5); align-items: start; }
+/* City Ramadan page: countdown and first-roza card share one row, same width and height */
+.ramadan-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+.ramadan-pair > .card { display: flex; flex-direction: column; }
+.ramadan-pair .card-title { margin-bottom: var(--s-3); }
+.ramadan-pair .ramadan { flex: 1; margin: 0; display: flex; flex-direction: column; justify-content: center; }
+.ramadan-pair .ramadan-clock { margin: var(--s-4) 0; }
+.ramadan-pair .ramadan-num { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.ramadan-pair .times { flex: 1; }
 .side-cards { display: grid; gap: var(--s-4); }
 .times { width: 100%; border-collapse: collapse; }
 .times th { text-align: left; font-weight: 500; padding: var(--s-3) 0; }
@@ -253,8 +261,15 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 .date-hero-hijri { font-size: clamp(1.9rem, 4.5vw, 2.8rem); font-weight: 800; letter-spacing: -.02em; color: var(--accent); }
 .date-hero-hijri abbr { text-decoration: none; }
 .date-hero-greg { font-size: 1.15rem; font-weight: 600; margin: var(--s-2) 0 var(--s-3); }
-.convert-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
-.convert label { display: block; font-weight: 800; margin-bottom: var(--s-3); }
+.convert-switch { display: inline-flex; gap: var(--s-1); padding: var(--s-1); margin-bottom: var(--s-4); border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); max-width: 100%; }
+.convert-switch label { position: relative; cursor: pointer; }
+.convert-switch input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.convert-switch span { display: block; padding: var(--s-2) var(--s-4); border-radius: 999px; font-weight: 700; font-size: .92rem; color: var(--muted); white-space: nowrap; transition: background-color .18s var(--ease), color .18s var(--ease); }
+.convert-switch input:checked + span { background: var(--accent); color: var(--accent-ink); }
+.convert-switch input:focus-visible + span { outline: 2px solid var(--g-500); outline-offset: 2px; }
+.convert-fields { display: contents; border: 0; margin: 0; padding: 0; }
+.convert:has(input[value="g2h"]:checked) [data-dir="h2g"],
+.convert:has(input[value="h2g"]:checked) [data-dir="g2h"] { display: none; }
 .convert-row { display: flex; gap: var(--s-2); flex-wrap: wrap; }
 .convert-row input, .convert-row select { height: 48px; padding: 0 var(--s-3); border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); color: var(--ink); font: inherit; min-width: 0; }
 .convert-row input[type="date"] { flex: 1 1 180px; }
@@ -341,7 +356,10 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
   .container { padding: 0 var(--s-4); }
   .header-nav { margin: 0 calc(var(--s-4) * -1); padding: 0 var(--s-4); gap: var(--s-4); }
   .header-end .search-row.compact { max-width: none; }
-  .convert-grid { grid-template-columns: 1fr; }
+  .convert-switch { display: flex; }
+  .convert-switch label { flex: 1; text-align: center; }
+  .convert-switch span { padding: var(--s-2) var(--s-3); font-size: .86rem; }
+  .convert-row .btn { flex: 1 1 auto; }
   .event { grid-template-columns: 60px 1fr; }
   .event-count { grid-column: 2; padding-top: 0; }
   .search-row { gap: var(--s-2); }
@@ -380,7 +398,7 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 .link-list a { font-weight: 700; color: var(--ink); text-decoration: none; }
 .link-list a:hover { color: var(--accent); }
 @media (max-width: 760px) {
-  .explore-list, .split { grid-template-columns: 1fr; }
+  .explore-list, .split { grid-template-columns: minmax(0, 1fr); }
   .explore-row { grid-template-columns: 1fr auto; }
   .explore-value { grid-column: 1; grid-row: 2; text-align: left; }
   .explore-row .icon { grid-row: 1 / span 2; grid-column: 2; }
