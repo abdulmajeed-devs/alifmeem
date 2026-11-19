@@ -131,6 +131,9 @@
     setInterval(mark, 30000);
   }
 
+  // --- Print timetable ---
+  document.querySelectorAll('[data-print]').forEach((b) => b.addEventListener('click', () => window.print()));
+
   // --- Ramadan countdown ---
   // Uses absolute timestamps from the server, recomputed from the clock every second,
   // so it stays correct in cached pages, background tabs and after the computer sleeps.

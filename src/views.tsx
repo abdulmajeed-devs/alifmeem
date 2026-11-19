@@ -4,6 +4,7 @@ import { fmtDate, type Facts } from './lib/content.ts';
 import { h12, hijri, ymdKey, type YMD } from './lib/date.ts';
 import type { Day, Window } from './lib/engine.ts';
 import { PROVINCE_NAMES, type Place } from './lib/repo.ts';
+import { RAKATS, type NearbyRow, type RamadanPreview, type YearOverview } from './lib/cityfacts.ts';
 import { asset } from './lib/assets.ts';
 
 export const SITE_NAME = 'Alif Meem';
@@ -215,12 +216,18 @@ export function Faq(p: { list: { q: string; a: string }[] }) {
 export function HomePage(p: {
   site: string; date: YMD; hijriOffset: number; majors: { place: Place; day: Day }[];
   popular: Place[]; provinces: { slug: string; name: string; count: number }[]; cityCount: number;
+  explore: { hijri: string; nextEvent: { name: string; days: number } | null; ramadanDays: number | null; ramadanYear: number | null };
+  surahs: { slug: string; name: string; meaning: string }[]; duas: { slug: string; title: string }[];
 }) {
+  const inDays = (n: number) => (n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`);
   const faq = [
     { q: 'How accurate are these namaz timings?', a: 'Times follow the University of Islamic Sciences, Karachi method used across Pakistan. City times come from the AlAdhan service, and our own calculation for every other place agrees with it within 2 minutes. Your local mosque may differ by 1–2 minutes.' },
     { q: 'Which Asr time should I follow, Hanafi or Shafi?', a: "Most Pakistanis follow the Hanafi Asr time, which starts later. Every city page shows both, so you can follow your school of thought." },
     { q: 'When do the timings update?', a: 'Every page updates automatically at midnight Pakistan time with the new date, times and 30-day timetable.' },
     { q: 'My village is not listed. How do I get its times?', a: 'Type your village in the search box or tap “Use my location”. We cover about 149,000 places in Pakistan and show times for your exact location on the nearest city page.' },
+    { q: 'Do you show Fiqh Jafria Sehri and Iftar times?', a: 'Yes. Every city page shows Fiqh Jafria Sehri and Iftar next to the Hanafi times: Iftar when the sun is 4.5° below the horizon, and Sehri ending 10 minutes before Fajr, as Pakistani Jafria timetables publish them.' },
+    { q: 'When will Ramadan start in Pakistan?', a: `${p.explore.ramadanDays != null ? `Ramadan ${p.explore.ramadanYear} is ${inDays(p.explore.ramadanDays)}. ` : ''}The exact date is announced by Pakistan's Central Ruet-e-Hilal Committee after moon sighting; our Ramadan page shows the expected date, a live countdown and Sehri and Iftar timetables for each city.` },
+    { q: 'Is Alif Meem free to use?', a: 'Yes. Every page is free, needs no account and sets no tracking cookies.' },
   ];
   return (
     <Layout title={`Namaz Timings Pakistan Today – Prayer Times for ${p.cityCount} Cities`}
@@ -247,6 +254,16 @@ export function HomePage(p: {
         <Section title="Today in major cities" id="cities" lead="The next prayer is marked in each city. Open a city for Sunrise, Sehri, Iftar, nafl times and the 30-day timetable.">
           <CityCards items={p.majors} date={p.date} />
         </Section>
+        <Section title="Explore" id="explore">
+          <div class="explore-list">
+            <a class="explore-row" href="/islamic-date"><span class="explore-name">Islamic date</span><span class="explore-value">{p.explore.hijri}</span><Icon d={ARROW} size={18} /></a>
+            <a class="explore-row" href="/islamic-events"><span class="explore-name">Upcoming events</span><span class="explore-value">{p.explore.nextEvent ? `${p.explore.nextEvent.name} ${inDays(p.explore.nextEvent.days)}` : 'Islamic events this year'}</span><Icon d={ARROW} size={18} /></a>
+            <a class="explore-row" href="/ramadan"><span class="explore-name">Ramadan countdown</span><span class="explore-value">{p.explore.ramadanDays != null ? `Ramadan ${p.explore.ramadanYear} ${inDays(p.explore.ramadanDays)}` : 'Sehri and Iftar timetables'}</span><Icon d={ARROW} size={18} /></a>
+            <a class="explore-row" href="/surah"><span class="explore-name">Read Surah</span><span class="explore-value">All 114 surahs in Arabic with English</span><Icon d={ARROW} size={18} /></a>
+            <a class="explore-row" href="/duas"><span class="explore-name">Duas</span><span class="explore-value">Daily duas with Arabic, Urdu and English</span><Icon d={ARROW} size={18} /></a>
+            <a class="explore-row" href="/namaz-guide"><span class="explore-name">Namaz guide</span><span class="explore-value">Prayer times, rakats and steps</span><Icon d={ARROW} size={18} /></a>
+          </div>
+        </Section>
         <Section title="Browse by province" id="provinces">
           <div class="province-list">
             {p.provinces.map((pr) => (
@@ -261,6 +278,14 @@ export function HomePage(p: {
         <Section title="Popular cities">
           <ul class="name-list">{p.popular.map((x) => <li><a href={`/${x.slug}`}>{x.name}</a></li>)}</ul>
         </Section>
+        <div class="split">
+          <Section title="Popular surahs">
+            <ul class="link-list">{p.surahs.map((x) => <li><a href={`/surah/${x.slug}`}>Surah {x.name}</a><span class="muted"> · {x.meaning}</span></li>)}</ul>
+          </Section>
+          <Section title="Popular duas">
+            <ul class="link-list">{p.duas.map((x) => <li><a href={`/duas/${x.slug}`}>{x.title}</a></li>)}</ul>
+          </Section>
+        </div>
         <Section title="How we calculate prayer times">
           <dl class="facts">
             <div><dt>Karachi method</dt><dd>Fajr and Isha begin when the sun is 18° below the horizon, the standard used across Pakistan.</dd></div>
@@ -268,6 +293,13 @@ export function HomePage(p: {
             <div><dt>Sourced from AlAdhan</dt><dd>City times come from the AlAdhan service, refreshed daily. Our own calculation for every other place agrees with it within 2 minutes.</dd></div>
             <div><dt>Every village</dt><dd>Search any of about 149,000 places, or use your location, for times calculated at your exact spot.</dd></div>
           </dl>
+        </Section>
+        <Section title="About Alif Meem" id="about">
+          <div class="prose">
+            <p>Alif Meem shows namaz times for every city, town and village in Pakistan: {p.cityCount} cities with their own page, and about 149,000 smaller places you can reach by search or by tapping “Use my location”. Each page shows today's five prayers, Sunrise, Sehri and Iftar for both Hanafi and Fiqh Jafria, the nafl and forbidden times, and the next 30 days.</p>
+            <p>Times follow the University of Islamic Sciences, Karachi method, with Fajr and Isha when the sun is 18° below the horizon, which is the standard used across Pakistan. City times come from the AlAdhan service and are refreshed daily; every other place is calculated for its exact coordinates and agrees with AlAdhan within two minutes. Pages update themselves at midnight Pakistan time, so the date, times and timetable are always current.</p>
+            <p>Islamic dates follow the Umm al-Qura calendar until Pakistan's Ruet-e-Hilal Committee announces a moon sighting, and we say so wherever a date may move by a day. Your local mosque may set its jamaat a few minutes later than the start times shown here.</p>
+          </div>
         </Section>
         <Section title="Frequently asked questions" id="faq"><Faq list={faq} /></Section>
       </div>
@@ -318,7 +350,7 @@ export function ProvincePage(p: {
 
 // ---------------- City ----------------
 /** begin = Maghrib on the eve of the first fast; days = [sehriEndMs, iftarMs] per fast (UTC ms). */
-export type RamadanCountdown = { start: string; eid: string; announced: boolean; begin: number; days: [number, number][] };
+export type RamadanCountdown = { start: string; eid: string; announced: boolean; alt: string | null; begin: number; days: [number, number][] };
 
 export const ymdFromKey = (k: string): YMD => { const [y, m, d] = k.split('-').map(Number); return { y, m, d }; };
 
@@ -336,16 +368,19 @@ export function RamadanTimer(p: { r: RamadanCountdown }) {
       <p class="ramadan-note" data-r-note>
         {p.r.announced
           ? <>First fast: {startText} (announced by the Ruet-e-Hilal Committee).</>
-          : <>Expected first fast: {startText}, or a day later subject to moon sighting by Pakistan's Ruet-e-Hilal Committee.</>}
+          : <>Expected first fast in Pakistan: {startText}{p.r.alt ? <>, or {fmtDate(ymdFromKey(p.r.alt), { weekday: 'long', day: 'numeric', month: 'long' })} if the moon is sighted a day earlier</> : ', subject to moon sighting'}. Pakistan's Ruet-e-Hilal Committee confirms the date.</>}
       </p>
     </div>
   );
 }
 const win = (w: Window) => `${h12(w.start)} – ${h12(w.end)}`;
+const durShort = (min: number) => `${Math.floor(min / 60)}h ${String(min % 60).padStart(2, '0')}m`;
+const diffLabel = (d: number) => (d === 0 ? 'same time' : `${Math.abs(d)} min ${d > 0 ? 'later' : 'earlier'}`);
 
 export function CityPage(p: {
   site: string; city: Place; local: Place | null; facts: Facts; month: { date: YMD; day: Day }[];
   about: string[]; faq: { q: string; a: string }[]; nearby: Place[]; article: string | null; hijriOffset: number;
+  year: YearOverview; compare: NearbyRow[]; preview: RamadanPreview | null;
   ramadan: RamadanCountdown | null;
 }) {
   const { city, local, facts: f } = p;
@@ -399,6 +434,8 @@ export function CityPage(p: {
               <table class="times compact"><tbody>
                 <tr><th scope="row">Sehri ends</th><td>{h12(day.sehriEnd)}</td></tr>
                 <tr><th scope="row">Iftar</th><td>{h12(day.iftar)}</td></tr>
+                <tr class="sub"><th scope="row">Sehri ends (Jafria)</th><td>{h12(day.jafria.sehriEnd)}</td></tr>
+                <tr class="sub"><th scope="row">Iftar (Jafria)</th><td>{h12(day.jafria.iftar)}</td></tr>
               </tbody></table>
             </section>
             <section class="card">
@@ -437,6 +474,67 @@ export function CityPage(p: {
             </table>
           </div>
           <p class="muted small">Asr = Hanafi, Asr (S) = Shafi'i. Fridays are highlighted (Jumu'ah replaces Dhuhr).</p>
+        </Section>
+
+        <Section title={`${target.name} prayer times month by month`} id="year"
+          lead={`Over the next 12 months Fajr is earliest on ${fmtDate(p.year.earliestFajr.date)} (${h12(p.year.earliestFajr.min)}) and latest on ${fmtDate(p.year.latestFajr.date)} (${h12(p.year.latestFajr.min)}). The longest day has ${durShort(p.year.longestDay.min)} of daylight (${fmtDate(p.year.longestDay.date, { day: 'numeric', month: 'long' })}); the shortest has ${durShort(p.year.shortestDay.min)} (${fmtDate(p.year.shortestDay.date, { day: 'numeric', month: 'long' })}).`}>
+          <div class="table-scroll">
+            <table class="month">
+              <thead><tr><th>Date</th><th>Fajr</th><th>Sunrise</th><th>Dhuhr</th><th>Asr</th><th>Maghrib</th><th>Isha</th></tr></thead>
+              <tbody>
+                {p.year.months.map((m) => (
+                  <tr class={m.date.m === f.date.m ? 'is-today' : ''}>
+                    <td>{fmtDate(m.date, { day: 'numeric', month: 'short', year: 'numeric' })}</td><td>{h12(m.fajr)}</td><td>{h12(m.sunrise)}</td>
+                    <td>{h12(m.dhuhr)}</td><td>{h12(m.asr)}</td><td>{h12(m.maghrib)}</td><td>{h12(m.isha)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="muted small">Times for the 1st of each month, calculated with the Karachi method (Hanafi Asr).</p>
+        </Section>
+
+        {p.compare.length > 0 && (
+          <Section title={`${target.name} compared with nearby cities`} id="nearby"
+            lead="Today's Fajr and Maghrib difference. Places to the west see each prayer later, because the sun reaches them later.">
+            <div class="table-scroll">
+              <table class="month">
+                <thead><tr><th>City</th><th>Distance</th><th>Fajr</th><th>Maghrib</th></tr></thead>
+                <tbody>
+                  {p.compare.map((r) => (
+                    <tr>
+                      <td><a href={`/${r.place.slug}`}>{r.place.name}</a></td>
+                      <td>{r.km} km {r.direction}</td>
+                      <td>{diffLabel(r.dFajr)}</td>
+                      <td>{diffLabel(r.dMaghrib)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </Section>
+        )}
+
+        {p.preview && (
+          <Section title={`Ramadan ${p.preview.period.start.y} in ${target.name}`} id="ramadan">
+            <dl class="facts">
+              <div><dt>{p.preview.period.announced ? 'First fast' : 'Expected first fast'}</dt><dd>{fmtDate(p.preview.period.start, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}{p.preview.period.alternative ? ` (or ${fmtDate(p.preview.period.alternative, { weekday: 'short', day: 'numeric', month: 'short' })} after moon sighting)` : ''}</dd></div>
+              <div><dt>First day Sehri and Iftar</dt><dd>Hanafi {h12(p.preview.first.sehriEnd)} and {h12(p.preview.first.iftar)} · Jafria {h12(p.preview.first.jafria.sehriEnd)} and {h12(p.preview.first.jafria.iftar)}</dd></div>
+              <div><dt>Longest and shortest fast</dt><dd>{durShort(p.preview.longest.min)} on {fmtDate(p.preview.longest.date, { day: 'numeric', month: 'short' })} · {durShort(p.preview.shortest.min)} on {fmtDate(p.preview.shortest.date, { day: 'numeric', month: 'short' })}</dd></div>
+              <div><dt>Eid ul-Fitr</dt><dd>{fmtDate(p.preview.period.eid, { weekday: 'long', day: 'numeric', month: 'long' })} (expected)</dd></div>
+            </dl>
+            <p class="note-line"><a href={`/ramadan/${city.slug}`}>Full {city.name} Ramadan timetable</a> · <a href="/duas/iftar">Iftar dua</a> · <a href="/ramadan">Ramadan countdown</a></p>
+          </Section>
+        )}
+
+        <Section title="Namaz in brief" id="rakats" lead="Rakats as commonly prayed in Pakistan (Hanafi).">
+          <div class="table-scroll">
+            <table class="month">
+              <thead><tr><th>Prayer</th><th>Sunnah before</th><th>Fard</th><th>Sunnah after</th><th>Witr</th></tr></thead>
+              <tbody>{RAKATS.map((r) => <tr><td>{r.prayer}</td><td>{r.before}</td><td>{r.fard}</td><td>{r.after}</td><td>{r.witr}</td></tr>)}</tbody>
+            </table>
+          </div>
+          <p class="muted small">* Sunnah ghair mu'akkadah (recommended, not emphasised). Nafl rakats not shown. <a href="/namaz-guide">Read the full namaz guide</a>.</p>
         </Section>
 
         <div class="two-col">

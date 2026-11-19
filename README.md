@@ -28,9 +28,11 @@ Daily prayer times for **854 city pages** in Pakistan, plus exact times for any 
 | `/<province>` and `/<province>/<city>` | Province A–Z lists and 854 city pages; `?near=<id>` shows a village's own times |
 | `/islamic-events` | Upcoming Islamic events with expected dates and day counts |
 | `/islamic-date` | Today's Hijri date, month calendar, Gregorian↔Hijri converter |
-| `/ramadan` | Ramadan countdown, key dates, and the Sehri/Iftar timetable (`?city=` for other cities) |
+| `/ramadan` | Ramadan countdown, key dates, first-day Sehri/Iftar in major cities |
+| `/ramadan/<province>/<city>` | City Ramadan calendar: Hanafi and Fiqh Jafria Sehri/Iftar, fast length, print layout. The top 100 cities are indexed; the rest are `noindex` |
 | `/surah` and `/surah/<name>` | All 114 surahs in Arabic (Tanzil Uthmani) with Pickthall's English translation |
-| `/duas` | Daily duas: Arabic, transliteration, meaning and source |
+| `/duas` and `/duas/<name>` | Dua hub, plus one page per dua: Arabic, transliteration, meaning, source, FAQ |
+| `/namaz-guide` | Prayer time windows, rakats, nafl and forbidden times |
 | `/about`, `/privacy-policy`, `/terms` | Site pages, linked from the footer |
 
 The Quran text lives in `data/quran.json`, and `npm run db:build` loads it into SQLite. The Arabic is the Tanzil Uthmani text, reproduced verbatim; keep the Tanzil attribution. The English translation is Pickthall's (1930, public domain).
@@ -65,7 +67,7 @@ npm run refresh       # ~15-20 min first time: AlAdhan data for all cities
 npm run dev           # http://localhost:3000, rebuilds and restarts on change
 ```
 
-`npm run verify` checks the engine against AlAdhan. To test the midnight rollover, set `NOW_OVERRIDE=2026-11-19T19:01:00Z` in `.env`.
+`npm run verify` checks the engine against AlAdhan. `node scripts/check-uniqueness.mjs 60` samples 60 city pages and lists any paragraph repeated on more than 5% of them. To test the midnight rollover, set `NOW_OVERRIDE=2026-11-19T19:01:00Z` in `.env`.
 
 ## Settings (`.env`, see `.env.example`)
 

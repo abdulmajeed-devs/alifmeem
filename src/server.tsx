@@ -7,6 +7,7 @@ import { etag } from 'hono/etag';
 import { createApp } from './app.tsx';
 import { openDb } from './db.ts';
 import { PROVINCE_NAMES, Repo } from './lib/repo.ts';
+import { DUA_GROUPS } from './lib/duas.ts';
 
 const db = openDb();
 const root = new Hono();
@@ -38,7 +39,9 @@ async function warmUp() {
   const paths = ['/', '/islamic-events', '/islamic-date', '/ramadan', '/surah', '/duas',
     ...Object.keys(PROVINCE_NAMES).map((s) => `/${s}`),
     ...repo.allCities().map((c) => `/${c.slug}`),
-    ...repo.surahs().map((s) => `/surah/${s.slug}`)];
+    ...repo.surahs().map((s) => `/surah/${s.slug}`),
+    '/namaz-guide', ...DUA_GROUPS.flatMap((g) => g.duas).map((d) => `/duas/${d.id}`),
+    ...repo.topCities(null, 100).map((c) => `/ramadan/${c.slug}`)];
   const t0 = Date.now();
   for (const p of paths) {
     await root.request(`http://localhost${p}`);

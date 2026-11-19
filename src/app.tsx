@@ -8,10 +8,12 @@ import { pktMs, ramadanPeriod } from './lib/ramadan.ts';
 import { addDays, hhmm, parseYm, parseYmd, pktToday, secondsUntilPktMidnight, ymdKey, hijri, type YMD } from './lib/date.ts';
 import type { Day } from './lib/engine.ts';
 import { qibla } from './lib/geo.ts';
+import { compareNearby, ramadanPreview, yearOverview } from './lib/cityfacts.ts';
 import { refreshStatus } from './lib/refresh.ts';
 import { PROVINCE_NAMES, Repo, TimesSource, type Place } from './lib/repo.ts';
 import { CityPage, HomePage, NotFoundPage, ProvincePage, type RamadanCountdown } from './views.tsx';
-import { DuasPage, EventsPage, IslamicDatePage, QuranIndexPage, RamadanPage, SitePage, SurahPage } from './pages.tsx';
+import { DuaPage, DuasHubPage, EventsPage, IslamicDatePage, NamazGuidePage, PANJ, QuranIndexPage, RamadanCityPage, RamadanPage, SitePage, SurahPage } from './pages.tsx';
+import { loadSurahContent } from './lib/surah-content.ts';
 import { hijriMonthDays, hijriToGregorian, upcomingEvents, HIJRI_MONTHS } from './lib/islamic.ts';
 import { DUA_GROUPS } from './lib/duas.ts';
 import { readFileSync } from 'node:fs';
@@ -27,6 +29,7 @@ export function createApp(db: DatabaseSync) {
   const conv = conventionsFromEnv(process.env);
   const site = (process.env.SITE_URL ?? 'http://localhost:3000').replace(/\/$/, '');
   const articles = loadArticles(process.env.CONTENT_DIR ?? 'content');
+  const surahContent = loadSurahContent(`${process.env.CONTENT_DIR ?? 'content'}/surahs`);
   const cache = new LRUCache<string, Cached>({ max: Number(process.env.CACHE_MAX) || 5000 });
   const times = () => new TimesSource(repo, conv);
   const today = () => pktToday(now());
@@ -38,7 +41,7 @@ export function createApp(db: DatabaseSync) {
     if (!period) return null;
     const eve = addDays(period.start, -1);
     const countdown: RamadanCountdown = {
-      start: ymdKey(period.start), eid: ymdKey(period.eid), announced: period.announced,
+      start: ymdKey(period.start), eid: ymdKey(period.eid), announced: period.announced, alt: period.alternative ? ymdKey(period.alternative) : null,
       begin: pktMs(eve, t.day(target, eve).maghrib),
       days: t.days(target, period.start, period.days).map(({ date: d, day: x }) => [pktMs(d, x.sehriEnd), pktMs(d, x.iftar)] as [number, number]),
     };
@@ -80,6 +83,7 @@ export function createApp(db: DatabaseSync) {
     source: d.source, fajr: hhmm(d.fajr), sunrise: hhmm(d.sunrise), dhuhr: hhmm(d.dhuhr),
     asrHanafi: hhmm(d.asrHanafi), asrShafi: hhmm(d.asrShafi), maghrib: hhmm(d.maghrib), isha: hhmm(d.isha),
     sunset: hhmm(d.sunset), sehriEnd: hhmm(d.sehriEnd), iftar: hhmm(d.iftar),
+    jafria: { sehriEnd: hhmm(d.jafria.sehriEnd), iftar: hhmm(d.jafria.iftar) },
     tahajjud: [hhmm(d.tahajjud.start), hhmm(d.tahajjud.end)], ishraq: [hhmm(d.ishraq.start), hhmm(d.ishraq.end)],
     chasht: [hhmm(d.chasht.start), hhmm(d.chasht.end)],
     forbidden: Object.fromEntries(Object.entries(d.forbidden).map(([k, w]) => [k, [hhmm(w.start), hhmm(w.end)]])),
@@ -129,9 +133,11 @@ export function createApp(db: DatabaseSync) {
 
   app.get('/sitemap.xml', (c) => {
     const d = ymdKey(today());
-    const pages = ['/islamic-events', '/islamic-date', '/ramadan', '/surah', '/duas', '/about', '/privacy-policy', '/terms'];
+    const pages = ['/islamic-events', '/islamic-date', '/ramadan', '/surah', '/duas', '/namaz-guide', '/about', '/privacy-policy', '/terms'];
     const urls = [`${site}/`, ...pages.map((p) => `${site}${p}`), ...Object.keys(PROVINCE_NAMES).map((s) => `${site}/${s}`),
-      ...repo.allCities().map((x) => `${site}/${x.slug}`), ...repo.surahs().map((x) => `${site}/surah/${x.slug}`)];
+      ...repo.allCities().map((x) => `${site}/${x.slug}`), ...repo.surahs().map((x) => `${site}/surah/${x.slug}`),
+      ...DUA_GROUPS.flatMap((g) => g.duas).map((d) => `${site}/duas/${d.id}`),
+      ...repo.topCities(null, RAMADAN_INDEXED).map((x) => `${site}/ramadan/${x.slug}`)];
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
       .map((u) => `<url><loc>${u}</loc><lastmod>${d}</lastmod><changefreq>daily</changefreq></url>`).join('\n')}\n</urlset>\n`;
     return c.body(xml, 200, { 'Content-Type': 'application/xml; charset=UTF-8' });
@@ -142,8 +148,22 @@ export function createApp(db: DatabaseSync) {
     const date = today();
     const cities = repo.allCities();
     const provinces = Object.entries(PROVINCE_NAMES).map(([slug, name]) => ({ slug, name, count: cities.filter((x) => x.province === slug).length }));
+    const period = ramadanPeriod(date, conv.hijriOffsetDays, process.env);
+    const next = upcomingEvents(date, conv.hijriOffsetDays, period)[0];
+    const dayDiff = (d: YMD) => Math.round((Date.UTC(d.y, d.m - 1, d.d) - Date.UTC(date.y, date.m - 1, date.d)) / 86_400_000);
+    const explore = {
+      hijri: hijri(date, conv.hijriOffsetDays).text,
+      nextEvent: next ? { name: next.name, days: next.daysUntil } : null,
+      ramadanDays: period && dayDiff(period.start) >= 0 ? dayDiff(period.start) : null,
+      ramadanYear: period ? period.start.y : null,
+    };
+    const surahs = ['yaseen', 'rahman', 'mulk', 'kahf', 'waqia', 'fatiha'].map((s) => repo.surah(s)).filter((s): s is NonNullable<typeof s> => !!s);
+    const allDuas = DUA_GROUPS.flatMap((g) => g.duas);
+    const duas = ['iftar', 'before-sleeping', 'travelling', 'leaving-home', 'after-eating', 'laylat-al-qadr']
+      .map((id) => allDuas.find((d) => d.id === id)).filter((d): d is NonNullable<typeof d> => !!d).map((d) => ({ slug: d.id, title: d.title }));
     return c.html(<HomePage site={site} date={date} hijriOffset={conv.hijriOffsetDays} cityCount={cities.length}
-      majors={withDays(cities.slice(0, 12), date)} popular={cities.slice(12, 72)} provinces={provinces} />);
+      majors={withDays(cities.slice(0, 12), date)} popular={cities.slice(12, 72)} provinces={provinces}
+      explore={explore} surahs={surahs} duas={duas} />);
   });
 
   app.get('/search', (c) => {
@@ -168,16 +188,33 @@ export function createApp(db: DatabaseSync) {
     return c.html(<IslamicDatePage site={site} today={date} offset={conv.hijriOffsetDays} month={hijriMonthDays(date, conv.hijriOffsetDays)} conv={conversion} />);
   });
 
+  const RAMADAN_INDEXED = 100; // top cities indexed; the rest are served with noindex until demand shows
   app.get('/ramadan', (c) => {
-    const date = today();
-    const cities = repo.topCities(null, 16);
     const want = c.req.query('city');
-    const city = (want && repo.cityBySlug(want)) || cities[0];
+    if (want && repo.cityBySlug(want)) return c.redirect(`/ramadan/${want}`, 301);
+    const date = today();
+    const t = times();
+    const majors = repo.topCities(null, 16);
+    const rp = ramadanFor(majors[0], t, date);
+    if (!rp) return c.html(<NotFoundPage site={site} />, 404);
+    const cities = majors.map((city) => {
+      const rows = t.days(city, rp.period.start, rp.period.days);
+      return { city, first: rows[0].day, longest: Math.max(...rows.map((r) => r.day.iftar - r.day.sehriEnd)) };
+    });
+    return c.html(<RamadanPage site={site} today={date} period={rp.period} countdown={rp.countdown} cities={cities}
+      allCities={repo.topCities(null, RAMADAN_INDEXED)} />);
+  });
+
+  app.get('/ramadan/:province/:city', (c) => {
+    const city = repo.cityBySlug(`${c.req.param('province')}/${c.req.param('city')}`);
+    if (!city) return c.html(<NotFoundPage site={site} />, 404);
+    const date = today();
     const t = times();
     const rp = ramadanFor(city, t, date);
     if (!rp) return c.html(<NotFoundPage site={site} />, 404);
-    return c.html(<RamadanPage site={site} today={date} offset={conv.hijriOffsetDays} period={rp.period} city={city} cities={cities}
-      countdown={rp.countdown} rows={t.days(city, rp.period.start, rp.period.days)} isDefaultCity={city.id === cities[0].id} />);
+    return c.html(<RamadanCityPage site={site} today={date} period={rp.period} city={city} countdown={rp.countdown}
+      rows={t.days(city, rp.period.start, rp.period.days)} nearby={repo.nearbyCities(city, 8)}
+      indexable={(city.rank ?? 9999) <= RAMADAN_INDEXED} hijriOffset={conv.hijriOffsetDays} />);
   });
 
   app.get('/surah', (c) => c.html(<QuranIndexPage site={site} surahs={repo.surahs()} />));
@@ -186,12 +223,32 @@ export function createApp(db: DatabaseSync) {
     const s = repo.surah(c.req.param('slug'));
     if (!s) return c.html(<NotFoundPage site={site} />, 404);
     if (/^\d+$/.test(c.req.param('slug'))) return c.redirect(`/surah/${s.slug}`, 301);
-    return c.html(<SurahPage site={site} surah={s} ayahs={repo.ayahs(s.n)} prev={repo.surah(String(s.n - 1))} next={repo.surah(String(s.n + 1))} bismillah={bismillah} />);
+    const panj = PANJ.filter((x) => x !== s.slug).map((x) => repo.surah(x)).filter((x): x is NonNullable<typeof x> => !!x);
+    return c.html(<SurahPage site={site} surah={s} ayahs={repo.ayahs(s.n)} prev={repo.surah(String(s.n - 1))} next={repo.surah(String(s.n + 1))} bismillah={bismillah}
+      content={surahContent.get(s.slug) ?? null} panj={panj} sameJuz={repo.surahsInJuz(s)} />);
   });
 
-  app.get('/duas', (c) => {
-    const groups = DUA_GROUPS.map((g) => ({ ...g, duas: g.duas.map((d) => (d.quran ? { ...d, verses: repo.ayahs(d.quran.surah, d.quran.ayahs) } : d)) }));
-    return c.html(<DuasPage site={site} groups={groups} />);
+  const resolvedDuaGroups = () => DUA_GROUPS.map((g) => ({
+    ...g, duas: g.duas.map((d) => (d.quran ? { ...d, verses: repo.ayahs(d.quran.surah, d.quran.ayahs), surah: repo.surah(String(d.quran.surah)) } : d)),
+  }));
+  app.get('/duas', (c) => c.html(<DuasHubPage site={site} groups={resolvedDuaGroups()} />));
+
+  app.get('/duas/:slug', (c) => {
+    const groups = resolvedDuaGroups();
+    const group = groups.find((g) => g.duas.some((d) => d.id === c.req.param('slug')));
+    const dua = group?.duas.find((d) => d.id === c.req.param('slug'));
+    if (!group || !dua) return c.html(<NotFoundPage site={site} />, 404);
+    const links: [string, string][] = group.id === 'ramadan'
+      ? [['Ramadan countdown and timetables', '/ramadan'], ['Sehri and Iftar times in your city', '/'], ['Upcoming Islamic events', '/islamic-events']]
+      : group.id === 'prayer'
+        ? [['Prayer times in your city', '/'], ['Namaz guide: times and rakats', '/namaz-guide'], ['Islamic date today', '/islamic-date']]
+        : [['All duas', '/duas'], ['Read Surah Yaseen', '/surah/yaseen'], ['Prayer times in your city', '/']];
+    return c.html(<DuaPage site={site} dua={dua} group={group} links={links} />);
+  });
+
+  app.get('/namaz-guide', (c) => {
+    const city = repo.topCities(null, 1)[0];
+    return c.html(<NamazGuidePage site={site} example={{ city, day: times().day(city, today()) }} />);
   });
 
   app.get('/about', (c) => c.html(
@@ -262,16 +319,21 @@ export function createApp(db: DatabaseSync) {
     const period = rp?.period ?? null;
     const countdown = rp?.countdown ?? null;
     const ramadanDay = period ? t.day(target, period.start) : null;
+    const year = yearOverview(target, { y: date.y, m: date.m }, conv);
+    const nearby = repo.nearbyCities(target);
+    const compare = compareNearby(target, day, nearby.slice(0, 5), t, date);
+    const preview = period ? ramadanPreview(period, t.days(target, period.start, period.days)) : null;
     const facts: Facts = {
       place: target, provinceName: PROVINCE_NAMES[target.province], date, day,
       near: nearPlace, nearDay: nearPlace ? t.day(nearPlace, date) : null,
       qibla: qibla(target.lat, target.lon), dayLength: day.sunset - day.sunrise,
       hijriText: hijri(date, conv.hijriOffsetDays).text,
       friday: { date: fri, dhuhr: t.day(target, fri).dhuhr },
-      ramadan: period && ramadanDay ? { start: period.start, eid: period.eid, announced: period.announced, sehri: ramadanDay.sehriEnd, iftar: ramadanDay.iftar } : null,
+      ramadan: period && ramadanDay ? { start: period.start, eid: period.eid, announced: period.announced, alternative: period.alternative, sehri: ramadanDay.sehriEnd, iftar: ramadanDay.iftar } : null,
+      year,
     };
     return c.html(<CityPage site={site} city={city} local={local} facts={facts} month={t.days(target, date, 30)}
-      about={aboutParagraphs(facts)} faq={faqs(facts)} nearby={repo.nearbyCities(target)}
+      about={aboutParagraphs(facts)} faq={faqs(facts)} nearby={nearby} year={year} compare={compare} preview={preview}
       article={articles.cities.get(city.slug!) ?? null} hijriOffset={conv.hijriOffsetDays} ramadan={countdown} />);
   });
 

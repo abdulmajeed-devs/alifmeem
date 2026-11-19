@@ -3,7 +3,7 @@ import type { DatabaseSync } from 'node:sqlite';
 import { coreFromMonth, type AladhanMonth } from './aladhan.ts';
 import type { Conventions } from './config.ts';
 import { addDays, ymKey, type YMD } from './date.ts';
-import { buildDay, calculateCore, type Core, type Day } from './engine.ts';
+import { buildDay, calculateCore, calculateJafria, type Core, type Day } from './engine.ts';
 
 export type Place = {
   id: number; name: string; province: string; lat: number; lon: number;
@@ -12,7 +12,11 @@ export type Place = {
   near_id: number | null; near_km: number | null; near_bearing: number | null;
 };
 
-export type Surah = { n: number; slug: string; name: string; ar_name: string; meaning: string; type: string; ayah_count: number };
+export type Surah = {
+  n: number; slug: string; name: string; ar_name: string; meaning: string; type: string; ayah_count: number;
+  rev_order: number; rukus: number; juz_from: number; juz_to: number; sajda: string; words: number;
+};
+const SURAH_COLS = 'n, slug, name, ar_name, meaning, type, ayah_count, rev_order, rukus, juz_from, juz_to, sajda, words';
 export type Ayah = { n: number; ar: string; en: string };
 
 const COLS ='id, name, province, lat, lon, population, elevation, feature, is_city, rank, slug, near_id, near_km, near_bearing';
@@ -97,12 +101,17 @@ export class Repo {
 
   // ---- Quran ----
   surahs(): Surah[] {
-    return this.db.prepare('SELECT n, slug, name, ar_name, meaning, type, ayah_count FROM quran_surahs ORDER BY n').all() as Surah[];
+    return this.db.prepare(`SELECT ${SURAH_COLS} FROM quran_surahs ORDER BY n`).all() as Surah[];
   }
 
   surah(slugOrNumber: string): Surah | null {
     const q = /^\d+$/.test(slugOrNumber) ? 'n = ?' : 'slug = ?';
-    return (this.db.prepare(`SELECT n, slug, name, ar_name, meaning, type, ayah_count FROM quran_surahs WHERE ${q}`).get(slugOrNumber) as Surah | undefined) ?? null;
+    return (this.db.prepare(`SELECT ${SURAH_COLS} FROM quran_surahs WHERE ${q}`).get(slugOrNumber) as Surah | undefined) ?? null;
+  }
+
+  /** Surahs that share a juz (para) with this one, excluding itself. */
+  surahsInJuz(s: Surah): Surah[] {
+    return this.db.prepare(`SELECT ${SURAH_COLS} FROM quran_surahs WHERE n != ? AND juz_to >= ? AND juz_from <= ? ORDER BY n`).all(s.n, s.juz_from, s.juz_to) as Surah[];
   }
 
   ayahs(surah: number, only?: number[]): Ayah[] {
@@ -136,7 +145,7 @@ export class TimesSource {
   day(place: Place, date: YMD): Day {
     const today = this.core(place, date);
     const tomorrow = this.core(place, addDays(date, 1));
-    return buildDay(today.core, tomorrow.core.fajr, this.conv, today.source);
+    return buildDay(today.core, tomorrow.core.fajr, this.conv, today.source, calculateJafria(place.lat, place.lon, date));
   }
 
   /** `count` consecutive days starting at `from`. */

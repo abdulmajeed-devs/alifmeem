@@ -40,12 +40,19 @@ CREATE TABLE IF NOT EXISTS quran_surahs (
   ar_name     TEXT    NOT NULL,
   meaning     TEXT    NOT NULL,
   type        TEXT    NOT NULL,         -- Meccan / Medinan
-  ayah_count  INTEGER NOT NULL
+  ayah_count  INTEGER NOT NULL,
+  rev_order   INTEGER NOT NULL,         -- order of revelation (Tanzil metadata)
+  rukus       INTEGER NOT NULL,
+  juz_from    INTEGER NOT NULL,
+  juz_to      INTEGER NOT NULL,
+  sajda       TEXT    NOT NULL,         -- comma-separated ayah numbers with a prostration
+  words       INTEGER NOT NULL          -- Arabic word count (for reading time)
 );
 CREATE TABLE IF NOT EXISTS quran_ayahs (
   surah INTEGER NOT NULL,
   n     INTEGER NOT NULL,
   ar    TEXT    NOT NULL,
   en    TEXT    NOT NULL,
+  juz   INTEGER NOT NULL,
   PRIMARY KEY (surah, n)
 );

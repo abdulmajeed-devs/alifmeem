@@ -365,3 +365,71 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 .compact .btn.locate .label-long, .compact .btn.locate .label-short { display: none; }
 .surah-nav-link { display: inline-flex; align-items: center; gap: var(--s-2); }
 .surah-nav-link .flip { display: inline-flex; transform: scaleX(-1); }
+
+/* Homepage: explore rows with live values, two-column surah/dua lists */
+.explore-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--s-6); border-top: 1px solid var(--line); }
+.explore-row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: var(--s-4); padding: var(--s-4) var(--s-1); border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.explore-name { font-weight: 800; }
+.explore-value { color: var(--muted); font-size: .9rem; text-align: right; }
+.explore-row .icon { color: var(--muted); transition: transform .18s var(--ease), color .18s var(--ease); }
+.explore-row:hover .explore-name, .explore-row:hover .icon { color: var(--accent); }
+.explore-row:hover .icon { transform: translateX(3px); }
+.split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--s-6); }
+.link-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-1); }
+.link-list li { padding: var(--s-2) 0; border-bottom: 1px solid var(--line); }
+.link-list a { font-weight: 700; color: var(--ink); text-decoration: none; }
+.link-list a:hover { color: var(--accent); }
+@media (max-width: 760px) {
+  .explore-list, .split { grid-template-columns: 1fr; }
+  .explore-row { grid-template-columns: 1fr auto; }
+  .explore-value { grid-column: 1; grid-row: 2; text-align: left; }
+  .explore-row .icon { grid-row: 1 / span 2; grid-column: 2; }
+}
+
+/* Surah facts box, themes, sourced virtues */
+.surah-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 0; max-width: 860px; margin: var(--s-4) auto 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+.surah-facts > div { padding: var(--s-3) var(--s-4); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-right: -1px; margin-bottom: -1px; }
+.surah-facts dt { font-size: .75rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.surah-facts dd { margin: 2px 0 0; font-weight: 800; }
+.surah-intro { max-width: 860px; margin: var(--s-5) auto 0; }
+.sajda-mark { color: var(--accent); font-weight: 700; }
+.theme-list { display: grid; gap: var(--s-4); max-width: 860px; }
+.theme h3 { font-size: 1.05rem; margin-bottom: var(--s-1); }
+.theme p { color: var(--muted); }
+.source-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-4); max-width: 860px; }
+.source-list li { padding-bottom: var(--s-4); border-bottom: 1px solid var(--line); }
+.source-line { margin-top: var(--s-1); font-size: .85rem; font-weight: 700; color: var(--accent); }
+.weak-note { margin-top: var(--s-5); max-width: 860px; background: var(--warn-soft); }
+.weak-note h3 { color: var(--warn); }
+.weak-note ul { margin: var(--s-2) 0 0; padding-left: var(--s-5); display: grid; gap: var(--s-2); }
+
+/* Dua hub rows and single dua page */
+.dua-index { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-6); }
+.dua-index li { border-bottom: 1px solid var(--line); scroll-margin-top: var(--s-5); }
+.dua-index-row { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; column-gap: var(--s-3); padding: var(--s-3) var(--s-1); color: var(--ink); text-decoration: none; }
+.dua-index-name { font-weight: 800; }
+.dua-index-row .muted { grid-column: 1; }
+.dua-index-row .icon { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--muted); transition: transform .18s var(--ease), color .18s var(--ease); }
+.dua-index-row:hover .dua-index-name, .dua-index-row:hover .icon { color: var(--accent); }
+.dua-index-row:hover .icon { transform: translateX(3px); }
+.dua-single { max-width: 860px; margin-top: var(--s-5); padding: var(--s-6); gap: var(--s-4); }
+.dua-single .dua-ar { font-size: clamp(1.7rem, 4vw, 2.1rem); line-height: 2.2; }
+.dua-urdu { font-family: "Amiri Quran", serif; /* Phase 2 adds a Nastaliq face with the Urdu text */ font-size: 1.35rem; line-height: 2.3; text-align: right; }
+@media (max-width: 760px) { .dua-index { grid-template-columns: 1fr; } .dua-single { padding: var(--s-4); } }
+
+/* Ramadan city timetable */
+.ramadan-table .ashra-row td { background: var(--surface-2); font-weight: 800; color: var(--accent); font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+
+/* Print: a clean A4 timetable */
+@media print {
+  .masthead, .site-footer, .crumbs, .no-print, .faq, .section-title + .faq, .note-line.no-print { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .container { max-width: none; padding: 0; }
+  .section { padding-top: 12pt; content-visibility: visible; }
+  .table-scroll { border: 0; overflow: visible; }
+  .month th, .month td { padding: 3pt 6pt; border-bottom: 1px solid #bbb; }
+  .month thead th { position: static; background: #eee; color: #000; }
+  .month tr.is-today td { background: none; }
+  a { color: #000; text-decoration: none; }
+  h1 { font-size: 18pt; }
+}

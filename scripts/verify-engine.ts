@@ -3,7 +3,7 @@
 import { fetchAladhanMonth, coreFromMonth } from '../src/lib/aladhan.ts';
 import { DEFAULT_CONVENTIONS } from '../src/lib/config.ts';
 import { hhmm, pktToday } from '../src/lib/date.ts';
-import { buildDay, calculateCore, type Core } from '../src/lib/engine.ts';
+import { buildDay, calculateCore, calculateJafria, type Core } from '../src/lib/engine.ts';
 
 const cities: Record<string, [number, number]> = {
   Karachi: [24.8608, 67.0104], Lahore: [31.558, 74.3507], Islamabad: [33.7215, 73.0433],
@@ -29,7 +29,7 @@ for (const [name, [lat, lon]] of Object.entries(cities)) {
 const ref = calculateCore(24.8608, 67.0104, { y: 2026, m: 11, d: 17 });
 // salaah-times ends the night at *today's* Fajr; the site uses tomorrow's Fajr (correct for
 // tonight, ≤1 min later). Pass today's Fajr here to check the formula itself.
-const day = buildDay({ ...ref, sunrise: 409, sunset: 1064, fajr: 330, dhuhr: 737 }, 330, DEFAULT_CONVENTIONS, 'calculated');
+const day = buildDay({ ...ref, sunrise: 409, sunset: 1064, fajr: 330, dhuhr: 737 }, 330, DEFAULT_CONVENTIONS, 'calculated', calculateJafria(24.8608, 67.0104, { y: 2026, m: 11, d: 17 }));
 const got = { tahajjud: hhmm(day.tahajjud.start), ishraq: `${hhmm(day.ishraq.start)}-${hhmm(day.ishraq.end)}`, chasht: hhmm(day.chasht.start) };
 const want = { tahajjud: '01:34', ishraq: '07:09-09:32', chasht: '09:32' };
 console.log('Nafl formulas  got:', JSON.stringify(got), ' expected:', JSON.stringify(want));

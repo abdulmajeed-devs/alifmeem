@@ -49,7 +49,7 @@ export function upcomingEvents(today: YMD, offset: number, ramadan: RamadanPerio
   if (ramadan) {
     const qadr = addDays(ramadan.start, 26); // 27 Ramadan
     out.push(
-      { id: 'ramadan', name: 'Ramadan begins (first fast)', about: ramadan.announced ? 'Announced by the Ruet-e-Hilal Committee.' : 'Expected date; confirmed after moon sighting on 29 Sha\'ban.', hijri: { d: 1, m: 9 }, date: ramadan.start, night: false, daysUntil: diffDays(today, ramadan.start) },
+      { id: 'ramadan', name: 'Ramadan begins (first fast)', about: ramadan.announced ? 'Announced by the Ruet-e-Hilal Committee.' : `Expected date in Pakistan${ramadan.alternative ? ' (the Umm al-Qura calendar gives a day earlier)' : ''}; confirmed after moon sighting on 29 Sha'ban.`, hijri: { d: 1, m: 9 }, date: ramadan.start, night: false, daysUntil: diffDays(today, ramadan.start) },
       { id: 'laylat-al-qadr', name: 'Laylat al-Qadr (27th night)', about: 'Sought in the odd nights of the last ten days; the 27th is most widely observed in Pakistan.', hijri: { d: 27, m: 9 }, date: qadr, night: true, daysUntil: diffDays(today, qadr) },
       { id: 'eid-ul-fitr', name: 'Eid ul-Fitr', about: '1 Shawwal, the end of Ramadan; public holidays in Pakistan.', hijri: { d: 1, m: 10 }, date: ramadan.eid, night: false, daysUntil: diffDays(today, ramadan.eid) },
     );
