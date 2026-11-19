@@ -6,7 +6,26 @@ import type { Day, Window } from './lib/engine.ts';
 import { PROVINCE_NAMES, type Place } from './lib/repo.ts';
 import { asset } from './lib/assets.ts';
 
-export const SITE_NAME = 'Namaz Timings Pakistan';
+export const SITE_NAME = 'Alif Meem';
+
+// Drawn icons (one 1.75px stroke family), never glyphs or emoji.
+export const Icon = (p: { d: string; size?: number }) => (
+  <svg class="icon" width={p.size ?? 20} height={p.size ?? 20} viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={p.d} /></svg>
+);
+const PIN = 'M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zM12 12.2a2.6 2.6 0 1 0 0-5.2 2.6 2.6 0 0 0 0 5.2z';
+const SEARCH = 'M10.8 18.1a7.3 7.3 0 1 0 0-14.6 7.3 7.3 0 0 0 0 14.6zM16.2 16.2 21 21';
+export const ARROW = 'M5 12h14M13 6l6 6-6 6';
+const CHEVRON = 'M6 9l6 6 6-6';
+
+/** Mark: a mihrab arch, the niche that shows the prayer direction. */
+const Mark = () => (
+  <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+    <rect width="32" height="32" rx="9" fill="currentColor" opacity=".16" />
+    <path d="M9 25.5V15.2c0-4.6 3.1-8 7-10 3.9 2 7 5.4 7 10v10.3z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" />
+    <path d="M12.8 25.5v-8.6c0-2.4 1.3-4.3 3.2-5.5 1.9 1.2 3.2 3.1 3.2 5.5v8.6z" fill="currentColor" />
+  </svg>
+);
 
 const jsonLd = (data: unknown) => (
   <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} />
@@ -14,14 +33,23 @@ const jsonLd = (data: unknown) => (
 
 type LayoutProps = {
   title: string; description: string; canonical: string; noindex?: boolean;
-  ld?: unknown[]; showHeaderSearch?: boolean; children: Child;
+  ld?: unknown[]; showHeaderSearch?: boolean; hero?: Child; path?: string; children: Child;
 };
+
+/** Main navigation, centred in the header on every page. */
+export const NAV: [string, string][] = [
+  ['Upcoming events', '/islamic-events'], ['Read Surah', '/surah'], ['Ramadan countdown', '/ramadan'],
+  ['Islamic date', '/islamic-date'], ['Duas', '/duas'],
+];
+
+// Chrome prefetches same-site links as soon as the visitor hovers or presses, so pages open instantly.
+const SPECULATION = JSON.stringify({ prefetch: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: ['/api/*', '/search*', '/*\?*'] } }] }, eagerness: 'moderate' }] });
 
 export function Layout(p: LayoutProps) {
   return (
     <>
       {raw('<!doctype html>')}
-      <html lang="en">
+      <html lang="en" data-theme={process.env.FORCE_THEME || undefined}>
         <head>
           <meta charset="utf-8" />
           <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -34,21 +62,27 @@ export function Layout(p: LayoutProps) {
           <meta property="og:title" content={p.title} />
           <meta property="og:description" content={p.description} />
           <meta property="og:url" content={p.canonical} />
-          <meta name="theme-color" content="#0f6b4a" />
+          <meta name="theme-color" content="#064e3b" />
+          <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin="" />
           <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
           <link rel="stylesheet" href={asset('style.css')} />
           <script src={asset('app.js')} defer></script>
+          <script type="speculationrules" dangerouslySetInnerHTML={{ __html: SPECULATION }} />
           {(p.ld ?? []).map(jsonLd)}
         </head>
         <body>
-          <header class="site-header">
-            <div class="container header-row">
-              <a class="brand" href="/" aria-label={`${SITE_NAME} home`}>
-                <span class="brand-mark" aria-hidden="true">◐</span> {SITE_NAME}
-              </a>
-              {p.showHeaderSearch !== false && <SearchBox compact />}
-            </div>
-          </header>
+          <div class={p.hero ? 'masthead has-hero' : 'masthead'}>
+            <header class="site-header">
+              <div class="container header-row">
+                <a class="brand" href="/" aria-label={`${SITE_NAME} home`}><Mark /> {SITE_NAME}</a>
+                <nav class="header-nav" aria-label="Main">
+                  {NAV.map(([label, href]) => <a href={href} aria-current={p.path?.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+                </nav>
+                <div class="header-end">{p.showHeaderSearch !== false && <SearchBox compact />}</div>
+              </div>
+            </header>
+            {p.hero}
+          </div>
           <main>{p.children}</main>
           <Footer />
         </body>
@@ -62,12 +96,13 @@ export function SearchBox(p: { compact?: boolean }) {
     <div class={p.compact ? 'search-row compact' : 'search-row'}>
       <form class="search" action="/search" method="get" role="search">
         <label class="sr-only" for={p.compact ? 'q-head' : 'q'}>Search a city, town or village</label>
+        <Icon d={SEARCH} size={p.compact ? 18 : 20} />
         <input id={p.compact ? 'q-head' : 'q'} class="search-input" name="q" type="search"
-          placeholder="Search city, town or village…" autocomplete="off" />
+          placeholder={p.compact ? 'Search' : 'City or village'} autocomplete="off" />
         <ul class="suggest" hidden></ul>
       </form>
-      <button class="btn locate" type="button" data-locate>
-        <span aria-hidden="true">⌖</span><span class="label-long">Use my location</span><span class="label-short">Near me</span>
+      <button class="btn locate" type="button" data-locate aria-label="Use my location" title="Use my location">
+        <Icon d={PIN} size={p.compact ? 18 : 20} /><span class="label-long">Use my location</span><span class="label-short">Near me</span>
       </button>
     </div>
   );
@@ -77,9 +112,14 @@ function Footer() {
   return (
     <footer class="site-footer">
       <div class="container footer-grid">
-        <div>
-          <p class="footer-brand">{SITE_NAME}</p>
+        <div class="footer-about">
+          <p class="footer-brand"><Mark /> {SITE_NAME}</p>
           <p>Daily namaz timings for every city in Pakistan, calculated with the University of Islamic Sciences, Karachi method. Times may differ from your local mosque by 1–2 minutes; follow your mosque for jamaat times.</p>
+          <p class="footer-sources">Place data © <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0) and <a href="https://www.wikidata.org/">Wikidata</a>. Prayer times: <a href="https://aladhan.com/">AlAdhan</a>. Quran text: <a href="https://tanzil.net/">Tanzil.net</a>.</p>
+        </div>
+        <div>
+          <p class="footer-title">Explore</p>
+          <ul class="footer-links">{NAV.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
         </div>
         <div>
           <p class="footer-title">Provinces</p>
@@ -88,15 +128,19 @@ function Footer() {
           </ul>
         </div>
         <div>
-          <p class="footer-title">Sources</p>
-          <p>Place data © <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0). Reference timings: <a href="https://aladhan.com/">AlAdhan</a>.</p>
+          <p class="footer-title">Alif Meem</p>
+          <ul class="footer-links">
+            <li><a href="/about">About us</a></li>
+            <li><a href="/privacy-policy">Privacy policy</a></li>
+            <li><a href="/terms">Terms and disclaimer</a></li>
+          </ul>
         </div>
       </div>
     </footer>
   );
 }
 
-const Section = (p: { title?: string; id?: string; lead?: string; children: Child }) => (
+export const Section = (p: { title?: string; id?: string; lead?: string; children: Child }) => (
   <section class="section" id={p.id}>
     {p.title && <h2 class="section-title">{p.title}</h2>}
     {p.lead && <p class="section-lead">{p.lead}</p>}
@@ -104,16 +148,16 @@ const Section = (p: { title?: string; id?: string; lead?: string; children: Chil
   </section>
 );
 
-const crumbsLd = (items: [string, string][]) => ({
+export const crumbsLd = (items: [string, string][]) => ({
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
 });
-const faqLd = (list: { q: string; a: string }[]) => ({
+export const faqLd = (list: { q: string; a: string }[]) => ({
   '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: list.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 });
 
-const Crumbs = (p: { items: [string, string | null][] }) => (
+export const Crumbs = (p: { items: [string, string | null][] }) => (
   <nav class="crumbs" aria-label="Breadcrumb">
     {p.items.map(([name, href], i) => (
       <>{i > 0 && <span aria-hidden="true"> › </span>}{href ? <a href={href}>{name}</a> : <span>{name}</span>}</>
@@ -124,16 +168,17 @@ const Crumbs = (p: { items: [string, string | null][] }) => (
 const FiveTimes = (p: { day: Day }) => (
   <dl class="mini-times">
     {([['Fajr', p.day.fajr], ['Dhuhr', p.day.dhuhr], ['Asr', p.day.asrHanafi], ['Maghrib', p.day.maghrib], ['Isha', p.day.isha]] as const).map(([n, t]) => (
-      <div><dt>{n}</dt><dd>{h12(t).slice(0, -3)}<small>{h12(t).slice(-2).toLowerCase()}</small></dd></div>
+      <div><dt>{n}</dt><dd>{h12(t).slice(0, -3)}<small>{h12(t).slice(-2)}</small></dd></div>
     ))}
   </dl>
 );
 
-const CityCards = (p: { items: { place: Place; day: Day }[] }) => (
+const CityCards = (p: { items: { place: Place; day: Day }[]; date?: YMD }) => (
   <div class="card-grid city-grid">
     {p.items.map(({ place, day }) => (
-      <a class="card city-card" href={`/${place.slug}`}>
-        <span class="city-card-name">{place.name}</span>
+      <a class="card city-card" href={`/${place.slug}`} data-date={p.date ? ymdKey(p.date) : undefined}
+        data-times={JSON.stringify([day.fajr, day.dhuhr, day.asrHanafi, day.maghrib, day.isha])}>
+        <span class="city-card-head"><span class="city-card-name">{place.name}</span><span class="city-card-next" hidden></span></span>
         <FiveTimes day={day} />
       </a>
     ))}
@@ -153,12 +198,12 @@ function NameList(p: { places: Place[]; nearNames: Map<number, string> }) {
   );
 }
 
-function Faq(p: { list: { q: string; a: string }[] }) {
+export function Faq(p: { list: { q: string; a: string }[] }) {
   return (
     <div class="faq">
       {p.list.map((f) => (
         <details class="faq-item">
-          <summary>{f.q}</summary>
+          <summary>{f.q}<Icon d={CHEVRON} size={18} /></summary>
           <p>{f.a}</p>
         </details>
       ))}
@@ -172,7 +217,7 @@ export function HomePage(p: {
   popular: Place[]; provinces: { slug: string; name: string; count: number }[]; cityCount: number;
 }) {
   const faq = [
-    { q: 'How accurate are these namaz timings?', a: 'Times follow the University of Islamic Sciences, Karachi method used across Pakistan and match leading Pakistani timetables to within about a minute. Your local mosque may differ by 1–2 minutes.' },
+    { q: 'How accurate are these namaz timings?', a: 'Times follow the University of Islamic Sciences, Karachi method used across Pakistan. City times come from the AlAdhan service, and our own calculation for every other place agrees with it within 2 minutes. Your local mosque may differ by 1–2 minutes.' },
     { q: 'Which Asr time should I follow, Hanafi or Shafi?', a: "Most Pakistanis follow the Hanafi Asr time, which starts later. Every city page shows both, so you can follow your school of thought." },
     { q: 'When do the timings update?', a: 'Every page updates automatically at midnight Pakistan time with the new date, times and 30-day timetable.' },
     { q: 'My village is not listed. How do I get its times?', a: 'Type your village in the search box or tap “Use my location”. We cover about 149,000 places in Pakistan and show times for your exact location on the nearest city page.' },
@@ -182,26 +227,33 @@ export function HomePage(p: {
       description={`Today's namaz timings for ${p.cityCount} cities in Pakistan: Fajr, Dhuhr, Asr, Maghrib, Isha, Sehri and Iftar, updated daily. Find your city or use your location.`}
       canonical={`${p.site}/`} showHeaderSearch={false}
       ld={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: `${p.site}/`,
-        potentialAction: { '@type': 'SearchAction', target: `${p.site}/search?q={query}`, 'query-input': 'required name=query' } }, faqLd(faq)]}>
-      <section class="hero">
-        <div class="container hero-inner">
-          <p class="hero-date">{fmtDate(p.date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })} · {hijri(p.date, p.hijriOffset).text}</p>
-          <h1 class="hero-title">Namaz Timings in Pakistan Today</h1>
-          <p class="hero-lead">Accurate prayer times for {p.cityCount} cities and every village — Fajr, Dhuhr, Asr, Maghrib, Isha, Sehri and Iftar.</p>
-          <SearchBox />
-          <p class="hero-note">Times update automatically every night at 12:00 AM Pakistan time.</p>
-        </div>
-      </section>
+        potentialAction: { '@type': 'SearchAction', target: `${p.site}/search?q={query}`, 'query-input': 'required name=query' } }, faqLd(faq)]}
+      hero={
+        <section class="hero" data-cursor-light>
+          <div class="container hero-inner">
+            <h1 class="hero-title">Namaz Timings in Pakistan Today</h1>
+            <p class="hero-lead">Accurate prayer times for {p.cityCount} cities and every village, with Sehri, Iftar and the next 30 days.</p>
+            <p class="hero-date">
+              <time datetime={ymdKey(p.date)}>{fmtDate(p.date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</time>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>{hijri(p.date, p.hijriOffset).text}</span>
+            </p>
+            <SearchBox />
+            <p class="hero-note">Pakistan time <strong data-pk-clock>&nbsp;</strong> · times refresh at 12:00 AM</p>
+          </div>
+        </section>
+      }>
       <div class="container">
-        <Section title="Today in major cities" lead="Tap a city for Sunrise, Sehri, Iftar, nafl times and the 30-day timetable.">
-          <CityCards items={p.majors} />
+        <Section title="Today in major cities" id="cities" lead="The next prayer is marked in each city. Open a city for Sunrise, Sehri, Iftar, nafl times and the 30-day timetable.">
+          <CityCards items={p.majors} date={p.date} />
         </Section>
-        <Section title="Browse by province">
-          <div class="card-grid province-grid">
+        <Section title="Browse by province" id="provinces">
+          <div class="province-list">
             {p.provinces.map((pr) => (
-              <a class="card province-card" href={`/${pr.slug}`}>
+              <a class="province-row" href={`/${pr.slug}`}>
                 <span class="province-name">{pr.name}</span>
-                <span class="muted">{pr.count} cities</span>
+                <span class="province-count">{pr.count} cities</span>
+                <Icon d={ARROW} size={18} />
               </a>
             ))}
           </div>
@@ -210,13 +262,14 @@ export function HomePage(p: {
           <ul class="name-list">{p.popular.map((x) => <li><a href={`/${x.slug}`}>{x.name}</a></li>)}</ul>
         </Section>
         <Section title="How we calculate prayer times">
-          <div class="card-grid three">
-            <div class="card"><h3>Karachi method</h3><p>Fajr and Isha at 18° below the horizon, the standard method in Pakistan.</p></div>
-            <div class="card"><h3>Hanafi and Shafi Asr</h3><p>Both Asr times are shown on every city page, with Hanafi first.</p></div>
-            <div class="card"><h3>Checked daily</h3><p>City times are cross-checked with the AlAdhan service and refresh every day.</p></div>
-          </div>
+          <dl class="facts">
+            <div><dt>Karachi method</dt><dd>Fajr and Isha begin when the sun is 18° below the horizon, the standard used across Pakistan.</dd></div>
+            <div><dt>Hanafi and Shafi'i Asr</dt><dd>Both Asr times are on every city page. Hanafi, followed by most Pakistanis, is shown first.</dd></div>
+            <div><dt>Sourced from AlAdhan</dt><dd>City times come from the AlAdhan service, refreshed daily. Our own calculation for every other place agrees with it within 2 minutes.</dd></div>
+            <div><dt>Every village</dt><dd>Search any of about 149,000 places, or use your location, for times calculated at your exact spot.</dd></div>
+          </dl>
         </Section>
-        <Section title="Frequently asked questions"><Faq list={faq} /></Section>
+        <Section title="Frequently asked questions" id="faq"><Faq list={faq} /></Section>
       </div>
     </Layout>
   );
@@ -267,9 +320,9 @@ export function ProvincePage(p: {
 /** begin = Maghrib on the eve of the first fast; days = [sehriEndMs, iftarMs] per fast (UTC ms). */
 export type RamadanCountdown = { start: string; eid: string; announced: boolean; begin: number; days: [number, number][] };
 
-const ymdFromKey = (k: string): YMD => { const [y, m, d] = k.split('-').map(Number); return { y, m, d }; };
+export const ymdFromKey = (k: string): YMD => { const [y, m, d] = k.split('-').map(Number); return { y, m, d }; };
 
-function RamadanTimer(p: { r: RamadanCountdown }) {
+export function RamadanTimer(p: { r: RamadanCountdown }) {
   const start = ymdFromKey(p.r.start);
   const startText = fmtDate(start, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   return (

@@ -89,7 +89,7 @@ export function faqs(f: Facts): { q: string; a: string }[] {
   }
   list.push({
     q: `How are these prayer times calculated?`,
-    a: `Times use the University of Islamic Sciences, Karachi method (Fajr and Isha at 18°), the standard in Pakistan${p.is_city ? ', cross-checked with the AlAdhan service' : ''}. They can differ from your local mosque by 1–2 minutes.`,
+    a: `Times use the University of Islamic Sciences, Karachi method (Fajr and Isha at 18°), the standard in Pakistan${p.is_city ? ', with city times from the AlAdhan service' : ''}. They can differ from your local mosque by 1–2 minutes.`,
   });
   return list;
 }

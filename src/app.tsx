@@ -11,6 +11,10 @@ import { qibla } from './lib/geo.ts';
 import { refreshStatus } from './lib/refresh.ts';
 import { PROVINCE_NAMES, Repo, TimesSource, type Place } from './lib/repo.ts';
 import { CityPage, HomePage, NotFoundPage, ProvincePage, type RamadanCountdown } from './views.tsx';
+import { DuasPage, EventsPage, IslamicDatePage, QuranIndexPage, RamadanPage, SitePage, SurahPage } from './pages.tsx';
+import { hijriMonthDays, hijriToGregorian, upcomingEvents, HIJRI_MONTHS } from './lib/islamic.ts';
+import { DUA_GROUPS } from './lib/duas.ts';
+import { readFileSync } from 'node:fs';
 
 /** Current time; NOW_OVERRIDE (ISO string) lets you test the midnight roll-over. */
 export const now = () => (process.env.NOW_OVERRIDE ? new Date(process.env.NOW_OVERRIDE) : new Date());
@@ -26,6 +30,20 @@ export function createApp(db: DatabaseSync) {
   const cache = new LRUCache<string, Cached>({ max: Number(process.env.CACHE_MAX) || 5000 });
   const times = () => new TimesSource(repo, conv);
   const today = () => pktToday(now());
+  const bismillah = (() => { try { return JSON.parse(readFileSync('data/quran.json', 'utf8')).bismillah as string; } catch { return ''; } })();
+
+  /** Ramadan countdown data for a place, as absolute timestamps (see RamadanTimer). */
+  const ramadanFor = (target: Place, t: TimesSource, date: YMD) => {
+    const period = ramadanPeriod(date, conv.hijriOffsetDays, process.env);
+    if (!period) return null;
+    const eve = addDays(period.start, -1);
+    const countdown: RamadanCountdown = {
+      start: ymdKey(period.start), eid: ymdKey(period.eid), announced: period.announced,
+      begin: pktMs(eve, t.day(target, eve).maghrib),
+      days: t.days(target, period.start, period.days).map(({ date: d, day: x }) => [pktMs(d, x.sehriEnd), pktMs(d, x.iftar)] as [number, number]),
+    };
+    return { period, countdown };
+  };
 
   // Page cache: every GET response is kept until the next midnight in Pakistan;
   // the key includes today's date, so pages roll over automatically.
@@ -111,7 +129,9 @@ export function createApp(db: DatabaseSync) {
 
   app.get('/sitemap.xml', (c) => {
     const d = ymdKey(today());
-    const urls = [`${site}/`, ...Object.keys(PROVINCE_NAMES).map((s) => `${site}/${s}`), ...repo.allCities().map((x) => `${site}/${x.slug}`)];
+    const pages = ['/islamic-events', '/islamic-date', '/ramadan', '/surah', '/duas', '/about', '/privacy-policy', '/terms'];
+    const urls = [`${site}/`, ...pages.map((p) => `${site}${p}`), ...Object.keys(PROVINCE_NAMES).map((s) => `${site}/${s}`),
+      ...repo.allCities().map((x) => `${site}/${x.slug}`), ...repo.surahs().map((x) => `${site}/surah/${x.slug}`)];
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
       .map((u) => `<url><loc>${u}</loc><lastmod>${d}</lastmod><changefreq>daily</changefreq></url>`).join('\n')}\n</urlset>\n`;
     return c.body(xml, 200, { 'Content-Type': 'application/xml; charset=UTF-8' });
@@ -130,6 +150,90 @@ export function createApp(db: DatabaseSync) {
     const [first] = repo.search(c.req.query('q') ?? '', 1);
     return first ? c.redirect(placeUrl(first)) : c.html(<NotFoundPage site={site} />, 404);
   });
+
+  // ---------------- Content pages (registered before the /:province catch-all) ----------------
+  app.get('/islamic-events', (c) => {
+    const date = today();
+    const events = upcomingEvents(date, conv.hijriOffsetDays, ramadanPeriod(date, conv.hijriOffsetDays, process.env));
+    return c.html(<EventsPage site={site} today={date} offset={conv.hijriOffsetDays} events={events} />);
+  });
+
+  app.get('/islamic-date', (c) => {
+    const date = today();
+    let conversion: Parameters<typeof IslamicDatePage>[0]['conv'] = null;
+    const g = parseYmd(c.req.query('date'));
+    const hd = Number(c.req.query('hd')), hm = Number(c.req.query('hm')), hy = Number(c.req.query('hy'));
+    if (g) conversion = { kind: 'g2h', from: g, to: hijri(g, conv.hijriOffsetDays) };
+    else if (hd && hm && hy) conversion = { kind: 'h2g', from: `${hd} ${HIJRI_MONTHS[hm - 1] ?? ''} ${hy} AH`, to: hijriToGregorian(hy, hm, hd, conv.hijriOffsetDays) };
+    return c.html(<IslamicDatePage site={site} today={date} offset={conv.hijriOffsetDays} month={hijriMonthDays(date, conv.hijriOffsetDays)} conv={conversion} />);
+  });
+
+  app.get('/ramadan', (c) => {
+    const date = today();
+    const cities = repo.topCities(null, 16);
+    const want = c.req.query('city');
+    const city = (want && repo.cityBySlug(want)) || cities[0];
+    const t = times();
+    const rp = ramadanFor(city, t, date);
+    if (!rp) return c.html(<NotFoundPage site={site} />, 404);
+    return c.html(<RamadanPage site={site} today={date} offset={conv.hijriOffsetDays} period={rp.period} city={city} cities={cities}
+      countdown={rp.countdown} rows={t.days(city, rp.period.start, rp.period.days)} isDefaultCity={city.id === cities[0].id} />);
+  });
+
+  app.get('/surah', (c) => c.html(<QuranIndexPage site={site} surahs={repo.surahs()} />));
+
+  app.get('/surah/:slug', (c) => {
+    const s = repo.surah(c.req.param('slug'));
+    if (!s) return c.html(<NotFoundPage site={site} />, 404);
+    if (/^\d+$/.test(c.req.param('slug'))) return c.redirect(`/surah/${s.slug}`, 301);
+    return c.html(<SurahPage site={site} surah={s} ayahs={repo.ayahs(s.n)} prev={repo.surah(String(s.n - 1))} next={repo.surah(String(s.n + 1))} bismillah={bismillah} />);
+  });
+
+  app.get('/duas', (c) => {
+    const groups = DUA_GROUPS.map((g) => ({ ...g, duas: g.duas.map((d) => (d.quran ? { ...d, verses: repo.ayahs(d.quran.surah, d.quran.ayahs) } : d)) }));
+    return c.html(<DuasPage site={site} groups={groups} />);
+  });
+
+  app.get('/about', (c) => c.html(
+    <SitePage site={site} path="/about" title="About us" heading="About Alif Meem" description="Alif Meem gives accurate daily namaz timings for every city, town and village in Pakistan.">
+      <p>Alif Meem helps Muslims in Pakistan find accurate namaz times for wherever they are. Search any of about 149,000 cities, towns and villages, or use your location, and see today's Fajr, Dhuhr, Asr, Maghrib and Isha with Sehri, Iftar and the next 30 days.</p>
+      <h2>How the times are worked out</h2>
+      <p>We use the University of Islamic Sciences, Karachi method (Fajr and Isha at 18°), the standard in Pakistan, and show both Hanafi and Shafi'i Asr. Times for city pages come from the AlAdhan service; times for every other place are calculated for its exact coordinates and agree with AlAdhan within 2 minutes.</p>
+      <h2>What we don't do</h2>
+      <p>We don't publish jamaat times, which each mosque sets. Islamic dates follow the Umm al-Qura calendar until Pakistan's Ruet-e-Hilal Committee announces moon sightings, so a date can differ by a day.</p>
+      <h2>Sources</h2>
+      <p>Place names and coordinates: GeoNames (CC BY 4.0) and Wikidata. Prayer times: AlAdhan. Quran text: Tanzil.net (Uthmani); English translation by M. M. Pickthall.</p>
+    </SitePage>));
+
+  app.get('/privacy-policy', (c) => c.html(
+    <SitePage site={site} path="/privacy-policy" title="Privacy policy" heading="Privacy policy" updated="19 November 2026" description="How Alif Meem handles your information: no accounts, no tracking cookies, and location used only to find the nearest place.">
+      <p>Alif Meem is a prayer-times website. You can use every page without an account, and we do not ask for your name, email or phone number.</p>
+      <h2>Your location</h2>
+      <p>If you tap “Use my location”, your browser asks for permission first. If you allow it, your browser sends your coordinates, rounded to about one kilometre, to our server so we can find the nearest place and show its times. We do not save these coordinates in any database or link them to you.</p>
+      <h2>Cookies and tracking</h2>
+      <p>We do not set cookies and we do not use advertising or tracking scripts. Countdowns to prayers and Ramadan run on your device's clock, entirely in your browser.</p>
+      <h2>Server logs</h2>
+      <p>Like most websites, our web server keeps short-term technical logs (such as the page requested, time, browser type and IP address) to keep the site secure and working. These logs are not used to identify you and are deleted on a regular schedule.</p>
+      <h2>Third parties</h2>
+      <p>We do not sell or share personal information. Prayer-time data is fetched by our server from AlAdhan; your browser does not contact them.</p>
+      <h2>Changes</h2>
+      <p>If this policy changes, we will update this page and its date.</p>
+    </SitePage>));
+
+  app.get('/terms', (c) => c.html(
+    <SitePage site={site} path="/terms" title="Terms and disclaimer" heading="Terms and disclaimer" updated="19 November 2026" description="Terms of use and disclaimer for Alif Meem namaz timings, Islamic dates and Quran pages.">
+      <p>By using Alif Meem you agree to these terms. The site is provided free of charge for personal, non-commercial use.</p>
+      <h2>Accuracy of prayer times</h2>
+      <p>Prayer times are calculated astronomically and may differ from your local mosque by a few minutes. Forbidden-time windows are approximate. Always follow your local mosque and scholars for jamaat times and religious rulings.</p>
+      <h2>Islamic dates and events</h2>
+      <p>Hijri dates and event dates follow the Umm al-Qura calendar. In Pakistan they are confirmed by the Central Ruet-e-Hilal Committee after moon sighting and may differ by a day.</p>
+      <h2>Quran and duas</h2>
+      <p>The Arabic Quran text is the Tanzil Uthmani text, reproduced without change. Translations convey meaning and are not a substitute for the Arabic. If you are unsure about the wording of a dua, please confirm it with a qualified scholar.</p>
+      <h2>No warranty</h2>
+      <p>The site is provided “as is”, without warranties of any kind. We are not liable for any loss arising from its use.</p>
+      <h2>Attribution</h2>
+      <p>Place data © GeoNames contributors (CC BY 4.0) and Wikidata (CC0). Prayer times from AlAdhan. Quran text from Tanzil.net.</p>
+    </SitePage>));
 
   app.get('/:province', (c) => {
     const slug = c.req.param('province');
@@ -154,15 +258,10 @@ export function createApp(db: DatabaseSync) {
     const day = t.day(target, date);
     const nearPlace = target.near_id ? repo.byId(target.near_id) : null;
     const fri = (() => { for (let i = 0; i < 7; i++) { const d = addDays(date, i); if (new Date(Date.UTC(d.y, d.m - 1, d.d)).getUTCDay() === 5) return d; } return date; })();
-    const period = ramadanPeriod(date, conv.hijriOffsetDays, process.env);
+    const rp = ramadanFor(target, t, date);
+    const period = rp?.period ?? null;
+    const countdown = rp?.countdown ?? null;
     const ramadanDay = period ? t.day(target, period.start) : null;
-    // Countdown data as absolute timestamps, so the browser timer keeps running correctly
-    // (through cached pages, sleeping tabs and day changes) until Eid.
-    const countdown: RamadanCountdown | null = period && {
-      start: ymdKey(period.start), eid: ymdKey(period.eid), announced: period.announced,
-      begin: pktMs(addDays(period.start, -1), t.day(target, addDays(period.start, -1)).maghrib),
-      days: t.days(target, period.start, period.days).map(({ date: d, day: x }) => [pktMs(d, x.sehriEnd), pktMs(d, x.iftar)] as [number, number]),
-    };
     const facts: Facts = {
       place: target, provinceName: PROVINCE_NAMES[target.province], date, day,
       near: nearPlace, nearDay: nearPlace ? t.day(nearPlace, date) : null,

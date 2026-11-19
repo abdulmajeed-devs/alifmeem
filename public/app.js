@@ -77,6 +77,60 @@
     });
   });
 
+  const pkNow = () => new Date(Date.now() + 5 * 3600 * 1000); // Pakistan has no DST
+  const pkMinutes = () => { const d = pkNow(); return d.getUTCHours() * 60 + d.getUTCMinutes() + d.getUTCSeconds() / 60; };
+
+  // --- Soft light that follows the cursor on the homepage hero (mouse/trackpad only) ---
+  const lit = document.querySelector('.masthead.has-hero');
+  if (lit && matchMedia('(pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let frame = 0;
+    lit.addEventListener('pointermove', (e) => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        const r = lit.getBoundingClientRect();
+        lit.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        lit.style.setProperty('--my', `${e.clientY - r.top}px`);
+        lit.classList.add('lit');
+      });
+    });
+    lit.addEventListener('pointerleave', () => lit.classList.remove('lit'));
+  }
+
+  // --- Live Pakistan time in the hero ---
+  const clock = document.querySelector('[data-pk-clock]');
+  if (clock) {
+    const draw = () => {
+      const d = pkNow(); const h = d.getUTCHours();
+      clock.textContent = `${((h + 11) % 12) + 1}:${String(d.getUTCMinutes()).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
+    };
+    draw();
+    setInterval(draw, 15000);
+  }
+
+  // --- Next prayer marked on each city card ---
+  const NAMES = ['Fajr', 'Dhuhr', 'Asr', 'Maghrib', 'Isha'];
+  const cards = document.querySelectorAll('.city-card[data-times]');
+  if (cards.length) {
+    const mark = () => {
+      const today = pkNow().toISOString().slice(0, 10);
+      const mins = pkMinutes();
+      cards.forEach((card) => {
+        const cells = card.querySelectorAll('.mini-times > div');
+        const badge = card.querySelector('.city-card-next');
+        cells.forEach((c) => c.classList.remove('is-next'));
+        if (card.dataset.date && card.dataset.date !== today) { badge.hidden = true; return; }
+        const i = JSON.parse(card.dataset.times).findIndex((t) => t > mins);
+        if (i === -1) { badge.textContent = 'Fajr tomorrow'; badge.hidden = false; return; } // after Isha
+        cells[i]?.classList.add('is-next');
+        badge.textContent = `${NAMES[i]} next`;
+        badge.hidden = false;
+      });
+    };
+    mark();
+    setInterval(mark, 30000);
+  }
+
   // --- Ramadan countdown ---
   // Uses absolute timestamps from the server, recomputed from the clock every second,
   // so it stays correct in cached pages, background tabs and after the computer sleeps.

@@ -12,7 +12,10 @@ export type Place = {
   near_id: number | null; near_km: number | null; near_bearing: number | null;
 };
 
-const COLS = 'id, name, province, lat, lon, population, elevation, feature, is_city, rank, slug, near_id, near_km, near_bearing';
+export type Surah = { n: number; slug: string; name: string; ar_name: string; meaning: string; type: string; ayah_count: number };
+export type Ayah = { n: number; ar: string; en: string };
+
+const COLS ='id, name, province, lat, lon, population, elevation, feature, is_city, rank, slug, near_id, near_km, near_bearing';
 
 export const PROVINCE_NAMES: Record<string, string> = {
   punjab: 'Punjab',
@@ -90,6 +93,21 @@ export class Repo {
        AND lat BETWEEN ? AND ? AND lon BETWEEN ? AND ?
        ORDER BY (lat - ?) * (lat - ?) + (lon - ?) * (lon - ?) LIMIT ?`,
     ).all(p.id, p.lat - box, p.lat + box, p.lon - box, p.lon + box, p.lat, p.lat, p.lon, p.lon, limit));
+  }
+
+  // ---- Quran ----
+  surahs(): Surah[] {
+    return this.db.prepare('SELECT n, slug, name, ar_name, meaning, type, ayah_count FROM quran_surahs ORDER BY n').all() as Surah[];
+  }
+
+  surah(slugOrNumber: string): Surah | null {
+    const q = /^\d+$/.test(slugOrNumber) ? 'n = ?' : 'slug = ?';
+    return (this.db.prepare(`SELECT n, slug, name, ar_name, meaning, type, ayah_count FROM quran_surahs WHERE ${q}`).get(slugOrNumber) as Surah | undefined) ?? null;
+  }
+
+  ayahs(surah: number, only?: number[]): Ayah[] {
+    const rows = this.db.prepare('SELECT n, ar, en FROM quran_ayahs WHERE surah = ? ORDER BY n').all(surah) as Ayah[];
+    return only ? rows.filter((r) => only.includes(r.n)) : rows;
   }
 
   aladhanMonth(placeId: number, ym: string): AladhanMonth | null {

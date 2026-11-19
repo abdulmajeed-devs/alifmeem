@@ -9,7 +9,7 @@
     "build": "node scripts/build.mjs",
     "start": "node --env-file-if-exists=.env dist/server.mjs",
     "dev": "node scripts/dev.mjs",
-    "db:build": "node scripts/build-db.mjs",
+    "db:build": "node scripts/build-db.mjs && node scripts/build-quran.mjs",
     "refresh": "node --env-file-if-exists=.env dist/refresh.mjs",
     "typecheck": "tsc --noEmit",
     "verify": "node scripts/verify-engine.ts"

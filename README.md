@@ -20,6 +20,27 @@ Daily prayer times for **854 city pages** in Pakistan, plus exact times for any 
     - `content/cities/<province>/<city>.md`
     - `content/provinces/<province>.md`
 
+## Pages
+
+| URL | What |
+|---|---|
+| `/` | Homepage: search, location, today's times for major cities |
+| `/<province>` and `/<province>/<city>` | Province A–Z lists and 854 city pages; `?near=<id>` shows a village's own times |
+| `/islamic-events` | Upcoming Islamic events with expected dates and day counts |
+| `/islamic-date` | Today's Hijri date, month calendar, Gregorian↔Hijri converter |
+| `/ramadan` | Ramadan countdown, key dates, and the Sehri/Iftar timetable (`?city=` for other cities) |
+| `/surah` and `/surah/<name>` | All 114 surahs in Arabic (Tanzil Uthmani) with Pickthall's English translation |
+| `/duas` | Daily duas: Arabic, transliteration, meaning and source |
+| `/about`, `/privacy-policy`, `/terms` | Site pages, linked from the footer |
+
+The Quran text lives in `data/quran.json`, and `npm run db:build` loads it into SQLite. The Arabic is the Tanzil Uthmani text, reproduced verbatim; keep the Tanzil attribution. The English translation is Pickthall's (1930, public domain).
+
+**Speed:**
+- **Server:** gzip and ETags.
+- **Cache warm-up:** at startup, and again just after each Pakistan midnight, the server renders every city and surah page so visitors get cached pages in a few milliseconds.
+- **Navigation:** speculation rules make Chrome prefetch links on hover.
+- **Rendering:** below-the-fold sections use `content-visibility`.
+
 ## Project layout
 
 | Path | What |

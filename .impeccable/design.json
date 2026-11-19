@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-19T14:19:31.728Z",
+  "title": "Design System: Alif Meem",
+  "extensions": {
+    "colorMeta": {
+      "green-800": {
+        "role": "primary",
+        "displayName": "Deep Forest",
+        "canonical": "#064e3b",
+        "tonalRamp": [
+          "#032b21",
+          "#053b2d",
+          "#064e3b",
+          "#047857",
+          "#059669",
+          "#10b981",
+          "#a7f3d0",
+          "#ecfdf5"
+        ]
+      },
+      "green-700": {
+        "role": "primary",
+        "displayName": "Emerald",
+        "canonical": "#047857",
+        "tonalRamp": [
+          "#032b21",
+          "#053b2d",
+          "#064e3b",
+          "#047857",
+          "#059669",
+          "#10b981",
+          "#a7f3d0",
+          "#ecfdf5"
+        ]
+      },
+      "green-500": {
+        "role": "primary",
+        "displayName": "Emerald Bloom",
+        "canonical": "#10b981",
+        "tonalRamp": [
+          "#032b21",
+          "#053b2d",
+          "#064e3b",
+          "#047857",
+          "#059669",
+          "#10b981",
+          "#a7f3d0",
+          "#ecfdf5"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Emerald Accent",
+        "canonical": "#047857",
+        "tonalRamp": [
+          "#032b21",
+          "#053b2d",
+          "#064e3b",
+          "#047857",
+          "#059669",
+          "#10b981",
+          "#a7f3d0",
+          "#ecfdf5"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Pale Emerald Wash",
+        "canonical": "#ecfdf5"
+      },
+      "accent-line": {
+        "role": "primary",
+        "displayName": "Mint Line",
+        "canonical": "#a7f3d0"
+      },
+      "on-gradient-soft": {
+        "role": "primary",
+        "displayName": "Mint Mist",
+        "canonical": "#c7efdd"
+      },
+      "warn": {
+        "role": "secondary",
+        "displayName": "Burnt Amber",
+        "canonical": "#9a4a0a",
+        "tonalRamp": [
+          "#3a1c04",
+          "#5e2e07",
+          "#7c3c09",
+          "#9a4a0a",
+          "#c0661c",
+          "#e0944d",
+          "#f4cfa6",
+          "#fdf3e7"
+        ]
+      },
+      "warn-soft": {
+        "role": "secondary",
+        "displayName": "Amber Cream",
+        "canonical": "#fdf3e7"
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Mist Page",
+        "canonical": "#f6f8f7",
+        "tonalRamp": [
+          "#0c1512",
+          "#121e1a",
+          "#233630",
+          "#536660",
+          "#97aba3",
+          "#e1e8e5",
+          "#f0f4f2",
+          "#f6f8f7"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "White Surface",
+        "canonical": "#ffffff"
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Sage Wash",
+        "canonical": "#f0f4f2"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Deep Pine Ink",
+        "canonical": "#0f1f19",
+        "tonalRamp": [
+          "#0c1512",
+          "#0f1f19",
+          "#233630",
+          "#536660",
+          "#97aba3",
+          "#e1e8e5",
+          "#f0f4f2",
+          "#f6f8f7"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Slate Sage",
+        "canonical": "#536660"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e1e8e5"
+      },
+      "accent-dark": {
+        "role": "primary",
+        "displayName": "Emerald Accent (dark scheme)",
+        "canonical": "#34d399"
+      },
+      "bg-dark": {
+        "role": "neutral",
+        "displayName": "Night Pine Page (dark scheme)",
+        "canonical": "#0c1512"
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Night Pine Surface (dark scheme)",
+        "canonical": "#121e1a"
+      },
+      "green-200": {
+        "role": "primary",
+        "displayName": "Mint",
+        "canonical": "#a7f3d0"
+      },
+      "on-gradient-field": {
+        "role": "primary",
+        "displayName": "Glass Field",
+        "canonical": "rgb(255 255 255 / .12)"
+      },
+      "on-gradient-field-line": {
+        "role": "primary",
+        "displayName": "Glass Field Line",
+        "canonical": "rgb(255 255 255 / .22)"
+      },
+      "field-icon": {
+        "role": "neutral",
+        "displayName": "Field Icon",
+        "canonical": "#64776f"
+      },
+      "field-placeholder": {
+        "role": "neutral",
+        "displayName": "Field Placeholder",
+        "canonical": "#6b7d76"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Homepage hero H1 only, centred, max 18ch."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page H1 on every inner page."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section titles."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "City card names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text; tabular figures set globally."
+      },
+      "time-figure": {
+        "displayName": "Time Figure",
+        "purpose": "Today's prayer times on the city page."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase tracked data labels naming a figure (prayer names, table heads, countdown units). Never above headings."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Homepage hero lead in Mint Mist; 1.15rem also carries event names, the date-hero Gregorian line, the Ramadan page label and legal H2s."
+      },
+      "figure-lg": {
+        "displayName": "Large Figure",
+        "purpose": "Qibla bearing and event day number (1.6rem); Ramadan countdown numbers use 1.5rem at the same weight."
+      },
+      "letter": {
+        "displayName": "Group Letter",
+        "purpose": "A-Z group letters in emerald."
+      },
+      "card-title": {
+        "displayName": "Card Title",
+        "purpose": "Card H3, prose H3, footer wordmark."
+      },
+      "body-compact": {
+        "displayName": "Body Compact",
+        "purpose": "Header nav, compact and phone search text, compact timetable, Ramadan label."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Card times, chips, surah numbers, province counts, month table, sub-rows, footer, compact button."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Crumbs, hero note, small helper text."
+      },
+      "label-table": {
+        "displayName": "Table Label",
+        "purpose": "Month-table column heads, the next-prayer chip and the event month label."
+      },
+      "time-suffix": {
+        "displayName": "Time Suffix",
+        "purpose": "Uppercase AM/PM suffix in city cards."
+      },
+      "hijri-hero": {
+        "displayName": "Hijri Hero",
+        "purpose": "Today's Hijri date on the Islamic date page, emerald."
+      },
+      "countdown-hero": {
+        "displayName": "Countdown Hero",
+        "purpose": "Countdown numbers on the Ramadan page."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Ramadan note, dua source (700, emerald), footer sources."
+      },
+      "arabic-title": {
+        "displayName": "Arabic Title",
+        "purpose": "Surah Arabic name above its H1, emerald, centred."
+      },
+      "arabic-bismillah": {
+        "displayName": "Bismillah",
+        "purpose": "Opening Bismillah of a surah, emerald, centred."
+      },
+      "arabic-ayah": {
+        "displayName": "Ayah",
+        "purpose": "Running Quran text, right-aligned, line height 2.3."
+      },
+      "arabic-dua": {
+        "displayName": "Dua Arabic",
+        "purpose": "Dua Arabic text, right-aligned, line height 2.1."
+      },
+      "arabic-name": {
+        "displayName": "Arabic Name",
+        "purpose": "Arabic surah name in a surah card, emerald."
+      }
+    },
+    "gradients": [
+      {
+        "name": "masthead",
+        "value": "radial-gradient(48% 85% at 86% 70%, #10b981 0%, rgb(16 185 129 / .5) 34%, transparent 72%), linear-gradient(120deg, #064e3b 0%, #05603f 45%, #047857 100%)",
+        "purpose": "--grad: header and hero background on every page (light scheme); glow sits right of centre in the lower half."
+      },
+      {
+        "name": "masthead-dark",
+        "value": "radial-gradient(48% 85% at 86% 70%, #0fa776 0%, rgb(16 185 129 / .38) 34%, transparent 72%), linear-gradient(120deg, #043a2c 0%, #054c38 45%, #046a4d 100%)",
+        "purpose": "--grad in the dark scheme (guarded by :root:not([data-theme=\"light\"]))."
+      },
+      {
+        "name": "masthead-phone",
+        "value": "radial-gradient(70% 38% at 82% 76%, #10b981 0%, rgb(16 185 129 / .45) 35%, transparent 72%), linear-gradient(160deg, #064e3b 0%, #05603f 55%, #047857 100%)",
+        "purpose": "--grad-phone: masthead under 760px, steeper angle and a wider, shorter glow."
+      },
+      {
+        "name": "masthead-phone-dark",
+        "value": "radial-gradient(70% 38% at 82% 76%, #0fa776 0%, rgb(16 185 129 / .35) 35%, transparent 72%), linear-gradient(160deg, #043a2c 0%, #054c38 55%, #046a4d 100%)",
+        "purpose": "--grad-phone in the dark scheme."
+      },
+      {
+        "name": "cursor-light",
+        "value": "radial-gradient(closest-side, rgb(167 243 208 / .26), rgb(167 243 208 / .08) 55%, transparent)",
+        "purpose": "Homepage hero light: a 520px circle moved by transform: translate3d(var(--mx), var(--my), 0) following a fine pointer; removed under reduced motion."
+      }
+    ],
+    "shadows": [
+      {
+        "name": "soft-lift",
+        "value": "0 1px 2px rgb(6 40 30 / .05), 0 6px 20px rgb(6 40 30 / .06)",
+        "purpose": "Suggestion dropdown and hovered city card."
+      },
+      {
+        "name": "soft-lift-dark",
+        "value": "0 1px 2px rgb(0 0 0 / .35)",
+        "purpose": "Soft lift in the dark scheme."
+      },
+      {
+        "name": "gradient-lift",
+        "value": "0 8px 24px rgb(2 30 22 / .18)",
+        "purpose": "Hero search input and white button lifting off the masthead."
+      }
+    ],
+    "focus": [
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid #10b981; outline-offset: 2px; border-radius: 6px",
+        "purpose": "Every focusable element."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "House easing for every transition."
+      },
+      {
+        "name": "state",
+        "value": "180ms",
+        "purpose": "Hover, press and lift transitions on buttons, cards, rows."
+      },
+      {
+        "name": "nav-underline",
+        "value": "250ms",
+        "purpose": "Header nav underline scaleX from the left on hover and current page."
+      },
+      {
+        "name": "disclosure",
+        "value": "200ms",
+        "purpose": "FAQ chevron rotation."
+      },
+      {
+        "name": "cursor-light-fade",
+        "value": "500ms",
+        "purpose": "Hero cursor light fade-in."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1080px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ],
+    "layout": [
+      {
+        "name": "container",
+        "value": "1120px"
+      },
+      {
+        "name": "section-rhythm",
+        "value": "64px (48px on phones)"
+      },
+      {
+        "name": "header",
+        "value": "grid 1fr auto 1fr, min-height 68px; nav drops to a scrollable row under 1080px"
+      },
+      {
+        "name": "quran-column",
+        "value": "860px"
+      },
+      {
+        "name": "footer",
+        "value": "2fr 1fr 1fr 1fr; 2 columns under 1080px, 1 under 760px"
+      },
+      {
+        "name": "content-visibility",
+        "value": "auto; intrinsic 480px default, 220px letter groups, 160px ayahs"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Emerald action button used on working surfaces.",
+      "html": "<button class=\"ds-btn\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.5\"/></svg>Use my location</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 8px; height: 56px; padding: 0 24px; border: 0; border-radius: 10px; background: var(--accent, #047857); color: var(--accent-ink, #fff); font: 700 16px/1 Manrope, system-ui, sans-serif; cursor: pointer; transition: background-color .18s cubic-bezier(.16,1,.3,1), transform .18s cubic-bezier(.16,1,.3,1); } .ds-btn:hover { background: #059669; } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2px solid #10b981; outline-offset: 2px; }"
+    },
+    {
+      "name": "Masthead Search Row",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "Hero search field and inverted white location button side by side on the gradient.",
+      "html": "<div class=\"ds-mast\"><div class=\"ds-search\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg><input placeholder=\"City or village\"></div><button class=\"ds-btn-inv\">Use my location</button></div>",
+      "css": ".ds-mast { display: flex; gap: 12px; padding: 32px; background: radial-gradient(48% 85% at 86% 70%, #10b981 0%, rgb(16 185 129 / .5) 34%, transparent 72%), linear-gradient(120deg, #064e3b 0%, #05603f 45%, #047857 100%); font-family: Manrope, system-ui, sans-serif; } .ds-search { position: relative; flex: 1; display: flex; align-items: center; } .ds-search svg { position: absolute; left: 16px; color: #64776f; } .ds-search input { width: 100%; height: 56px; padding: 0 16px 0 48px; border: 1px solid transparent; border-radius: 10px; background: #fff; color: #0f1f19; font: inherit; font-size: 1rem; box-shadow: 0 8px 24px rgb(2 30 22 / .18); } .ds-search input::placeholder { color: #6b7d76; } .ds-search input:focus-visible { outline: 2px solid #10b981; outline-offset: 2px; } .ds-btn-inv { height: 56px; padding: 0 24px; border: 0; border-radius: 10px; background: #fff; color: #064e3b; font: 700 16px/1 Manrope, system-ui, sans-serif; box-shadow: 0 8px 24px rgb(2 30 22 / .18); cursor: pointer; transition: background-color .18s cubic-bezier(.16,1,.3,1); } .ds-btn-inv:hover { background: #ecfdf5; } .ds-btn-inv:focus-visible { outline: 2px solid #10b981; outline-offset: 2px; } @media (max-width: 760px) { .ds-search input { font-size: .95rem; padding-left: 42px; } .ds-search svg { left: 12px; } }"
+    },
+    {
+      "name": "Header Nav",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Centred masthead nav; a 2px mint underline scales in from the left on hover and on the current page.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Upcoming events</a><a href=\"#\" aria-current=\"page\">Read Surah</a><a href=\"#\">Ramadan countdown</a><a href=\"#\">Islamic date</a><a href=\"#\">Duas</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 32px; padding: 20px 32px; background: linear-gradient(120deg, #064e3b 0%, #05603f 45%, #047857 100%); font-family: Manrope, system-ui, sans-serif; } .ds-nav a { position: relative; padding: 8px 0; color: #c7efdd; text-decoration: none; font-weight: 600; font-size: .95rem; white-space: nowrap; transition: color .18s cubic-bezier(.16,1,.3,1); } .ds-nav a::after { content: \"\"; position: absolute; left: 0; right: 0; bottom: 2px; height: 2px; border-radius: 2px; background: #a7f3d0; transform: scaleX(0); transform-origin: left; transition: transform .25s cubic-bezier(.16,1,.3,1); } .ds-nav a:hover, .ds-nav a[aria-current=\"page\"] { color: #fff; } .ds-nav a:hover::after, .ds-nav a[aria-current=\"page\"]::after { transform: scaleX(1); } .ds-nav a:focus-visible { outline: 2px solid #10b981; outline-offset: 2px; border-radius: 6px; } @media (prefers-reduced-motion: reduce) { .ds-nav a, .ds-nav a::after { transition: none; } }"
+    },
+    {
+      "name": "City Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Signature card: a city's five times with the next prayer marked.",
+      "html": "<a class=\"ds-city\" href=\"#\"><div class=\"ds-city-head\"><span class=\"ds-city-name\">Lahore</span><span class=\"ds-chip\">Next: Asr</span></div><dl class=\"ds-mini\"><div><dt>Fajr</dt><dd>5:21<small>AM</small></dd></div><div><dt>Dhuhr</dt><dd>11:58<small>AM</small></dd></div><div class=\"is-next\"><dt>Asr</dt><dd>3:42<small>PM</small></dd></div><div><dt>Maghrib</dt><dd>5:14<small>PM</small></dd></div><div><dt>Isha</dt><dd>6:38<small>PM</small></dd></div></dl></a>",
+      "css": ".ds-city { display: block; max-width: 380px; padding: 24px 16px 16px; background: var(--surface, #fff); border: 1px solid var(--line, #e1e8e5); border-radius: 14px; color: var(--ink, #0f1f19); text-decoration: none; font: 16px/1.6 Manrope, system-ui, sans-serif; font-feature-settings: \"tnum\" 1; transition: border-color .18s cubic-bezier(.16,1,.3,1), box-shadow .18s cubic-bezier(.16,1,.3,1), transform .18s cubic-bezier(.16,1,.3,1); } .ds-city:hover { border-color: #a7f3d0; box-shadow: 0 1px 2px rgb(6 40 30 / .05), 0 6px 20px rgb(6 40 30 / .06); transform: translateY(-2px); } .ds-city:focus-visible { outline: 2px solid #10b981; outline-offset: 2px; } .ds-city-head { display: flex; justify-content: space-between; align-items: center; padding: 0 4px; margin-bottom: 16px; } .ds-city-name { font-weight: 800; font-size: 1.1rem; letter-spacing: -.01em; } .ds-chip { font-size: .75rem; font-weight: 700; color: #047857; background: #ecfdf5; border: 1px solid #a7f3d0; padding: 2px 8px; border-radius: 999px; } .ds-mini { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin: 0; text-align: center; } .ds-mini > div { padding: 8px 0; border-radius: 8px; } .ds-mini dt { font-size: .7rem; font-weight: 700; color: #536660; text-transform: uppercase; letter-spacing: .05em; } .ds-mini dd { margin: 0; font-size: .9rem; font-weight: 700; white-space: nowrap; } .ds-mini small { font-size: .62rem; font-weight: 700; letter-spacing: .02em; margin-left: 2px; color: #536660; } .ds-mini .is-next { background: #ecfdf5; } .ds-mini .is-next dt, .ds-mini .is-next dd, .ds-mini .is-next small { color: #047857; }"
+    },
+    {
+      "name": "Chip Row",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Pill chips for the Ramadan city picker and dua topics; the selected chip is solid emerald.",
+      "html": "<nav class=\"ds-chips\"><a class=\"ds-chip\" href=\"#\" aria-current=\"true\">Karachi</a><a class=\"ds-chip\" href=\"#\">Lahore</a><a class=\"ds-chip\" href=\"#\">Islamabad</a><a class=\"ds-chip\" href=\"#\">Peshawar</a></nav>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 8px; font-family: Manrope, system-ui, sans-serif; } .ds-chip { display: inline-flex; align-items: center; height: 36px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line, #e1e8e5); background: var(--surface, #fff); color: var(--ink, #0f1f19); text-decoration: none; font-weight: 600; font-size: .9rem; } .ds-chip:hover { border-color: var(--accent-line, #a7f3d0); color: var(--accent, #047857); } .ds-chip[aria-current] { background: var(--accent, #047857); border-color: var(--accent, #047857); color: var(--accent-ink, #fff); } .ds-chip:focus-visible { outline: 2px solid #10b981; outline-offset: 2px; }"
+    },
+    {
+      "name": "Event Row",
+      "kind": "custom",
+      "refersTo": "event-date",
+      "description": "Ruled event list row with a date box; the next event's box is solid emerald.",
+      "html": "<ol class=\"ds-events\"><li class=\"ds-event is-next\"><div class=\"ds-when\"><span class=\"ds-day\">12</span><span class=\"ds-mon\">Feb 2027</span></div><div><p class=\"ds-name\">Shab-e-Barat</p><p class=\"ds-meta\">Night of 11 February (evening) · 15 Shaban</p><p class=\"ds-about\">The night of the middle of Shaban.</p></div><span class=\"ds-count\">in 85 days</span></li><li class=\"ds-event\"><div class=\"ds-when\"><span class=\"ds-day\">8</span><span class=\"ds-mon\">Mar 2027</span></div><div><p class=\"ds-name\">Ramadan begins</p><p class=\"ds-meta\">8 March · 1 Ramadan</p></div><span class=\"ds-count\">in 109 days</span></li></ol>",
+      "css": ".ds-events { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line, #e1e8e5); max-width: 720px; font-family: Manrope, system-ui, sans-serif; color: var(--ink, #0f1f19); line-height: 1.6; font-feature-settings: \"tnum\" 1; } .ds-event { display: grid; grid-template-columns: 72px 1fr auto; gap: 24px; align-items: start; padding: 24px 0; border-bottom: 1px solid var(--line, #e1e8e5); } .ds-event p { margin: 0; } .ds-when { display: flex; flex-direction: column; align-items: center; padding: 8px 0; border-radius: 10px; background: var(--surface, #fff); border: 1px solid var(--line, #e1e8e5); } .ds-day { font-size: 1.6rem; font-weight: 800; line-height: 1.1; } .ds-mon { font-size: .75rem; font-weight: 700; color: var(--muted, #536660); text-transform: uppercase; letter-spacing: .04em; } .ds-event.is-next .ds-when { background: var(--accent, #047857); border-color: var(--accent, #047857); color: var(--accent-ink, #fff); } .ds-event.is-next .ds-mon { color: var(--accent-ink, #fff); } .ds-name { font-size: 1.15rem; font-weight: 800; line-height: 1.2; } .ds-meta { font-weight: 600; margin-top: 4px; } .ds-about { color: var(--muted, #536660); margin-top: 4px; } .ds-count { font-weight: 700; color: var(--accent, #047857); white-space: nowrap; padding-top: 4px; }"
+    },
+    {
+      "name": "Surah Card",
+      "kind": "card",
+      "refersTo": "surah-card",
+      "description": "Surah index card: number tile, English name and meaning, Arabic name in Amiri Quran.",
+      "html": "<a class=\"ds-surah\" href=\"#\"><span class=\"ds-snum\">36</span><span class=\"ds-snames\"><span class=\"ds-sname\">Ya-Sin</span><span class=\"ds-smeta\">Ya Sin · 83 ayahs</span></span><span class=\"ds-sar\" lang=\"ar\" dir=\"rtl\">يس</span></a>",
+      "css": ".ds-surah { display: grid; grid-template-columns: 40px 1fr auto; align-items: center; gap: 12px; max-width: 360px; padding: 12px 16px; border: 1px solid var(--line, #e1e8e5); border-radius: 10px; background: var(--surface, #fff); color: var(--ink, #0f1f19); text-decoration: none; font-family: Manrope, system-ui, sans-serif; line-height: 1.6; } .ds-surah:hover { border-color: var(--accent-line, #a7f3d0); } .ds-surah:focus-visible { outline: 2px solid #10b981; outline-offset: 2px; } .ds-snum { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 8px; background: var(--accent-soft, #ecfdf5); color: var(--accent, #047857); font-weight: 800; font-size: .9rem; } .ds-snames { display: flex; flex-direction: column; min-width: 0; } .ds-sname { font-weight: 800; } .ds-smeta { color: var(--muted, #536660); font-size: .875rem; } .ds-sar { font-family: \"Amiri Quran\", serif; font-size: 1.3rem; color: var(--accent, #047857); }"
+    },
+    {
+      "name": "Ayah",
+      "kind": "custom",
+      "refersTo": "arabic-ayah",
+      "description": "Quran reading row: right-aligned Arabic with an ornate end marker, translation beneath.",
+      "html": "<div class=\"ds-ayah\"><p class=\"ds-ar\" lang=\"ar\" dir=\"rtl\">ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ <span class=\"ds-end\">﴿٢﴾</span></p><p class=\"ds-en\"><span class=\"ds-ref\">1:2</span> Praise be to Allah, Lord of the Worlds,</p></div>",
+      "css": ".ds-ayah { max-width: 640px; padding: 24px 0; border-top: 1px solid var(--line, #e1e8e5); font-family: Manrope, system-ui, sans-serif; line-height: 1.6; color: var(--ink, #0f1f19); } .ds-ayah p { margin: 0; } .ds-ar { font-family: \"Amiri Quran\", serif; font-size: clamp(1.5rem, 3.4vw, 1.9rem); line-height: 2.3; text-align: right; } .ds-end { color: var(--accent, #047857); white-space: nowrap; } .ds-en { margin-top: 12px; color: var(--muted, #536660); max-width: 70ch; } .ds-ref { font-weight: 800; color: var(--accent, #047857); margin-right: 4px; }"
+    },
+    {
+      "name": "Today Times Table",
+      "kind": "custom",
+      "refersTo": "time-figure",
+      "description": "City page table with next-prayer bar and current row in emerald.",
+      "html": "<div class=\"ds-today\"><p class=\"ds-next\">Next: Asr at 3:42 PM</p><table><tr><th>Fajr</th><td>5:21 AM</td></tr><tr><th>Dhuhr</th><td>11:58 AM</td></tr><tr class=\"current\"><th>Asr</th><td>3:42 PM</td></tr><tr><th>Maghrib</th><td>5:14 PM</td></tr></table></div>",
+      "css": ".ds-today { max-width: 420px; padding: 24px; background: #fff; border: 1px solid #e1e8e5; border-radius: 14px; font: 16px/1.6 Manrope, system-ui, sans-serif; font-feature-settings: \"tnum\" 1; color: #0f1f19; } .ds-next { margin: 0 0 12px; padding: 12px 16px; border-radius: 10px; background: #ecfdf5; color: #047857; font-weight: 700; } .ds-today table { width: 100%; border-collapse: collapse; font-size: 1.2rem; } .ds-today th { text-align: left; font-weight: 500; padding: 12px 0; } .ds-today td { text-align: right; font-weight: 700; padding: 12px 0; } .ds-today tr + tr { border-top: 1px solid #e1e8e5; } .ds-today tr.current th, .ds-today tr.current td { color: #047857; font-weight: 800; }"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "refersTo": "faq-item",
+      "description": "Native disclosure block with a rotating drawn chevron.",
+      "html": "<details class=\"ds-faq\" open><summary>When do the timings update?<svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></summary><p>Every page updates automatically at midnight Pakistan time.</p></details>",
+      "css": ".ds-faq { max-width: 560px; background: #fff; border: 1px solid #e1e8e5; border-radius: 10px; padding: 16px 24px; font: 16px/1.6 Manrope, system-ui, sans-serif; color: #0f1f19; } .ds-faq[open] { border-color: #a7f3d0; } .ds-faq summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; } .ds-faq summary::-webkit-details-marker { display: none; } .ds-faq summary svg { color: #047857; transition: transform .2s cubic-bezier(.16,1,.3,1); } .ds-faq[open] summary svg { transform: rotate(180deg); } .ds-faq summary:focus-visible { outline: 2px solid #10b981; outline-offset: 2px; border-radius: 6px; } .ds-faq p { margin: 12px 0 0; color: #536660; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Green Masthead Timetable",
+    "overview": "Alif Meem plays the prayer-times category standard straight and finishes it to the level of the leading Athan apps. A deep green to emerald gradient owns the top of every page and carries the brand; below it, everything is a calm, white working surface where the times themselves are the content. The first screen on the homepage answers \"what time is it here\" with no decoration between the visitor and the answer: date, search, location, then the cities.\n\nDensity is moderate and even: one container, one spacing scale and one section rhythm on every page, so a province page, a surah and the duas feel like the same book opened at a different place. Figures are always tabular. Colour beyond the masthead is spent sparingly: the accent marks links, focus, the next or selected item, and the Arabic script, and only one item per group ever takes the solid or washed marker. Arabic is set in its own Quranic face with generous leading, never in Manrope. Motion is light: short state transitions, a nav underline that draws in, and, on the homepage hero only, a soft light that follows a fine pointer.\n\nThe system ships a full dark scheme driven by `prefers-color-scheme`. The dark block is guarded by `:root:not([data-theme=\"light\"])`, so `data-theme=\"light\"` on the html element forces the light scheme (the server sets it from FORCE_THEME for testing). The dark scheme keeps the same gradient masthead in a deeper key and switches the accent to a brighter emerald for contrast.",
+    "keyCharacteristics": [
+      "Green gradient masthead on every page; white (or deep green-black) working surfaces below it.",
+      "One emerald accent for links, focus rings, the next or selected item, and Arabic script.",
+      "Manrope, self-hosted variable, heavy (800) headings with tight negative tracking; tabular figures everywhere.",
+      "Amiri Quran, self-hosted Arabic subset, for every line of Arabic, right-aligned with 2.1 to 2.3 line height.",
+      "Hairline borders define surfaces; shadows are reserved for floating or hovered elements.",
+      "Drawn SVG icons in a single 1.75px stroke family.",
+      "Light motion only; every transition is turned off under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The One Marker Rule",
+        "body": "The solid accent fill or the pale wash marks one thing per group: the next prayer in a card, the current row in a table, today in a month, the next event in the list, the selected city chip. Never mark two competing items in the same group.",
+        "section": "colors"
+      },
+      {
+        "name": "The Gradient Stays Up Top Rule",
+        "body": "The gradient belongs to the masthead. Working surfaces below it are flat neutrals; the green appears there only as the accent and its pale wash.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Every time and number is tabular. Set it once on the body; never override it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Labels Label Data Rule",
+        "body": "Small uppercase tracked text exists only to name a figure directly beneath or beside it. It never sits above a heading as a category tag.",
+        "section": "typography"
+      },
+      {
+        "name": "The Arabic Voice Rule",
+        "body": "Every Arabic string is set in Amiri Quran at weight 400 with `lang=\"ar\" dir=\"rtl\"`, never bold, never tracked, never in Manrope, and with a line height of at least 1.6 (2.1 to 2.3 for running text).",
+        "section": "typography"
+      },
+      {
+        "name": "The Border First Rule",
+        "body": "A resting surface gets a 1px hairline, not a shadow. Shadow is a response to floating or hover.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the gradient masthead on every page, with white (on-gradient) and Mint Mist (on-gradient-soft) as the only text colours on it.",
+      "**Do** mark exactly one next, current or selected item per group with the accent fill or its pale wash.",
+      "**Do** keep search and the location button side by side at equal height (56px hero, 42px header) at every width; in the header the button is a 42px icon-only square.",
+      "**Do** use the spacing scale and the 64px section rhythm; never introduce one-off gaps.",
+      "**Do** draw icons as inline SVG in the 1.75px round-cap stroke family, coloured with currentColor.",
+      "**Do** set every Arabic string in Amiri Quran with `lang=\"ar\" dir=\"rtl\"` and generous line height.",
+      "**Do** keep motion to 180ms state transitions (250ms for the nav underline) on `cubic-bezier(.16, 1, .3, 1)`, animate only transform and opacity for anything that moves, and turn it all off under reduced motion.",
+      "**Do** give long, repeated below-fold blocks `content-visibility: auto` with an intrinsic size.",
+      "**Do** define both light and dark values for any new colour token."
+    ],
+    "donts": [
+      "**Don't** use emoji or text glyphs as icons. The ornate ayah brackets are Quranic script, not icons.",
+      "**Don't** put eyebrow or kicker labels above headings; uppercase tracked text only labels figures.",
+      "**Don't** use gradient text, glass or blur panels, or rows of icon tiles in cards.",
+      "**Don't** carry the gradient onto working surfaces below the masthead.",
+      "**Don't** shadow resting cards; use the hairline border.",
+      "**Don't** add a second accent hue; amber is reserved for forbidden-time caution.",
+      "**Don't** set Arabic in Manrope, in bold, or with letter spacing.",
+      "**Don't** add heavy or decorative animation; the hero cursor light is the one ambient effect."
+    ]
+  }
+}

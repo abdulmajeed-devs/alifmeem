@@ -31,3 +31,21 @@ CREATE TABLE IF NOT EXISTS aladhan_months (
   fetched_at TEXT    NOT NULL,
   PRIMARY KEY (place_id, ym)
 );
+
+-- Quran: Arabic (Tanzil Uthmani, verbatim) + English (M. M. Pickthall, 1930, public domain).
+CREATE TABLE IF NOT EXISTS quran_surahs (
+  n           INTEGER PRIMARY KEY,
+  slug        TEXT    NOT NULL UNIQUE,  -- "yaseen"
+  name        TEXT    NOT NULL,         -- "Yaseen"
+  ar_name     TEXT    NOT NULL,
+  meaning     TEXT    NOT NULL,
+  type        TEXT    NOT NULL,         -- Meccan / Medinan
+  ayah_count  INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS quran_ayahs (
+  surah INTEGER NOT NULL,
+  n     INTEGER NOT NULL,
+  ar    TEXT    NOT NULL,
+  en    TEXT    NOT NULL,
+  PRIMARY KEY (surah, n)
+);
