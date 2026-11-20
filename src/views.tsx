@@ -28,6 +28,21 @@ const Mark = () => (
   </svg>
 );
 
+/**
+ * The card's own top edge as a pointed four-centred (Mughal) arch, the mihrab niche: the side walls rise straight into
+ * convex shoulders that meet at a point under the star finial. Stretches to the card's width; the stroke stays 1px.
+ */
+const ARCH_D = 'M0 10C0 5.4 20 3 38 1.7C44 1.2 48.4 .55 50 0C51.6 .55 56 1.2 62 1.7C80 3 100 5.4 100 10';
+export const ArchTop = () => (
+  <>
+    <svg class="arch-cap" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+      <path class="fill" d={`${ARCH_D}Z`} /><path class="line" d={ARCH_D} />
+    </svg>
+    <span class="arch-finial" aria-hidden="true"></span>
+  </>
+);
+export const STAR_D = 'M12 1L15.22 4.22L19.78 4.22L19.78 8.78L23 12L19.78 15.22L19.78 19.78L15.22 19.78L12 23L8.78 19.78L4.22 19.78L4.22 15.22L1 12L4.22 8.78L4.22 4.22L8.78 4.22Z';
+
 const jsonLd = (data: unknown) => (
   <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} />
 );
@@ -50,7 +65,7 @@ export function Layout(p: LayoutProps) {
   return (
     <>
       {raw('<!doctype html>')}
-      <html lang="en" data-theme={process.env.FORCE_THEME || undefined}>
+      <html lang="en" data-theme={process.env.FORCE_THEME || undefined} data-static={process.env.FORCE_STATIC ? "" : undefined}>
         <head>
           <meta charset="utf-8" />
           <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -177,10 +192,14 @@ const FiveTimes = (p: { day: Day }) => (
 const CityCards = (p: { items: { place: Place; day: Day }[]; date?: YMD }) => (
   <div class="card-grid city-grid">
     {p.items.map(({ place, day }) => (
-      <a class="card city-card" href={`/${place.slug}`} data-date={p.date ? ymdKey(p.date) : undefined}
+      <a class="city-card" href={`/${place.slug}`} data-date={p.date ? ymdKey(p.date) : undefined}
         data-times={JSON.stringify([day.fajr, day.dhuhr, day.asrHanafi, day.maghrib, day.isha])}>
-        <span class="city-card-head"><span class="city-card-name">{place.name}</span><span class="city-card-next" hidden></span></span>
-        <FiveTimes day={day} />
+        <div class="card arch arch-sm">
+          <ArchTop />
+          <span class="city-card-head"><span class="city-card-name">{place.name}</span><span class="city-card-next" hidden></span></span>
+          <FiveTimes day={day} />
+          {p.date && <span class="day-track" aria-hidden="true"><i></i><b></b></span>}
+        </div>
       </a>
     ))}
   </div>
@@ -205,7 +224,7 @@ export function Faq(p: { list: { q: string; a: string }[] }) {
       {p.list.map((f) => (
         <details class="faq-item">
           <summary>{f.q}<Icon d={CHEVRON} size={18} /></summary>
-          <p>{f.a}</p>
+          <div class="faq-a"><p>{f.a}</p></div>
         </details>
       ))}
     </div>
@@ -218,6 +237,7 @@ export function HomePage(p: {
   popular: Place[]; provinces: { slug: string; name: string; count: number }[]; cityCount: number;
   explore: { hijri: string; nextEvent: { name: string; days: number } | null; ramadanDays: number | null; ramadanYear: number | null };
   surahs: { slug: string; name: string; meaning: string }[]; duas: { slug: string; title: string }[];
+  az: { letter: string; letters: string[]; cities: { name: string; url: string; note: string | null }[] }; noindex?: boolean;
 }) {
   const inDays = (n: number) => (n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`);
   const faq = [
@@ -232,7 +252,7 @@ export function HomePage(p: {
   return (
     <Layout title={`Namaz Timings Pakistan Today – Prayer Times for ${p.cityCount} Cities`}
       description={`Today's namaz timings for ${p.cityCount} cities in Pakistan: Fajr, Dhuhr, Asr, Maghrib, Isha, Sehri and Iftar, updated daily. Find your city or use your location.`}
-      canonical={`${p.site}/`} showHeaderSearch={false}
+      canonical={`${p.site}/`} noindex={p.noindex} showHeaderSearch={false}
       ld={[{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: `${p.site}/`,
         potentialAction: { '@type': 'SearchAction', target: `${p.site}/search?q={query}`, 'query-input': 'required name=query' } }, faqLd(faq)]}
       hero={
@@ -277,6 +297,17 @@ export function HomePage(p: {
         </Section>
         <Section title="Popular cities">
           <ul class="name-list">{p.popular.map((x) => <li><a href={`/${x.slug}`}>{x.name}</a></li>)}</ul>
+        </Section>
+        <Section title="Cities A to Z" id="a-z" lead={`All ${p.cityCount} city pages by first letter. Pick a letter to list its cities.`}>
+          <nav class="letter-bar az-bar" aria-label="Cities by first letter" data-az>
+            {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map((L) => p.az.letters.includes(L)
+              ? <a href={`/?letter=${L.toLowerCase()}#a-z`} data-letter={L} aria-current={L === p.az.letter ? 'true' : undefined} aria-label={`Cities starting with ${L}`}>{L}</a>
+              : <span class="az-off" aria-hidden="true">{L}</span>)}
+          </nav>
+          <div class="az-list" data-az-list aria-live="polite">
+            <p class="az-head"><strong>{p.az.letter}</strong> · {p.az.cities.length} {p.az.cities.length === 1 ? 'city' : 'cities'}</p>
+            <ul class="name-list">{p.az.cities.map((x) => <li><a href={x.url}>{x.name}{x.note ? <span class="muted"> · {x.note}</span> : ''}</a></li>)}</ul>
+          </div>
         </Section>
         <div class="split">
           <Section title="Popular surahs">
@@ -373,6 +404,47 @@ export function RamadanTimer(p: { r: RamadanCountdown }) {
     </div>
   );
 }
+/**
+ * The sun's path over the day: altitude follows a cosine around solar noon (Dhuhr), crossing the horizon
+ * at Sunrise and Maghrib. Drawn from 40 minutes before Fajr to 40 minutes after Isha. app.js marks "now".
+ */
+function DayArc(p: { day: Day; name: string }) {
+  const d = p.day;
+  const W = 400, padX = 12, top = 18, horizon = 94, below = 24;
+  const t0 = d.fajr - 40, t1 = d.isha + 40;
+  const c0 = Math.cos((2 * Math.PI * (d.sunrise - d.dhuhr)) / 1440);
+  const alt = (t: number) => Math.cos((2 * Math.PI * (t - d.dhuhr)) / 1440) - c0;
+  const max = 1 - c0, minAbs = Math.max(-alt(t0), -alt(t1), 0.01);
+  const x = (t: number) => padX + ((t - t0) / (t1 - t0)) * (W - 2 * padX);
+  const y = (t: number) => { const a = alt(t); return a >= 0 ? horizon - (a / max) * (horizon - top) : horizon + (-a / minAbs) * below; };
+  const pts = (from: number, to: number, n: number) => Array.from({ length: n + 1 }, (_, i) => from + ((to - from) * i) / n);
+  const f1 = (v: number) => v.toFixed(1);
+  const curve = pts(t0, t1, 90).map((t, i) => `${i ? 'L' : 'M'}${f1(x(t))} ${f1(y(t))}`).join('');
+  const daylight = pts(d.sunrise, d.maghrib, 60).map((t, i) => `${i ? 'L' : 'M'}${f1(x(t))} ${f1(y(t))}`).join('') + 'Z';
+  const marks: [string, number][] = [['Fajr', d.fajr], ['Sunrise', d.sunrise], ['Dhuhr', d.dhuhr], ['Asr', d.asrHanafi], ['Maghrib', d.maghrib], ['Isha', d.isha]];
+  const geo = { t0, t1, W, padX, top, horizon, below, dhuhr: d.dhuhr, c0, max, minAbs };
+  return (
+    <svg class="day-arc" viewBox={`0 0 ${W} ${horizon + below + 6}`} role="img" data-arc={JSON.stringify(geo)}
+      aria-label={`The sun's path over ${p.name} today: Fajr ${h12(d.fajr)}, Sunrise ${h12(d.sunrise)}, Dhuhr ${h12(d.dhuhr)}, Asr ${h12(d.asrHanafi)}, Maghrib ${h12(d.maghrib)}, Isha ${h12(d.isha)}`}>
+      <defs>
+        <linearGradient id="arc-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="arc-grad-top" /><stop offset="1" class="arc-grad-bottom" /></linearGradient>
+        <clipPath id="arc-clip"><rect x="0" y="-20" width="0" height="200" /></clipPath>
+      </defs>
+      <path d={daylight} fill="url(#arc-grad)" />
+      <line class="arc-horizon" x1="0" x2={W} y1={horizon} y2={horizon} />
+      <path class="arc-path" d={curve} />
+      <path class="arc-done" d={curve} pathLength="1" clip-path="url(#arc-clip)" />
+      {marks.map(([n, t]) => <circle class="arc-dot" data-name={n} cx={f1(x(t))} cy={f1(y(t))} r="4"><title>{n} {h12(t)}</title></circle>)}
+      <text class="arc-label" x={f1(x(d.sunrise) - 8)} y={horizon - 7} text-anchor="end">Sunrise</text>
+      <text class="arc-label" x={f1(x(d.maghrib) + 8)} y={horizon - 7} text-anchor="start">Sunset</text>
+      <g class="arc-sun" transform={`translate(${f1(x(d.dhuhr))} ${top})`}>
+        <circle class="arc-sun-glow" r="13" />
+        <path class="arc-sun-star" d={STAR_D} transform="translate(-8 -8) scale(.667)" />
+      </g>
+    </svg>
+  );
+}
+
 const win = (w: Window) => `${h12(w.start)} – ${h12(w.end)}`;
 const durShort = (min: number) => `${Math.floor(min / 60)}h ${String(min % 60).padStart(2, '0')}m`;
 const diffLabel = (d: number) => (d === 0 ? 'same time' : `${Math.abs(d)} min ${d > 0 ? 'later' : 'earlier'}`);
@@ -412,13 +484,17 @@ export function CityPage(p: {
           <p class="page-sub">{dateLong} · {hijri(f.date, p.hijriOffset).text}</p>
           {local && <p class="notice">Showing times for your location, {local.name}, about {Math.round(local.near_km ?? 0)} km from {city.name}. <a href={`/${city.slug}`}>See {city.name} times</a></p>}
           <div class="page-actions">
-            <button class="btn locate" type="button" data-locate><span aria-hidden="true">⌖</span> Use my location for exact times</button>
+            <button class="btn locate" type="button" data-locate><Icon d={PIN} size={18} /> Use my location for exact times</button>
           </div>
         </header>
 
         <div class="today-grid">
-          <section class="card today" id="today" data-date={ymdKey(f.date)} data-times={JSON.stringify(prayers)}>
-            <p class="next" id="next" hidden></p>
+          <section class="card arch today" id="today" data-date={ymdKey(f.date)} data-times={JSON.stringify(prayers)}>
+            <ArchTop />
+            <div class="today-head">
+              <h2 class="card-title">Today in {target.name}</h2>
+            </div>
+            <DayArc day={day} name={target.name} />
             <table class="times">
               <caption class="sr-only">Prayer times today in {target.name}</caption>
               <tbody>
@@ -427,35 +503,60 @@ export function CityPage(p: {
               </tbody>
             </table>
           </section>
-          <div class="side-cards">
-            <section class="card">
-              <h2 class="card-title">Sehri &amp; Iftar</h2>
-              {p.ramadan && <RamadanTimer r={p.ramadan} />}
-              <table class="times compact"><tbody>
-                <tr><th scope="row">Sehri ends</th><td>{h12(day.sehriEnd)}</td></tr>
-                <tr><th scope="row">Iftar</th><td>{h12(day.iftar)}</td></tr>
-                <tr class="sub"><th scope="row">Sehri ends (Jafria)</th><td>{h12(day.jafria.sehriEnd)}</td></tr>
-                <tr class="sub"><th scope="row">Iftar (Jafria)</th><td>{h12(day.jafria.iftar)}</td></tr>
-              </tbody></table>
-            </section>
-            <section class="card">
-              <h2 class="card-title">Nafl prayers</h2>
-              <table class="times compact"><tbody>
-                <tr><th scope="row">Tahajjud</th><td>{win(day.tahajjud)}</td></tr>
-                <tr><th scope="row">Ishraq</th><td>{win(day.ishraq)}</td></tr>
-                <tr><th scope="row">Chasht</th><td>{win(day.chasht)}</td></tr>
-              </tbody></table>
-            </section>
-            <section class="card warn">
-              <h2 class="card-title">Forbidden times</h2>
-              <table class="times compact"><tbody>
-                <tr><th scope="row">After sunrise</th><td>{win(day.forbidden.sunrise)}</td></tr>
-                <tr><th scope="row">Zawal</th><td>{win(day.forbidden.zawal)}</td></tr>
-                <tr><th scope="row">Before sunset</th><td>{win(day.forbidden.sunset)}</td></tr>
-              </tbody></table>
-            </section>
+          <div class="side-stack">
+          <section class="card arch next-card" id="next-prayer"
+            data-next={JSON.stringify({ date: ymdKey(f.date), friday: new Date(Date.UTC(f.date.y, f.date.m - 1, f.date.d)).getUTCDay() === 5,
+              times: [['Fajr', day.fajr], ['Dhuhr', day.dhuhr], ['Asr', day.asrHanafi], ['Maghrib', day.maghrib], ['Isha', day.isha]],
+              tomorrowFajr: p.month[1]?.day.fajr ?? null })}>
+            <ArchTop />
+            <h2 class="card-title">Next prayer in {target.name}</h2>
+            <p class="next-big"><span class="next-big-name" data-n-name>&nbsp;</span> <span class="next-big-at" data-n-at></span></p>
+            <div class="ramadan-clock next-clock" aria-hidden="true">
+              {(['hours', 'min', 'sec'] as const).map((u) => (
+                <div class="ramadan-unit"><span class="ramadan-num" data-n={u}>--</span><span class="ramadan-unit-label">{u}</span></div>
+              ))}
+            </div>
+            <p class="next-then" data-n-then>&nbsp;</p>
+            <p class="sr-only" data-n-status aria-live="polite"></p>
+          </section>
+          <section class="card">
+            <h2 class="card-title">Sehri &amp; Iftar</h2>
+            <table class="times compact"><tbody>
+              <tr><th scope="row">Sehri ends</th><td>{h12(day.sehriEnd)}</td></tr>
+              <tr><th scope="row">Iftar</th><td>{h12(day.iftar)}</td></tr>
+              <tr><th scope="row">Fast length</th><td>{durShort(day.iftar - day.sehriEnd)}</td></tr>
+              <tr class="sub"><th scope="row">Sehri ends (Jafria)</th><td>{h12(day.jafria.sehriEnd)}</td></tr>
+              <tr class="sub"><th scope="row">Iftar (Jafria)</th><td>{h12(day.jafria.iftar)}</td></tr>
+            </tbody></table>
+          </section>
           </div>
+          <section class="card">
+            <h2 class="card-title">Nafl prayers</h2>
+            <table class="times compact"><tbody>
+              <tr><th scope="row">Tahajjud</th><td>{win(day.tahajjud)}</td></tr>
+              <tr><th scope="row">Ishraq</th><td>{win(day.ishraq)}</td></tr>
+              <tr><th scope="row">Chasht</th><td>{win(day.chasht)}</td></tr>
+            </tbody></table>
+          </section>
+          <section class="card warn">
+            <h2 class="card-title">Forbidden times</h2>
+            <table class="times compact"><tbody>
+              <tr><th scope="row">After sunrise</th><td>{win(day.forbidden.sunrise)}</td></tr>
+              <tr><th scope="row">Zawal</th><td>{win(day.forbidden.zawal)}</td></tr>
+              <tr><th scope="row">Before sunset</th><td>{win(day.forbidden.sunset)}</td></tr>
+            </tbody></table>
+          </section>
         </div>
+
+        {p.ramadan && (
+          <Section title={`Ramadan ${p.ramadan.start.slice(0, 4)} countdown`} id="ramadan-countdown">
+            <div class="card arch arch-xl ramadan-band">
+              <ArchTop />
+              <RamadanTimer r={p.ramadan} />
+              <p class="ramadan-band-link"><a href={`/ramadan/${city.slug}`}>{city.name} Ramadan timetable</a> · <a href="/ramadan">Ramadan countdown</a></p>
+            </div>
+          </Section>
+        )}
 
         <Section title={`${target.name} prayer timetable – next 30 days`} id="timetable">
           <div class="table-scroll">
@@ -516,7 +617,7 @@ export function CityPage(p: {
         )}
 
         {p.preview && (
-          <Section title={`Ramadan ${p.preview.period.start.y} in ${target.name}`} id="ramadan">
+          <Section title={`Ramadan ${p.preview.period.start.y} in ${target.name}`} id="ramadan-preview">
             <dl class="facts">
               <div><dt>{p.preview.period.announced ? 'First fast' : 'Expected first fast'}</dt><dd>{fmtDate(p.preview.period.start, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}{p.preview.period.alternative ? ` (or ${fmtDate(p.preview.period.alternative, { weekday: 'short', day: 'numeric', month: 'short' })} after moon sighting)` : ''}</dd></div>
               <div><dt>First day Sehri and Iftar</dt><dd>Hanafi {h12(p.preview.first.sehriEnd)} and {h12(p.preview.first.iftar)} · Jafria {h12(p.preview.first.jafria.sehriEnd)} and {h12(p.preview.first.jafria.iftar)}</dd></div>
@@ -547,7 +648,7 @@ export function CityPage(p: {
               <svg viewBox="0 0 100 100" class="compass" role="img" aria-label={`Qibla ${f.qibla.bearing} degrees from north`}>
                 <circle cx="50" cy="50" r="46" class="compass-ring" />
                 <text x="50" y="14" class="compass-n">N</text>
-                <g transform={`rotate(${f.qibla.bearing} 50 50)`}>
+                <g class="compass-turn" style={`--bearing:${f.qibla.bearing}deg`}>
                   <line x1="50" y1="50" x2="50" y2="16" class="compass-needle" />
                   <circle cx="50" cy="16" r="4" class="compass-tip" />
                 </g>

@@ -34,6 +34,10 @@
   --warn: #9a4a0a; --warn-soft: #fdf3e7;
   --shadow: 0 1px 2px rgb(6 40 30 / .05), 0 6px 20px rgb(6 40 30 / .06);
   --ease: cubic-bezier(.16, 1, .3, 1);
+  --ah-sm: 34px; --ah-lg: 56px; --ah-xl: 72px;
+  --arch-ink: color-mix(in srgb, var(--g-700) 75%, var(--line));
+  --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1L15.22 4.22L19.78 4.22L19.78 8.78L23 12L19.78 15.22L19.78 19.78L15.22 19.78L12 23L8.78 19.78L4.22 19.78L4.22 15.22L1 12L4.22 8.78L4.22 4.22L8.78 4.22Z'/%3E%3C/svg%3E");
+  --lift: drop-shadow(0 10px 18px rgb(6 40 30 / .10)) drop-shadow(0 2px 3px rgb(6 40 30 / .06));
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -45,6 +49,8 @@
     --bg: #0c1512; --surface: #121e1a; --surface-2: #172621; --ink: #e6efeb; --muted: #97aba3; --line: #233630;
     --accent: #34d399; --accent-ink: #052e22; --accent-soft: #123528; --accent-line: #1f5a44;
     --warn: #f2b277; --warn-soft: #2e2318; --shadow: 0 1px 2px rgb(0 0 0 / .35);
+    --lift: drop-shadow(0 10px 18px rgb(0 0 0 / .35)) drop-shadow(0 2px 3px rgb(0 0 0 / .25));
+    --arch-ink: color-mix(in srgb, #34d399 40%, #233630);
     color-scheme: dark;
   }
 }
@@ -65,6 +71,9 @@ p { margin: 0; }
 
 /* Masthead: the green gradient that carries the brand on every page */
 .masthead { position: relative; background: var(--grad); color: var(--on-grad); isolation: isolate; }
+.masthead::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: .11;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56' fill='none' stroke='%23fff' stroke-width='1'%3E%3Cpath d='M28 14L32.1 18.1L37.9 18.1L37.9 23.9L42 28L37.9 32.1L37.9 37.9L32.1 37.9L28 42L23.9 37.9L18.1 37.9L18.1 32.1L14 28L18.1 23.9L18.1 18.1L23.9 18.1ZM28 0V14M28 42V56M0 28H14M42 28H56M0 0L18.1 18.1M56 0L37.9 18.1M56 56L37.9 37.9M0 56L18.1 37.9'/%3E%3C/svg%3E") 0 0 / 56px 56px;
+  -webkit-mask-image: radial-gradient(62% 150% at 90% 70%, #000 8%, transparent 74%); mask-image: radial-gradient(62% 150% at 90% 70%, #000 8%, transparent 74%); }
 .site-header { position: relative; z-index: 2; }
 .header-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: var(--s-5); min-height: 68px; padding-top: var(--s-2); padding-bottom: var(--s-2); }
 .brand { display: inline-flex; align-items: center; gap: var(--s-2); font-weight: 800; font-size: 1.125rem; letter-spacing: -.01em; color: inherit; text-decoration: none; justify-self: start; }
@@ -84,6 +93,8 @@ p { margin: 0; }
 .search > .icon { position: absolute; left: var(--s-4); color: #64776f; pointer-events: none; }
 .search-input { width: 100%; height: 56px; padding: 0 var(--s-4) 0 48px; border: 1px solid transparent; border-radius: var(--radius-sm); background: #fff; color: #0f1f19; font: inherit; font-size: 1rem; box-shadow: 0 8px 24px rgb(2 30 22 / .18); }
 .search-input::placeholder { color: #6b7d76; }
+.search-input { transition: box-shadow .2s var(--ease), border-color .2s var(--ease); }
+.search-input:focus { outline: none; border-color: var(--g-500); box-shadow: 0 0 0 4px rgb(167 243 208 / .45), 0 8px 24px rgb(2 30 22 / .18); }
 .compact .search-input { height: 42px; padding-left: 40px; font-size: .95rem; background: rgb(255 255 255 / .12); border-color: rgb(255 255 255 / .22); color: #fff; box-shadow: none; }
 .compact .search-input::placeholder { color: var(--on-grad-soft); }
 .compact .search > .icon { left: var(--s-3); color: var(--on-grad-soft); }
@@ -144,10 +155,14 @@ p { margin: 0; }
 .card-grid { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 
 /* City cards: five times, next prayer marked */
-.city-grid { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
-.city-card { padding: var(--s-5) var(--s-4) var(--s-4); transition: border-color .18s var(--ease), box-shadow .18s var(--ease), transform .18s var(--ease); }
-a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow); transform: translateY(-2px); }
-.city-card-head { display: flex; justify-content: space-between; align-items: center; gap: var(--s-2); padding: 0 var(--s-1); margin-bottom: var(--s-4); }
+.city-grid { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); row-gap: var(--s-5); }
+.city-card { display: block; color: var(--ink); text-decoration: none; }
+.city-card:focus-visible { outline: none; }
+.city-card > .card { height: calc(100% - var(--ah) - 10px); padding: var(--s-2) var(--s-4) var(--s-4); transition: transform .3s var(--ease), filter .3s var(--ease); }
+.city-card:hover > .card { --arch-line: var(--accent); transform: translateY(-3px); filter: var(--lift); }
+.city-card:hover .arch-finial { transform: rotate(45deg); }
+.city-card:focus-visible > .card { --arch-line: var(--g-500); border-color: var(--g-500); }
+.city-card-head { display: flex; justify-content: space-between; align-items: center; gap: var(--s-2); min-height: 26px; padding: 0 var(--s-1); margin-bottom: var(--s-3); }
 .city-card-name { font-weight: 800; font-size: 1.1rem; letter-spacing: -.01em; }
 .city-card-next { font-size: .75rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-line); padding: 2px var(--s-2); border-radius: 999px; }
 .mini-times { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--s-1); margin: 0; text-align: center; }
@@ -182,20 +197,46 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 .letter-bar { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-5); }
 .letter-bar a { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); font-weight: 700; text-decoration: none; }
 .letter-bar a:hover { background: var(--accent-soft); border-color: var(--accent-line); }
+.letter-bar a { transition: background-color .18s var(--ease), border-color .18s var(--ease), color .18s var(--ease); }
+.letter-bar a[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.az-bar { gap: 6px; }
+.az-bar a { width: 34px; height: 34px; }
+.az-off { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; border: 1px dashed var(--line); color: var(--muted); opacity: .55; font-weight: 700; }
+.az-head { margin-bottom: var(--s-3); color: var(--muted); }
+.az-head strong { color: var(--accent); font-size: 1.25rem; margin-right: 2px; }
+.az-list { min-height: 120px; transition: opacity .15s var(--ease); }
+.az-list.is-loading { opacity: .45; }
+.az-list.az-in .name-list { animation: rise .35s var(--ease) both; }
+.az-error { color: var(--warn); }
+.az-error button { margin-left: var(--s-2); font: inherit; font-weight: 700; color: var(--accent); background: none; border: 0; text-decoration: underline; cursor: pointer; }
 .letter-group { padding: var(--s-4) 0; border-top: 1px solid var(--line); scroll-margin-top: var(--s-5); }
 .letter { font-size: 1.25rem; color: var(--accent); margin-bottom: var(--s-3); }
 
 /* City page */
-.today-grid { display: grid; gap: var(--s-4); grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); padding-top: var(--s-5); align-items: start; }
+.today-grid { display: grid; gap: var(--s-4); grid-template-columns: repeat(2, minmax(0, 1fr)); padding-top: var(--s-5); align-items: stretch; }
+.today-grid > .card { display: flex; flex-direction: column; }
+.side-stack { display: flex; flex-direction: column; gap: var(--s-4); min-width: 0; }
+.side-stack > .card { display: flex; flex-direction: column; }
+.side-stack > .card:last-child { flex: 1; }
+.next-card { text-align: center; }
+.next-card .card-title { text-align: left; }
+.next-big { display: flex; justify-content: center; align-items: baseline; flex-wrap: wrap; gap: 0 var(--s-2); margin-top: var(--s-1); }
+.next-big-name { font-size: 1.75rem; font-weight: 800; letter-spacing: -.02em; color: var(--accent); }
+.next-big-at { font-weight: 700; color: var(--ink); }
+.next-clock { grid-template-columns: repeat(3, minmax(0, 1fr)); align-self: center; width: 100%; max-width: 380px; }
+.next-then { font-size: .9rem; color: var(--muted); }
+.ramadan-band { max-width: 820px; margin-left: auto; margin-right: auto; padding: var(--s-4) var(--s-6) var(--s-5); text-align: center; }
+.ramadan-band .ramadan { margin: 0 0 var(--s-3); }
+.ramadan-band .ramadan-clock { max-width: 560px; margin: var(--s-4) auto; gap: var(--s-3); }
+.ramadan-band .ramadan-num { font-size: clamp(1.7rem, 4vw, 2.4rem); }
+.ramadan-band-link { font-size: .9rem; font-weight: 700; }
 /* City Ramadan page: countdown and first-roza card share one row, same width and height */
-.ramadan-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
-.ramadan-pair > .card { display: flex; flex-direction: column; }
-.ramadan-pair .card-title { margin-bottom: var(--s-3); }
-.ramadan-pair .ramadan { flex: 1; margin: 0; display: flex; flex-direction: column; justify-content: center; }
-.ramadan-pair .ramadan-clock { margin: var(--s-4) 0; }
-.ramadan-pair .ramadan-num { font-size: clamp(1.6rem, 3vw, 2.1rem); }
-.ramadan-pair .times { flex: 1; }
-.side-cards { display: grid; gap: var(--s-4); }
+.today-grid .card-title { margin-bottom: var(--s-3); }
+.today-grid .ramadan { margin: 0 0 var(--s-3); }
+.today-grid > .card > .times { flex: 1; }
+.today-grid .ramadan-clock { margin: var(--s-4) 0; }
+.today-grid .ramadan-num { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+
 .times { width: 100%; border-collapse: collapse; }
 .times th { text-align: left; font-weight: 500; padding: var(--s-3) 0; }
 .times td { text-align: right; padding: var(--s-3) 0; font-weight: 700; }
@@ -204,7 +245,11 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 .times.compact th, .times.compact td { padding: var(--s-2) 0; font-size: .95rem; }
 .times tr.sub th, .times tr.sub td { font-size: .9rem; color: var(--muted); font-weight: 500; }
 .times tr.current th, .times tr.current td { color: var(--accent); font-weight: 800; }
-.next { margin-bottom: var(--s-3); padding: var(--s-3) var(--s-4); border-radius: var(--radius-sm); background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+.today-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s-1) var(--s-3); min-height: 30px; }
+.today-head .card-title { margin: 0; }
+.next { font-weight: 700; color: var(--muted); font-size: .95rem; }
+.next-name { color: var(--accent); font-weight: 800; }
+.next-in { display: inline-block; color: var(--ink); font-weight: 800; }
 .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 .month { width: 100%; border-collapse: collapse; font-size: .9rem; }
 .month th, .month td { padding: var(--s-2) var(--s-3); text-align: left; white-space: nowrap; border-bottom: 1px solid var(--line); }
@@ -226,11 +271,11 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 .qibla-deg { font-size: 1.6rem; font-weight: 800; }
 
 /* Ramadan countdown (inside the Sehri & Iftar card) */
-.ramadan { margin: var(--s-2) 0 var(--s-3); padding: var(--s-4); border-radius: var(--radius-sm); background: var(--accent-soft); border: 1px solid var(--accent-line); text-align: center; }
+.ramadan { margin: var(--s-2) 0 var(--s-4); text-align: center; }
 .ramadan-label { font-weight: 700; color: var(--accent); font-size: .95rem; }
 .ramadan-clock { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-2); margin: var(--s-3) 0; }
 .ramadan-clock[hidden] { display: none; }
-.ramadan-unit { display: flex; flex-direction: column; align-items: center; padding: var(--s-2) 0; border-radius: 8px; background: var(--surface); }
+.ramadan-unit { display: flex; flex-direction: column; align-items: center; padding: var(--s-2) 0; border-radius: 10px; background: var(--accent-soft); border: 1px solid var(--accent-line); }
 .ramadan-num { font-size: 1.5rem; font-weight: 800; line-height: 1.2; }
 .ramadan-unit-label { font-size: .7rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
 .ramadan-note { font-size: .8rem; color: var(--muted); }
@@ -257,7 +302,7 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 .event-count { font-weight: 700; color: var(--accent); white-space: nowrap; padding-top: var(--s-1); }
 
 /* Islamic date */
-.date-hero { margin-top: var(--s-5); text-align: center; padding: var(--s-7) var(--s-5); }
+.date-hero { max-width: 820px; margin-left: auto; margin-right: auto; text-align: center; padding: var(--s-7) var(--s-5); }
 .date-hero-hijri { font-size: clamp(1.9rem, 4.5vw, 2.8rem); font-weight: 800; letter-spacing: -.02em; color: var(--accent); }
 .date-hero-hijri abbr { text-decoration: none; }
 .date-hero-greg { font-size: 1.15rem; font-weight: 600; margin: var(--s-2) 0 var(--s-3); }
@@ -280,8 +325,8 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 .convert-result strong { color: var(--accent); }
 
 /* Ramadan page */
-.ramadan-hero { margin-top: var(--s-5); padding: var(--s-6); }
-.ramadan-hero .ramadan { margin: 0; padding: var(--s-6) var(--s-5); }
+.ramadan-hero { max-width: 820px; margin-left: auto; margin-right: auto; padding: var(--s-6); }
+.ramadan-hero .ramadan { margin: 0; padding: var(--s-2) 0 0; }
 .ramadan-hero .ramadan-label { font-size: 1.15rem; }
 .ramadan-hero .ramadan-clock { max-width: 560px; margin: var(--s-5) auto; gap: var(--s-3); }
 .ramadan-hero .ramadan-num { font-size: clamp(1.8rem, 5vw, 2.8rem); }
@@ -320,17 +365,28 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 .legal h2 { font-size: 1.15rem; margin-top: var(--s-3); }
 
 /* FAQ */
-.faq { display: grid; gap: var(--s-3); max-width: 820px; }
-.faq-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: var(--s-4) var(--s-5); }
-.faq-item summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: var(--s-4); }
+.section:has(> .faq) > .section-title { text-align: center; }
+.section:has(> .faq)::before { content: ""; display: block; height: 14px; max-width: 820px; margin: 0 auto var(--s-6); background: var(--accent);
+  -webkit-mask: linear-gradient(#000, #000) left center / calc(50% - 22px) 1px no-repeat, linear-gradient(#000, #000) right center / calc(50% - 22px) 1px no-repeat, var(--star) center / 14px 14px no-repeat;
+  mask: linear-gradient(#000, #000) left center / calc(50% - 22px) 1px no-repeat, linear-gradient(#000, #000) right center / calc(50% - 22px) 1px no-repeat, var(--star) center / 14px 14px no-repeat; opacity: .55; }
+.faq { max-width: 820px; margin-left: auto; margin-right: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.faq-item + .faq-item { border-top: 1px solid var(--line); }
+.faq-a { overflow: hidden; }
+.faq-item.closing summary .icon { transform: none; }
+.faq-item summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: var(--s-4); padding: var(--s-4) var(--s-5); transition: color .18s var(--ease); }
 .faq-item summary::-webkit-details-marker { display: none; }
-.faq-item summary .icon { color: var(--accent); transition: transform .2s var(--ease); }
+.faq-item summary:hover { color: var(--accent); }
+.faq-item summary .icon { flex: none; box-sizing: content-box; padding: 5px; border-radius: 50%; color: var(--accent); background: var(--accent-soft); transition: transform .3s var(--ease); }
+.faq-item[open] summary { color: var(--accent); }
 .faq-item[open] summary .icon { transform: rotate(180deg); }
-.faq-item[open] { border-color: var(--accent-line); }
-.faq-item p { margin-top: var(--s-3); color: var(--muted); }
+.faq-item[open] { background: color-mix(in srgb, var(--accent-soft) 45%, var(--surface)); }
+.faq-item p { padding: 0 var(--s-5) var(--s-5); color: var(--muted); max-width: 72ch; }
+
 
 /* Footer */
-.site-footer { background: var(--surface); border-top: 1px solid var(--line); margin-top: var(--s-7); }
+.site-footer { position: relative; background: var(--surface); border-top: 1px solid var(--line); margin-top: var(--s-8); }
+.site-footer::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 16px; background: var(--accent-line); pointer-events: none;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='16' viewBox='0 0 44 16'%3E%3Cpath d='M22 0.8L24.11 2.91L27.09 2.91L27.09 5.89L29.2 8L27.09 10.11L27.09 13.09L24.11 13.09L22 15.2L19.89 13.09L16.91 13.09L16.91 10.11L14.8 8L16.91 5.89L16.91 2.91L19.89 2.91Z'/%3E%3C/svg%3E") center / 44px 16px repeat-x; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='16' viewBox='0 0 44 16'%3E%3Cpath d='M22 0.8L24.11 2.91L27.09 2.91L27.09 5.89L29.2 8L27.09 10.11L27.09 13.09L24.11 13.09L22 15.2L19.89 13.09L16.91 13.09L16.91 10.11L14.8 8L16.91 5.89L16.91 2.91L19.89 2.91Z'/%3E%3C/svg%3E") center / 44px 16px repeat-x; }
 .footer-grid { display: grid; gap: var(--s-6); grid-template-columns: 2fr 1fr 1fr 1fr; padding-top: var(--s-7); padding-bottom: var(--s-7); font-size: .9rem; color: var(--muted); }
 .footer-brand { display: flex; align-items: center; gap: var(--s-2); color: var(--accent); font-weight: 800; font-size: 1.05rem; margin-bottom: var(--s-3); }
 .footer-title { color: var(--ink); font-weight: 800; margin-bottom: var(--s-2); }
@@ -341,20 +397,18 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 
 @media (max-width: 1080px) {
   .header-row { grid-template-columns: auto 1fr; row-gap: var(--s-1); }
-  .header-nav { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; gap: var(--s-5); overflow-x: auto; scrollbar-width: none; margin: 0 calc(var(--s-5) * -1); padding: 0 var(--s-5); }
+  .header-nav { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; gap: var(--s-5); overflow-x: auto; scrollbar-width: none; margin: 0 calc(var(--s-5) * -1); padding: 0 calc(var(--s-5) + 40px) 0 var(--s-5);
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 56px), transparent); }
   .header-nav::-webkit-scrollbar { display: none; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition: none !important; }
-  .masthead.has-hero::before { display: none; }
-}
+
 
 /* Phones */
 @media (max-width: 760px) {
   .container { padding: 0 var(--s-4); }
-  .header-nav { margin: 0 calc(var(--s-4) * -1); padding: 0 var(--s-4); gap: var(--s-4); }
+  .header-nav { margin: 0 calc(var(--s-4) * -1); padding: 0 calc(var(--s-4) + 40px) 0 var(--s-4); gap: var(--s-4); }
   .header-end .search-row.compact { max-width: none; }
   .convert-switch { display: flex; }
   .convert-switch label { flex: 1; text-align: center; }
@@ -430,7 +484,7 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
 .dua-index-row .icon { grid-column: 2; grid-row: 1 / span 2; align-self: center; color: var(--muted); transition: transform .18s var(--ease), color .18s var(--ease); }
 .dua-index-row:hover .dua-index-name, .dua-index-row:hover .icon { color: var(--accent); }
 .dua-index-row:hover .icon { transform: translateX(3px); }
-.dua-single { max-width: 860px; margin-top: var(--s-5); padding: var(--s-6); gap: var(--s-4); }
+.dua-single { max-width: 820px; margin-left: auto; margin-right: auto; padding: var(--s-4) var(--s-6) var(--s-6); gap: var(--s-4); }
 .dua-single .dua-ar { font-size: clamp(1.7rem, 4vw, 2.1rem); line-height: 2.2; }
 .dua-urdu { font-family: "Amiri Quran", serif; /* Phase 2 adds a Nastaliq face with the Urdu text */ font-size: 1.35rem; line-height: 2.3; text-align: right; }
 @media (max-width: 760px) { .dua-index { grid-template-columns: 1fr; } .dua-single { padding: var(--s-4); } }
@@ -451,3 +505,99 @@ a.city-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow);
   a { color: #000; text-decoration: none; }
   h1 { font-size: 18pt; }
 }
+
+/* ---------- Arch: the mihrab niche. A pointed four-centred arch caps prayer and countdown cards ---------- */
+.arch { --ah: var(--ah-lg); --arch-bg: var(--surface); --arch-line: var(--arch-ink);
+  position: relative; margin-top: calc(var(--ah) + 10px); padding-top: var(--s-2); background: var(--arch-bg); border-color: var(--arch-line);
+  border-top: 0; border-radius: 0 0 var(--radius) var(--radius); transition: border-color .2s var(--ease); }
+.arch-sm { --ah: var(--ah-sm); }
+.section-title + .arch, .section-lead + .arch { margin-top: calc(var(--ah) + var(--s-5)); }
+.arch-xl { --ah: var(--ah-xl); }
+.arch-cap { position: absolute; left: -.5px; top: calc(-1 * var(--ah)); width: calc(100% + 1px); height: calc(var(--ah) + 1px); overflow: visible; pointer-events: none; }
+.arch-cap .fill { fill: var(--arch-bg); }
+.arch-cap .line { fill: none; stroke: var(--arch-line); stroke-width: 1; vector-effect: non-scaling-stroke; transition: stroke .2s var(--ease); }
+.arch-finial { position: absolute; left: 50%; top: calc(-1 * var(--ah) - 9px); width: 18px; height: 18px; margin-left: -9px; background: var(--accent);
+  -webkit-mask: var(--star) center / contain no-repeat; mask: var(--star) center / contain no-repeat; transition: transform .4s var(--ease); }
+.arch-sm .arch-finial { width: 14px; height: 14px; margin-left: -7px; top: calc(-1 * var(--ah) - 7px); }
+
+/* ---------- Day arc: the sun's path from Fajr to Isha, with now and the next prayer marked ---------- */
+.day-arc { display: block; width: 100%; height: auto; margin: var(--s-2) 0 var(--s-3); overflow: visible; }
+.arc-horizon { stroke: var(--line); stroke-width: 1; }
+.arc-grad-top { stop-color: var(--g-500); stop-opacity: .2; }
+.arc-grad-bottom { stop-color: var(--g-500); stop-opacity: 0; }
+.arc-path { fill: none; stroke: var(--muted); stroke-opacity: .5; stroke-width: 1.5; stroke-dasharray: 2 5; stroke-linecap: round; }
+.arc-done { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 1 1; stroke-dashoffset: 1; opacity: 0; }
+.day-arc.is-live .arc-done { opacity: 1; animation: arc-draw 1s var(--ease) .1s forwards; }
+.arc-dot { fill: var(--surface); stroke: var(--muted); stroke-width: 1.5; transform-box: fill-box; transform-origin: center;
+  transition: fill .3s var(--ease), stroke .3s var(--ease), stroke-width .3s var(--ease), transform .3s var(--ease); }
+.arc-dot.is-next { fill: var(--surface); stroke: var(--accent); stroke-width: 3; }
+.arc-dot.is-past { fill: var(--accent); stroke: var(--accent); }
+.arc-dot.is-hover { stroke: var(--accent); stroke-width: 2.5; transform: scale(1.5); }
+.arc-sun { opacity: 0; }
+.day-arc.is-live .arc-sun { opacity: 1; transition: opacity .35s var(--ease) .45s; }
+.arc-sun-glow { fill: var(--g-500); opacity: .2; }
+.arc-sun-star { fill: var(--accent); }
+.arc-label { font: 700 12px var(--font); fill: var(--muted); letter-spacing: .05em; text-transform: uppercase; }
+@keyframes arc-draw { to { stroke-dashoffset: 0; } }
+.today .times tr.is-hover th, .today .times tr.is-hover td { color: var(--accent); }
+
+/* ---------- Day track on city cards: where today stands between the five prayers ---------- */
+.day-track { position: relative; display: block; height: 2px; margin: var(--s-3) 10% var(--s-1); border-radius: 2px; background: var(--line); }
+.day-track i { position: absolute; left: 0; top: 0; bottom: 0; width: var(--p, 0%); border-radius: inherit; background: var(--accent); transition: width .9s var(--ease); }
+.day-track b { position: absolute; top: 50%; left: var(--p, 0%); width: 12px; height: 12px; margin: -6px 0 0 -6px; background: var(--accent);
+  -webkit-mask: var(--star) center / contain no-repeat; mask: var(--star) center / contain no-repeat; transition: left .9s var(--ease); }
+.day-track:not([style]) b { display: none; }
+
+/* ---------- Motion: one authored entrance per page, numbers that roll, lists that rise as they arrive ---------- */
+.roll { animation: roll-in .32s var(--ease) both; }
+.ramadan-num { position: relative; overflow: hidden; }
+.next-in { position: relative; }
+.roll-out { position: absolute; left: 0; right: 0; top: 0; white-space: nowrap; pointer-events: none; animation: roll-out .32s var(--ease) both; }
+@keyframes roll-out { to { opacity: 0; transform: translateY(45%); } }
+@keyframes roll-in { from { opacity: 0; transform: translateY(-45%); } }
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+@keyframes rise-arch { from { opacity: 0; transform: translateY(18px); } }
+@keyframes finial-in { from { opacity: 0; transform: rotate(-135deg) scale(.3); } }
+.hero-inner > * { animation: rise .6s var(--ease) both; }
+.hero-inner > :nth-child(2) { animation-delay: .06s; }
+.hero-inner > :nth-child(3) { animation-delay: .12s; }
+.hero-inner > :nth-child(4) { animation-delay: .18s; }
+.hero-inner > :nth-child(5) { animation-delay: .24s; }
+.today-grid > .card, .ramadan-hero, .date-hero, .dua-single { animation: rise-arch .6s var(--ease) both; }
+.today-grid > .card:nth-child(2) { animation-delay: .07s; }
+.side-stack > .card { animation: rise-arch .6s var(--ease) .07s both; }
+.side-stack > .card:nth-child(2) { animation-delay: .12s; }
+.today-grid > .card:nth-child(3) { animation-delay: .14s; }
+.today-grid > .card:nth-child(4) { animation-delay: .2s; }
+.today-grid > .card > .arch-finial, .side-stack > .card > .arch-finial, .ramadan-hero > .arch-finial, .date-hero > .arch-finial, .dua-single > .arch-finial { animation: finial-in .7s var(--ease) .25s backwards; }
+.today .times td { display: table-cell; animation: roll-in .45s var(--ease) both; }
+.today .times tr:nth-child(2) td { animation-delay: .05s; } .today .times tr:nth-child(3) td { animation-delay: .1s; }
+.today .times tr:nth-child(4) td { animation-delay: .15s; } .today .times tr:nth-child(5) td { animation-delay: .2s; }
+.today .times tr:nth-child(6) td { animation-delay: .25s; } .today .times tr:nth-child(7) td { animation-delay: .3s; }
+.compass-turn { transform: rotate(var(--bearing)); transform-origin: 50px 50px; }
+/* Set by app.js only on items still below the fold, so nothing is ever hidden without the script */
+.reveal-pre { opacity: 0; transform: translateY(18px); }
+.reveal-in { animation: rise .5s var(--ease) both; }
+.compass-turn.swing-pre { transform: rotate(0deg); }
+.compass-turn.swing-in { animation: needle 1.3s var(--ease) both; }
+@keyframes needle { from { transform: rotate(0deg); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .masthead.has-hero::before { display: none; }
+  .day-arc.is-live .arc-done { stroke-dashoffset: 0; }
+  .roll { animation: none !important; }
+}
+
+@media (max-width: 760px) {
+  :root { --ah-lg: 44px; --ah-xl: 52px; }
+  .side-stack { display: contents; }
+  .next-card { order: -1; }
+  .masthead::after { -webkit-mask-image: radial-gradient(90% 60% at 82% 78%, #000 8%, transparent 74%); mask-image: radial-gradient(90% 60% at 82% 78%, #000 8%, transparent 74%); }
+}
+@media print { .arch-cap, .arch-finial, .day-arc, .day-track, .site-footer::before, .masthead::after { display: none; } .arch { margin-top: 0; border-top: 1px solid #bbb; border-radius: 0; } }
+
+/* Capture mode (FORCE_STATIC=1, screenshots only): every section drawn, motion settled at its end state */
+[data-static] *, [data-static] *::before, [data-static] *::after { animation: none !important; transition: none !important; }
+[data-static] .section, [data-static] .letter-group, [data-static] .ayah, [data-static] .surah-grid, [data-static] .dua { content-visibility: visible !important; }
+[data-static] .day-arc.is-live .arc-done { stroke-dashoffset: 0; }

@@ -9,7 +9,7 @@ import type { Ayah, Place, Surah } from './lib/repo.ts';
 import type { Dua, DuaGroup } from './lib/duas.ts';
 import type { SurahContent } from './lib/surah-content.ts';
 import { RAKATS } from './lib/cityfacts.ts';
-import { ARROW, Crumbs, crumbsLd, Faq, faqLd, Icon, Layout, RamadanTimer, Section, SITE_NAME, type RamadanCountdown } from './views.tsx';
+import { ArchTop, ARROW, Crumbs, crumbsLd, Faq, faqLd, Icon, Layout, RamadanTimer, Section, SITE_NAME, type RamadanCountdown } from './views.tsx';
 
 const longDate = (d: YMD) => fmtDate(d, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 const shortDate = (d: YMD) => fmtDate(d, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
@@ -90,7 +90,8 @@ export function IslamicDatePage(p: {
       canonical={url} noindex={!!p.conv} path="/islamic-date" ld={[crumbsLd([['Pakistan', `${p.site}/`], ['Islamic date', url]]), faqLd(faq)]}>
       <div class="container">
         <PageHead crumbs={[['Home', '/'], ['Islamic date', null]]} title="Islamic date today" />
-        <section class="date-hero card">
+        <section class="date-hero card arch arch-xl">
+          <ArchTop />
           <p class="date-hero-hijri">{h.d} {HIJRI_MONTHS[h.m - 1]} {h.y} <abbr title="Anno Hegirae">AH</abbr></p>
           <p class="date-hero-greg">{longDate(p.today)}</p>
           <p class="muted small">Umm al-Qura calendar. The Hijri date changes at Maghrib, and Pakistan's date can be one day behind after moon sighting.</p>
@@ -183,7 +184,7 @@ export function RamadanPage(p: {
       canonical={url} path="/ramadan" ld={[crumbsLd([['Pakistan', `${p.site}/`], ['Ramadan countdown', url]]), faqLd(faq)]}>
       <div class="container">
         <PageHead crumbs={[['Home', '/'], ['Ramadan countdown', null]]} title={`Ramadan ${yr} countdown`} sub={expectedLine(p.period)} />
-        <section class="card ramadan-hero"><RamadanTimer r={p.countdown} /></section>
+        <section class="card arch arch-xl ramadan-hero"><ArchTop /><RamadanTimer r={p.countdown} /></section>
 
         <Section title={`Ramadan ${yr} at a glance`}>
           <dl class="facts">
@@ -252,11 +253,13 @@ export function RamadanCityPage(p: {
           <div class="page-actions no-print"><button class="btn" type="button" data-print>Print timetable</button></div>
         </header>
         <div class="today-grid ramadan-pair no-print">
-          <section class="card">
+          <section class="card arch">
+            <ArchTop />
             <h2 class="card-title">Ramadan countdown</h2>
             <RamadanTimer r={p.countdown} />
           </section>
-          <section class="card">
+          <section class="card arch">
+            <ArchTop />
             <h2 class="card-title">First roza in {c.name}</h2>
             <table class="times compact"><tbody>
               <tr><th scope="row">Sehri ends</th><td>{h12(first.sehriEnd)}</td></tr>
@@ -538,7 +541,8 @@ export function DuaPage(p: { site: string; dua: ResolvedDua; group: ResolvedGrou
           <h1>{d.roman ?? d.title}</h1>
           <p class="page-sub">{d.roman ? `${d.title} · ` : ''}{d.when}</p>
         </header>
-        <article class="card dua dua-single">
+        <article class="card arch dua dua-single">
+          <ArchTop />
           {d.verses
             ? d.verses.map((v) => <><p class="dua-ar" lang="ar" dir="rtl">{v.ar}</p><p class="dua-meaning"><strong>Meaning:</strong> {v.en}</p></>)
             : <>
@@ -557,7 +561,7 @@ export function DuaPage(p: { site: string; dua: ResolvedDua; group: ResolvedGrou
         <Section title="Frequently asked questions"><Faq list={faq} /></Section>
         <div class="split">
           {related.length > 0 && (
-            <Section title={`More ${p.group.title.toLowerCase()} duas`}>
+            <Section title={`More ${/^(Ramadan|Quran)/.test(p.group.title) ? p.group.title : p.group.title.toLowerCase()} duas`}>
               <ul class="link-list">{related.map((x) => <li><a href={`/duas/${x.id}`}>{x.roman ?? x.title}</a><span class="muted"> · {x.title}</span></li>)}</ul>
             </Section>
           )}

@@ -78,7 +78,23 @@
   });
 
   const pkNow = () => new Date(Date.now() + 5 * 3600 * 1000); // Pakistan has no DST
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.hasAttribute('data-static');
+  // Swap a number and let it roll in (the .roll keyframe); unchanged values stay still.
+  const roll = (el, value) => {
+    const v = String(value);
+    const old = el.firstChild?.nodeType === 3 ? el.firstChild.nodeValue : el.textContent;
+    if (old === v) return;
+    el.textContent = v;
+    if (calm || !old) return;
+    const ghost = document.createElement('span');
+    ghost.className = 'roll-out'; ghost.setAttribute('aria-hidden', 'true'); ghost.textContent = old;
+    el.append(ghost);
+    ghost.addEventListener('animationend', () => ghost.remove(), { once: true });
+    el.classList.remove('roll'); void el.offsetWidth; el.classList.add('roll');
+  };
   const pkMinutes = () => { const d = pkNow(); return d.getUTCHours() * 60 + d.getUTCMinutes() + d.getUTCSeconds() / 60; };
+  const friday = () => pkNow().getUTCDay() === 5;
+  const fmt12 = (m) => { const h = Math.floor(m / 60) % 24, mm = Math.round(m % 60); return `${((h + 11) % 12) + 1}:${String(mm).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
 
   // --- Soft light that follows the cursor on the homepage hero (mouse/trackpad only) ---
   const lit = document.querySelector('.masthead.has-hero');
@@ -118,17 +134,177 @@
       cards.forEach((card) => {
         const cells = card.querySelectorAll('.mini-times > div');
         const badge = card.querySelector('.city-card-next');
+        const track = card.querySelector('.day-track');
         cells.forEach((c) => c.classList.remove('is-next'));
-        if (card.dataset.date && card.dataset.date !== today) { badge.hidden = true; return; }
-        const i = JSON.parse(card.dataset.times).findIndex((t) => t > mins);
+        if (card.dataset.date && card.dataset.date !== today) { badge.hidden = true; track?.removeAttribute('style'); return; }
+        const t = JSON.parse(card.dataset.times);
+        const i = t.findIndex((x) => x > mins);
+        if (track) {
+          // The track runs from the Fajr column to the Isha column; each gap between prayers is a quarter of it.
+          const pos = i === -1 ? 4 : i === 0 ? 0 : i - 1 + (mins - t[i - 1]) / (t[i] - t[i - 1]);
+          track.style.setProperty('--p', `${(pos * 25).toFixed(2)}%`);
+        }
         if (i === -1) { badge.textContent = 'Fajr tomorrow'; badge.hidden = false; return; } // after Isha
         cells[i]?.classList.add('is-next');
-        badge.textContent = `${NAMES[i]} next`;
+        const left = Math.ceil(t[i] - mins);
+        const name = i === 1 && friday() ? "Jumu'ah" : NAMES[i];
+        badge.textContent = `${name} in ${left >= 60 ? `${Math.floor(left / 60)}h ${left % 60}m` : `${left}m`}`;
         badge.hidden = false;
       });
     };
     mark();
     setInterval(mark, 30000);
+  }
+
+  // --- Lists rise in as they arrive; the Qibla needle swings to its bearing ---
+  // Only items still below the fold are hidden, and only by this script, so a failed script hides nothing.
+  if (!calm && 'IntersectionObserver' in window) {
+    const below = (el) => el.getBoundingClientRect().top > innerHeight;
+    const io = new IntersectionObserver((entries) => {
+      let n = 0;
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        io.unobserve(el);
+        if (el.classList.contains('compass-turn')) {
+          el.classList.replace('swing-pre', 'swing-in');
+          return;
+        }
+        el.style.animationDelay = `${Math.min(n++, 5) * 60}ms`;
+        el.classList.replace('reveal-pre', 'reveal-in');
+        el.addEventListener('animationend', () => { el.classList.remove('reveal-in'); el.style.animationDelay = ''; }, { once: true });
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.city-card > .card, .surah-card, .dua-index li, .event, .ramadan-band').forEach((el) => {
+      if (below(el)) { el.classList.add('reveal-pre'); io.observe(el); }
+    });
+    document.querySelectorAll('.compass-turn').forEach((el) => {
+      if (below(el)) { el.classList.add('swing-pre'); io.observe(el); }
+    });
+  }
+
+  // --- FAQ: answers grow open and fold shut (closing is quicker); instant with reduced motion ---
+  if (!calm) {
+    document.querySelectorAll('.faq-item').forEach((d) => {
+      const panel = d.querySelector('.faq-a');
+      const summary = d.querySelector('summary');
+      if (!panel || !panel.animate) return;
+      let running = null;
+      summary.addEventListener('click', (e) => {
+        e.preventDefault();
+        // Start any reversal from what is on screen now, not from fully open or fully shut.
+        const from = running ? { h: panel.getBoundingClientRect().height, o: Number(getComputedStyle(panel).opacity) } : null;
+        running?.cancel();
+        if (d.open && !d.classList.contains('closing')) {
+          d.classList.add('closing');
+          const anim = panel.animate([{ height: `${from ? from.h : panel.offsetHeight}px`, opacity: from ? from.o : 1 }, { height: '0px', opacity: 0 }],
+            { duration: 220, easing: 'cubic-bezier(.4, 0, 1, 1)', fill: 'forwards' });
+          running = anim;
+          anim.onfinish = () => { d.open = false; d.classList.remove('closing'); anim.cancel(); if (running === anim) running = null; };
+        } else {
+          d.classList.remove('closing');
+          d.open = true;
+          const anim = panel.animate([{ height: `${from ? from.h : 0}px`, opacity: from ? from.o : 0 }, { height: `${panel.offsetHeight}px`, opacity: 1 }],
+            { duration: 340, easing: 'cubic-bezier(.16, 1, .3, 1)' });
+          running = anim;
+          anim.onfinish = () => { if (running === anim) running = null; };
+        }
+      });
+    });
+  }
+
+  // --- Next prayer countdown for this place (hours and minutes roll; seconds tick) ---
+  const np = document.getElementById('next-prayer');
+  if (np) {
+    const d = JSON.parse(np.dataset.next);
+    const [y, mo, da] = d.date.split('-').map(Number);
+    const dayStart = Date.UTC(y, mo - 1, da) - 5 * 3600 * 1000; // midnight in Pakistan, as UTC ms
+    const q = (s) => np.querySelector(s);
+    const units = { hours: q('[data-n="hours"]'), min: q('[data-n="min"]'), sec: q('[data-n="sec"]') };
+    const label = (n) => (n === 'Dhuhr' && d.friday ? "Jumu'ah" : n);
+    let shown = '';
+    const tick = () => {
+      setTimeout(tick, 1000 - (Date.now() % 1000) + 5);
+      const nowMin = (Date.now() - dayStart) / 60000; // minutes since this page's midnight
+      let target = null, then = null;
+      const i = d.times.findIndex(([, t]) => t > nowMin);
+      if (i !== -1) { target = d.times[i]; then = d.times[i + 1] ?? (d.tomorrowFajr != null ? ['Fajr', d.tomorrowFajr + 1440, true] : null); }
+      else if (d.tomorrowFajr != null && nowMin < d.tomorrowFajr + 1440) target = ['Fajr', d.tomorrowFajr + 1440, true];
+      if (!target) { // the page is from an earlier day
+        np.querySelector('[data-n-name]').textContent = 'Reload for today';
+        np.querySelector('[data-n-at]').textContent = ''; np.querySelector('[data-n-then]').textContent = '';
+        Object.values(units).forEach((u) => { u.textContent = '--'; });
+        return;
+      }
+      const key = `${target[0]}|${target[1]}|${nowMin < 1440}`;
+      if (key !== shown) {
+        shown = key;
+        const tomorrow = target[1] >= 1440 && nowMin < 1440; // after midnight that Fajr is today
+        np.querySelector('[data-n-name]').textContent = label(target[0]);
+        np.querySelector('[data-n-at]').textContent = `${tomorrow ? 'tomorrow ' : ''}at ${fmt12(target[1] % 1440)}`;
+        np.querySelector('[data-n-then]').textContent = then && !tomorrow ? `Then ${label(then[0])} at ${fmt12(then[1] % 1440)}${then[2] ? ' tomorrow' : ''}` : '\u00a0';
+        np.querySelector('[data-n-status]').textContent = `Next prayer: ${label(target[0])} ${tomorrow ? 'tomorrow ' : ''}at ${fmt12(target[1] % 1440)}`;
+      }
+      const s = Math.max(0, Math.round(target[1] * 60 - nowMin * 60));
+      roll(units.hours, String(Math.floor(s / 3600)).padStart(2, '0'));
+      roll(units.min, String(Math.floor((s % 3600) / 60)).padStart(2, '0'));
+      units.sec.textContent = String(s % 60).padStart(2, '0');
+    };
+    tick();
+  }
+
+  // --- Homepage A–Z: a letter loads its cities without leaving the page ---
+  const azBar = document.querySelector('[data-az]');
+  const azList = document.querySelector('[data-az-list]');
+  if (azBar && azList) {
+    const got = new Map();
+    let want = azBar.querySelector('a[aria-current]')?.dataset.letter;
+    const draw = (data) => {
+      const head = document.createElement('p'); head.className = 'az-head';
+      const strong = document.createElement('strong'); strong.textContent = data.letter;
+      head.append(strong, ` · ${data.count} ${data.count === 1 ? 'city' : 'cities'}`);
+      const ul = document.createElement('ul'); ul.className = 'name-list';
+      data.cities.forEach((c) => {
+        const li = document.createElement('li'); const a = document.createElement('a');
+        a.href = c.url; a.textContent = c.name;
+        if (c.note) { const m = document.createElement('span'); m.className = 'muted'; m.textContent = ` · ${c.note}`; a.append(m); }
+        li.append(a); ul.append(li);
+      });
+      azList.replaceChildren(head, ul);
+      azList.classList.remove('az-in'); void azList.offsetWidth; azList.classList.add('az-in');
+    };
+    const load = async (L) => {
+      want = L;
+      azBar.querySelectorAll('a[data-letter]').forEach((a) => {
+        if (a.dataset.letter === L) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      });
+      if (!got.has(L)) {
+        azList.classList.add('is-loading'); azList.setAttribute('aria-busy', 'true');
+        try {
+          const res = await fetch(`/api/cities?letter=${L.toLowerCase()}`);
+          if (!res.ok) throw new Error(String(res.status));
+          got.set(L, await res.json());
+        } catch {
+          if (want !== L) return;
+          azList.classList.remove('is-loading'); azList.removeAttribute('aria-busy');
+          const p = document.createElement('p'); p.className = 'az-error';
+          const retry = document.createElement('button'); retry.type = 'button'; retry.textContent = 'Try again';
+          retry.addEventListener('click', () => load(L));
+          p.append(`Could not load cities starting with ${L}.`, retry);
+          azList.replaceChildren(p);
+          return;
+        }
+      }
+      if (want !== L) return; // a later letter was picked while this one loaded
+      azList.classList.remove('is-loading'); azList.removeAttribute('aria-busy');
+      draw(got.get(L));
+    };
+    azBar.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-letter]');
+      if (!a) return;
+      e.preventDefault();
+      if (a.dataset.letter !== want || !azList.querySelector('.name-list')) load(a.dataset.letter);
+    });
   }
 
   // --- Print timetable ---
@@ -148,7 +324,7 @@
   // Uses absolute timestamps from the server, recomputed from the clock every second,
   // so it stays correct in cached pages, background tabs and after the computer sleeps.
   // Stages: before Ramadan -> "Ramadan begins in"; during Ramadan -> next Sehri/Iftar; after -> Eid.
-  const rEl = document.getElementById('ramadan');
+  const rEl = document.querySelector('[data-ramadan]');
   if (rEl) {
     const r = JSON.parse(rEl.dataset.ramadan);
     const $ = (sel) => rEl.querySelector(sel);
@@ -164,11 +340,26 @@
     };
     const originalNote = note.textContent;
     let lastStage = '';
+    let counting = false;
+    const countUp = (el, to) => {
+      counting = true;
+      const start = performance.now();
+      const step = (now) => {
+        const k = Math.min(1, (now - start) / 900);
+        el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3)));
+        if (k < 1) requestAnimationFrame(step); else counting = false;
+      };
+      requestAnimationFrame(step);
+    };
+    let first = true;
     const show = (ms) => {
       const s = Math.max(0, Math.floor(ms / 1000));
-      units.days.textContent = Math.floor(s / 86400);
-      units.hours.textContent = pad(Math.floor((s % 86400) / 3600));
-      units.min.textContent = pad(Math.floor((s % 3600) / 60));
+      const days = Math.floor(s / 86400);
+      if (first && !calm && days > 1) countUp(units.days, days);
+      else if (!counting) roll(units.days, days);
+      first = false;
+      roll(units.hours, pad(Math.floor((s % 86400) / 3600)));
+      roll(units.min, pad(Math.floor((s % 3600) / 60)));
       units.sec.textContent = pad(s % 60);
     };
     const tick = () => {
@@ -213,22 +404,60 @@
 
   // --- Next prayer countdown (times are minutes since midnight, Pakistan time) ---
   const card = document.getElementById('today');
-  const next = document.getElementById('next');
-  if (card && next) {
-    const times = JSON.parse(card.dataset.times).filter(([n]) => n !== 'Sunrise');
+  if (card) {
+    const all = JSON.parse(card.dataset.times);
+    const times = all.filter(([n]) => n !== 'Sunrise');
+    const at = Object.fromEntries(all);
+    const arc = card.querySelector('.day-arc');
+    const g = arc && JSON.parse(arc.dataset.arc);
+    const ax = (t) => g.padX + ((t - g.t0) / (g.t1 - g.t0)) * (g.W - 2 * g.padX);
+    const ay = (t) => {
+      const a = Math.cos((2 * Math.PI * (t - g.dhuhr)) / 1440) - g.c0;
+      return a >= 0 ? g.horizon - (a / g.max) * (g.horizon - g.top) : g.horizon + (-a / g.minAbs) * g.below;
+    };
+    const dots = arc ? [...arc.querySelectorAll('.arc-dot')] : [];
     const tick = () => {
-      const now = new Date(Date.now() + 5 * 3600 * 1000);
-      if (now.toISOString().slice(0, 10) !== card.dataset.date) { next.hidden = true; return; }
-      const mins = now.getUTCHours() * 60 + now.getUTCMinutes() + now.getUTCSeconds() / 60;
+      if (pkNow().toISOString().slice(0, 10) !== card.dataset.date) { arc?.classList.remove('is-live'); return; }
+      const mins = pkMinutes();
       const up = times.find(([, t]) => t > mins);
       card.querySelectorAll('tr.current').forEach((r) => r.classList.remove('current'));
-      if (!up) { next.hidden = true; return; }
-      const left = Math.ceil(up[1] - mins);
-      next.textContent = `Next: ${up[0]} in ${Math.floor(left / 60)}h ${left % 60}m`;
-      next.hidden = false;
-      card.querySelector(`tr[data-name="${up[0]}"]`)?.classList.add('current');
+      if (up) card.querySelector(`tr[data-name="${up[0]}"]`)?.classList.add('current');
+      if (arc) {
+        const t = Math.min(Math.max(mins, g.t0), g.t1);
+        arc.querySelector('#arc-clip rect').setAttribute('width', ax(t).toFixed(1));
+        arc.querySelector('.arc-sun').setAttribute('transform', `translate(${ax(t).toFixed(1)} ${ay(t).toFixed(1)})`);
+        dots.forEach((d) => {
+          const isNext = !!up && d.dataset.name === up[0];
+          d.classList.toggle('is-past', at[d.dataset.name] <= mins);
+          d.classList.toggle('is-next', isNext);
+          d.setAttribute('r', isNext ? '6' : '4');
+        });
+        if (seen) arc.classList.add('is-live');
+      }
     };
+    // The arc draws from Fajr to now the first time it is on screen (at once with reduced motion).
+    let seen = calm || !('IntersectionObserver' in window);
+    if (arc && !seen) {
+      const io = new IntersectionObserver(([e]) => {
+        if (!e.isIntersecting) return;
+        io.disconnect(); seen = true; tick();
+      }, { threshold: 0.4 });
+      io.observe(arc);
+    }
     tick();
     setInterval(tick, 30000);
+    // Hovering a row lights its point on the arc, and the other way round.
+    const pair = (name, on) => {
+      card.querySelector(`tr[data-name="${name}"]`)?.classList.toggle('is-hover', on);
+      dots.find((d) => d.dataset.name === name)?.classList.toggle('is-hover', on);
+    };
+    card.querySelectorAll('tr[data-name]').forEach((r) => {
+      r.addEventListener('pointerenter', () => pair(r.dataset.name, true));
+      r.addEventListener('pointerleave', () => pair(r.dataset.name, false));
+    });
+    dots.forEach((d) => {
+      d.addEventListener('pointerenter', () => pair(d.dataset.name, true));
+      d.addEventListener('pointerleave', () => pair(d.dataset.name, false));
+    });
   }
 })();

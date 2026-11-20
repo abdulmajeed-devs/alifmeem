@@ -95,7 +95,40 @@ export function createApp(db: DatabaseSync) {
     return m;
   };
 
+  // Cities grouped by first letter, for the homepage A–Z list (names only; duplicates get their province).
+  const azIndex = (() => {
+    let built: { letters: string[]; by: Map<string, { name: string; url: string; note: string | null }[]> } | null = null;
+    return () => {
+      if (built) return built;
+      const all = repo.allCities().slice().sort((a, b) => a.name.localeCompare(b.name, 'en'));
+      const same = new Map<string, Place[]>();
+      for (const x of all) same.set(x.name, [...(same.get(x.name) ?? []), x]);
+      // Shared names: the province tells them apart, or, within one province, the nearest big city.
+      const note = (x: Place) => {
+        const twins = same.get(x.name) ?? [];
+        if (twins.length < 2) return null;
+        const local = twins.filter((t) => t.province === x.province).sort((a, b) => (a.rank ?? 1e9) - (b.rank ?? 1e9));
+        const near = local.length > 1 && local[0].id !== x.id && x.near_id ? repo.byId(x.near_id) : null;
+        return near && near.name !== x.name ? `near ${near.name}` : PROVINCE_NAMES[x.province];
+      };
+      const by = new Map<string, { name: string; url: string; note: string | null }[]>();
+      for (const x of all) {
+        const L = /^[a-z]/i.test(x.name) ? x.name[0].toUpperCase() : '#';
+        by.set(L, [...(by.get(L) ?? []), { name: x.name, url: `/${x.slug}`, note: note(x) }]);
+      }
+      built = { letters: [...by.keys()].filter((L) => L !== '#').sort(), by };
+      return built;
+    };
+  })();
+
   // ---------------- JSON API ----------------
+  app.get('/api/cities', (c) => {
+    const L = (c.req.query('letter') ?? '').toUpperCase();
+    const list = azIndex().by.get(L);
+    if (!/^[A-Z]$/.test(L) || !list) return c.json({ error: 'letter must be A–Z' }, 404);
+    return c.json({ letter: L, count: list.length, cities: list });
+  });
+
   app.get('/api/search', (c) => c.json(repo.search(c.req.query('q') ?? '').map(placeJson)));
 
   app.get('/api/nearest', (c) => {
@@ -161,9 +194,13 @@ export function createApp(db: DatabaseSync) {
     const allDuas = DUA_GROUPS.flatMap((g) => g.duas);
     const duas = ['iftar', 'before-sleeping', 'travelling', 'leaving-home', 'after-eating', 'laylat-al-qadr']
       .map((id) => allDuas.find((d) => d.id === id)).filter((d): d is NonNullable<typeof d> => !!d).map((d) => ({ slug: d.id, title: d.title }));
+    const az = azIndex();
+    const asked = (c.req.query('letter') ?? '').toUpperCase();
+    const letter = az.letters.includes(asked) ? asked : 'A';
     return c.html(<HomePage site={site} date={date} hijriOffset={conv.hijriOffsetDays} cityCount={cities.length}
       majors={withDays(cities.slice(0, 12), date)} popular={cities.slice(12, 72)} provinces={provinces}
-      explore={explore} surahs={surahs} duas={duas} />);
+      explore={explore} surahs={surahs} duas={duas}
+      az={{ letter, letters: az.letters, cities: az.by.get(letter) ?? [] }} noindex={!!c.req.query('letter')} />);
   });
 
   app.get('/search', (c) => {
