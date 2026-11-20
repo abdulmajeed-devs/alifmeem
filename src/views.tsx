@@ -6,6 +6,7 @@ import type { Day, Window } from './lib/engine.ts';
 import { PROVINCE_NAMES, type Place } from './lib/repo.ts';
 import { RAKATS, type NearbyRow, type RamadanPreview, type YearOverview } from './lib/cityfacts.ts';
 import { asset } from './lib/assets.ts';
+import { splitCitations } from './lib/references.ts';
 
 export const SITE_NAME = 'Alif Meem';
 
@@ -135,7 +136,7 @@ function Footer() {
         </div>
         <div>
           <p class="footer-title">Explore</p>
-          <ul class="footer-links">{NAV.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
+          <ul class="footer-links">{NAV.map(([label, href]) => <li><a href={href}>{label}</a></li>)}<li><a href="/hadith">Hadith</a></li><li><a href="/ayat">Ayats</a></li></ul>
         </div>
         <div>
           <p class="footer-title">Provinces</p>
@@ -218,13 +219,18 @@ function NameList(p: { places: Place[]; nearNames: Map<number, string> }) {
   );
 }
 
+/** Text with every hadith or Quran citation that has a page on this site turned into an internal link. */
+export const RefText = (p: { text: string }) => (
+  <>{splitCitations(p.text).map((part) => (typeof part === 'string' ? part : <a href={part.href}>{part.text}</a>))}</>
+);
+
 export function Faq(p: { list: { q: string; a: string }[] }) {
   return (
     <div class="faq">
       {p.list.map((f) => (
         <details class="faq-item">
           <summary>{f.q}<Icon d={CHEVRON} size={18} /></summary>
-          <div class="faq-a"><p>{f.a}</p></div>
+          <div class="faq-a"><p><RefText text={f.a} /></p></div>
         </details>
       ))}
     </div>
@@ -282,6 +288,8 @@ export function HomePage(p: {
             <a class="explore-row" href="/surah"><span class="explore-name">Read Surah</span><span class="explore-value">All 114 surahs in Arabic with English</span><Icon d={ARROW} size={18} /></a>
             <a class="explore-row" href="/duas"><span class="explore-name">Duas</span><span class="explore-value">Daily duas with Arabic, Urdu and English</span><Icon d={ARROW} size={18} /></a>
             <a class="explore-row" href="/namaz-guide"><span class="explore-name">Namaz guide</span><span class="explore-value">Prayer times, rakats and steps</span><Icon d={ARROW} size={18} /></a>
+            <a class="explore-row" href="/hadith"><span class="explore-name">Hadith</span><span class="explore-value">Arabic, English meaning and grade</span><Icon d={ARROW} size={18} /></a>
+            <a class="explore-row" href="/ayat"><span class="explore-name">Ayats</span><span class="explore-value">Search the Quran by topic</span><Icon d={ARROW} size={18} /></a>
           </div>
         </Section>
         <Section title="Browse by province" id="provinces">

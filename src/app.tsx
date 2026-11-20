@@ -5,16 +5,20 @@ import { loadArticles } from './lib/articles.ts';
 import { conventionsFromEnv } from './lib/config.ts';
 import { aboutParagraphs, faqs, type Facts } from './lib/content.ts';
 import { pktMs, ramadanPeriod } from './lib/ramadan.ts';
-import { addDays, hhmm, parseYm, parseYmd, pktToday, secondsUntilPktMidnight, ymdKey, hijri, type YMD } from './lib/date.ts';
+import { addDays, h12 as hhmm12, hhmm, parseYm, parseYmd, pktToday, secondsUntilPktMidnight, ymdKey, hijri, type YMD } from './lib/date.ts';
 import type { Day } from './lib/engine.ts';
 import { qibla } from './lib/geo.ts';
 import { compareNearby, ramadanPreview, yearOverview } from './lib/cityfacts.ts';
 import { refreshStatus } from './lib/refresh.ts';
 import { PROVINCE_NAMES, Repo, TimesSource, type Place } from './lib/repo.ts';
 import { CityPage, HomePage, NotFoundPage, ProvincePage, type RamadanCountdown } from './views.tsx';
-import { DuaPage, DuasHubPage, EventsPage, IslamicDatePage, NamazGuidePage, PANJ, QuranIndexPage, RamadanCityPage, RamadanPage, SitePage, SurahPage } from './pages.tsx';
+import { DuaPage, DuasHubPage, EventPage, EventsPage, IslamicDatePage, NamazGuidePage, PANJ, QuranIndexPage, RamadanCityPage, RamadanPage, SitePage, SurahPage } from './pages.tsx';
 import { loadSurahContent } from './lib/surah-content.ts';
-import { hijriMonthDays, hijriToGregorian, upcomingEvents, HIJRI_MONTHS } from './lib/islamic.ts';
+import { eventDatesByYear, hijriMonthDays, hijriToGregorian, upcomingEvents, HIJRI_MONTHS } from './lib/islamic.ts';
+import { EVENT_CONTENT, eventContentBySlug, REFS } from './lib/event-content.ts';
+import { AYAT, HADITH, ayatById, hadithById, splitCitations } from './lib/references.ts';
+import { createQuranSearch } from './lib/quran-search.ts';
+import { AyatHubPage, AyatPage, HadithHubPage, HadithPage, type CitedOn } from './refpages.tsx';
 import { DUA_GROUPS } from './lib/duas.ts';
 import { readFileSync } from 'node:fs';
 
@@ -170,6 +174,8 @@ export function createApp(db: DatabaseSync) {
     const urls = [`${site}/`, ...pages.map((p) => `${site}${p}`), ...Object.keys(PROVINCE_NAMES).map((s) => `${site}/${s}`),
       ...repo.allCities().map((x) => `${site}/${x.slug}`), ...repo.surahs().map((x) => `${site}/surah/${x.slug}`),
       ...DUA_GROUPS.flatMap((g) => g.duas).map((d) => `${site}/duas/${d.id}`),
+      ...EVENT_CONTENT.map((e) => `${site}/islamic-events/${e.slug}`),
+      `${site}/hadith`, ...HADITH.map((h) => `${site}/hadith/${h.id}`), `${site}/ayat`, ...AYAT.map((a) => `${site}/ayat/${a.id}`),
       ...repo.topCities(null, RAMADAN_INDEXED).map((x) => `${site}/ramadan/${x.slug}`)];
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
       .map((u) => `<url><loc>${u}</loc><lastmod>${d}</lastmod><changefreq>daily</changefreq></url>`).join('\n')}\n</urlset>\n`;
@@ -213,6 +219,79 @@ export function createApp(db: DatabaseSync) {
     const date = today();
     const events = upcomingEvents(date, conv.hijriOffsetDays, ramadanPeriod(date, conv.hijriOffsetDays, process.env));
     return c.html(<EventsPage site={site} today={date} offset={conv.hijriOffsetDays} events={events} />);
+  });
+
+  // ---------------- Reference library: hadith, ayats, Quran search ----------------
+  const quranSearch = createQuranSearch(repo);
+  // Which pages cite each hadith or passage, so every reference page links back to them.
+  const citedOn = (() => {
+    let map: Map<string, CitedOn> | null = null;
+    return (href: string): CitedOn => {
+      if (!map) {
+        map = new Map();
+        const add = (to: string, title: string, from: string) => {
+          const list = map!.get(to) ?? [];
+          if (!list.some((x) => x.href === from)) list.push({ title, href: from });
+          map!.set(to, list);
+        };
+        for (const e of EVENT_CONTENT) {
+          const page = `/islamic-events/${e.slug}`;
+          const keys = new Set([...e.refs, ...e.importance.map((i) => i.ref).filter((k): k is string => !!k)]);
+          for (const k of keys) if (REFS[k]?.url) add(REFS[k].url, e.name, page);
+        }
+        for (const g of DUA_GROUPS) for (const d of g.duas) {
+          for (const part of splitCitations(d.source)) if (typeof part !== 'string') add(part.href, d.roman ?? d.title, `/duas/${d.id}`);
+          if (d.quran) for (const a of AYAT) if (a.surah === d.quran.surah && d.quran.ayahs.some((n) => n >= a.from && n <= a.to)) add(`/ayat/${a.id}`, d.roman ?? d.title, `/duas/${d.id}`);
+        }
+      }
+      return map.get(href) ?? [];
+    };
+  })();
+
+  app.get('/api/quran-search', (c) => {
+    const r = quranSearch(c.req.query('q') ?? '');
+    return c.json({ q: r.q, total: r.total, terms: r.terms, arabic: r.arabic, any: r.any,
+      results: r.results.map((h) => ({ ref: `${h.surah}:${h.n}`, surah: h.surah, n: h.n, name: h.name, slug: h.slug, ar: h.ar, en: h.en })) });
+  });
+
+  app.get('/hadith', (c) => c.html(<HadithHubPage site={site} list={HADITH} q={c.req.query('q') ?? ''} />));
+  app.get('/hadith/:id', (c) => {
+    const h = hadithById.get(c.req.param('id'));
+    if (!h) return c.html(<NotFoundPage site={site} />, 404);
+    return c.html(<HadithPage site={site} h={h} cited={citedOn(`/hadith/${h.id}`)} more={HADITH.filter((x) => x.category === h.category && x.id !== h.id).slice(0, 8)} />);
+  });
+  app.get('/ayat', (c) => {
+    const list = AYAT.map((a) => ({ a, surah: repo.surah(String(a.surah))!, first: repo.ayahs(a.surah, [a.from])[0]?.en ?? '' }));
+    const q = c.req.query('q');
+    return c.html(<AyatHubPage site={site} list={list} search={q ? quranSearch(q) : null} />);
+  });
+  app.get('/ayat/:id', (c) => {
+    const a = ayatById.get(c.req.param('id'));
+    const surah = a ? repo.surah(String(a.surah)) : null;
+    if (!a || !surah) return c.html(<NotFoundPage site={site} />, 404);
+    const nums = Array.from({ length: a.to - a.from + 1 }, (_, i) => a.from + i);
+    return c.html(<AyatPage site={site} a={a} surah={surah} ayahs={repo.ayahs(a.surah, nums)} cited={citedOn(`/ayat/${a.id}`)}
+      more={AYAT.filter((x) => x.category === a.category && x.id !== a.id)} />);
+  });
+
+  // One page per event: countdown, meaning, references. Night events count down to Maghrib in Islamabad.
+  app.get('/islamic-events/:slug', (c) => {
+    const content = eventContentBySlug.get(c.req.param('slug'));
+    if (!content) return c.html(<NotFoundPage site={site} />, 404);
+    const date = today();
+    const events = upcomingEvents(date, conv.hijriOffsetDays, ramadanPeriod(date, conv.hijriOffsetDays, process.env));
+    const event = events.find((e) => e.id === content.id);
+    if (!event) return c.html(<NotFoundPage site={site} />, 404);
+    const t = times();
+    const isb = repo.cityBySlug('islamabad/islamabad');
+    let start = pktMs(event.date, 0), end = pktMs(event.date, 1440), startText = '12:00 AM';
+    if (event.night && isb) {
+      const eve = addDays(event.date, -1);
+      const maghrib = t.day(isb, eve).maghrib;
+      start = pktMs(eve, maghrib); end = pktMs(event.date, t.day(isb, event.date).fajr); startText = hhmm12(maghrib);
+    }
+    return c.html(<EventPage site={site} event={event} content={content} timer={{ start, end }} startText={startText}
+      future={eventDatesByYear(event.id, event.hijriYear + 1, 4, conv.hijriOffsetDays)} others={events.filter((e) => e.id !== event.id)} />);
   });
 
   app.get('/islamic-date', (c) => {

@@ -175,7 +175,7 @@
         el.addEventListener('animationend', () => { el.classList.remove('reveal-in'); el.style.animationDelay = ''; }, { once: true });
       });
     }, { rootMargin: '0px 0px -8% 0px' });
-    document.querySelectorAll('.city-card > .card, .surah-card, .dua-index li, .event, .ramadan-band').forEach((el) => {
+    document.querySelectorAll('.city-card > .card, .surah-card, .dua-index li, .event, .ramadan-band, .ref-cards > li').forEach((el) => {
       if (below(el)) { el.classList.add('reveal-pre'); io.observe(el); }
     });
     document.querySelectorAll('.compass-turn').forEach((el) => {
@@ -305,6 +305,102 @@
       e.preventDefault();
       if (a.dataset.letter !== want || !azList.querySelector('.name-list')) load(a.dataset.letter);
     });
+  }
+
+  // --- Islamic event countdown: before -> counting; during -> live message; after -> passed ---
+  document.querySelectorAll('[data-event-timer]').forEach((el) => {
+    const t = JSON.parse(el.dataset.eventTimer);
+    const label = el.querySelector('[data-e-label]');
+    const clock = el.querySelector('.ramadan-clock');
+    const status = el.querySelector('[data-e-status]');
+    const u = { days: el.querySelector('[data-e="days"]'), hours: el.querySelector('[data-e="hours"]'), min: el.querySelector('[data-e="min"]'), sec: el.querySelector('[data-e="sec"]') };
+    let stage = '';
+    const tick = () => {
+      setTimeout(tick, 1000 - (Date.now() % 1000) + 5);
+      const now = Date.now();
+      const s = now < t.start ? 'before' : now < t.end ? 'live' : 'passed';
+      if (s !== stage) {
+        stage = s;
+        el.dataset.stage = s;
+        label.textContent = s === 'before' ? t.label : s === 'live' ? t.live : t.passed;
+        clock.hidden = s !== 'before';
+        status.textContent = label.textContent;
+      }
+      if (s !== 'before') return;
+      const left = Math.floor((t.start - now) / 1000);
+      roll(u.days, Math.floor(left / 86400));
+      roll(u.hours, String(Math.floor((left % 86400) / 3600)).padStart(2, '0'));
+      roll(u.min, String(Math.floor((left % 3600) / 60)).padStart(2, '0'));
+      u.sec.textContent = String(left % 60).padStart(2, '0');
+    };
+    tick();
+  });
+
+  // --- Hadith hub: filter the cards as you type (the form still submits without the script) ---
+  const hf = document.querySelector('[data-hadith-filter]');
+  if (hf) {
+    const input = hf.querySelector('input');
+    const count = document.querySelector('[data-hadith-count]');
+    const cards = [...document.querySelectorAll('[data-search]')];
+    const run = () => {
+      const typed = input.value.trim();
+      const terms = typed.toLowerCase().split(/\s+/).filter(Boolean);
+      let n = 0;
+      cards.forEach((li) => { const ok = terms.every((t) => li.dataset.search.includes(t)); li.hidden = !ok; if (ok) n++; });
+      document.querySelectorAll('main .section').forEach((sec) => {
+        const lis = sec.querySelectorAll('[data-search]');
+        if (lis.length) sec.hidden = ![...lis].some((li) => !li.hidden);
+      });
+      count.textContent = terms.length ? `${n} of ${cards.length} hadith match “${typed}”` : '';
+    };
+    input.addEventListener('input', run);
+    hf.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  }
+
+  // --- Quran search on the Ayats page: results appear as you type ---
+  const qs = document.querySelector('[data-quran-search]');
+  const qr = document.querySelector('[data-quran-results]');
+  if (qs && qr) {
+    const input = qs.querySelector('input');
+    let timer, ctrl;
+    const marked = (text, terms) => {
+      if (!terms.length) return [document.createTextNode(text)];
+      const re = new RegExp(`(${terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'gi');
+      return text.split(re).map((part, i) => {
+        if (i % 2 === 0) return document.createTextNode(part);
+        const m = document.createElement('mark'); m.textContent = part; return m;
+      });
+    };
+    const render = (d) => {
+      const wrap = document.createElement('div'); wrap.className = 'quran-hits';
+      const head = document.createElement('p'); head.className = 'ref-count';
+      head.textContent = d.total
+        ? `${d.any ? `No ayah has all of “${d.q}”, so here are ${d.total} with any of the words` : `${d.total} ${d.total === 1 ? 'ayah' : 'ayahs'} found for “${d.q}”`}${d.total > d.results.length ? `, showing the best ${d.results.length}` : ''}`
+        : `No ayahs found for “${d.q}”. Try another word or a reference such as 2:255.`;
+      const ol = document.createElement('ol'); ol.className = 'quran-hit-list';
+      d.results.forEach((h) => {
+        const li = document.createElement('li'); li.className = 'quran-hit';
+        const a = document.createElement('a'); a.className = 'quran-hit-ref'; a.href = `/surah/${h.slug}#ayah-${h.n}`; a.textContent = `${h.ref} · Surah ${h.name}`;
+        const ar = document.createElement('p'); ar.className = 'quran-hit-ar'; ar.lang = 'ar'; ar.dir = 'rtl'; ar.textContent = h.ar;
+        const en = document.createElement('p'); en.className = 'quran-hit-en'; en.append(...marked(h.en, d.arabic ? [] : d.terms));
+        li.append(a, ar, en); ol.append(li);
+      });
+      wrap.append(head, ol);
+      qr.replaceChildren(wrap);
+    };
+    const go = (q) => {
+      ctrl?.abort(); ctrl = new AbortController();
+      fetch(`/api/quran-search?q=${encodeURIComponent(q)}`, { signal: ctrl.signal })
+        .then((r) => r.json()).then(render).catch(() => { /* aborted or offline: the form still works */ });
+      history.replaceState(null, '', `/ayat?q=${encodeURIComponent(q)}`);
+    };
+    input.addEventListener('input', () => {
+      clearTimeout(timer);
+      const q = input.value.trim();
+      if (q.length < 2) { qr.replaceChildren(); history.replaceState(null, '', '/ayat'); return; }
+      timer = setTimeout(() => go(q), 250);
+    });
+    qs.addEventListener('submit', (e) => { e.preventDefault(); const q = input.value.trim(); if (q.length >= 2) go(q); });
   }
 
   // --- Print timetable ---

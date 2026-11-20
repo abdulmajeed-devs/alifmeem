@@ -27,13 +27,18 @@ Daily prayer times for **854 city pages** in Pakistan, plus exact times for any 
 | `/` | Homepage: search, location, today's times for major cities |
 | `/<province>` and `/<province>/<city>` | Province A–Z lists and 854 city pages; `?near=<id>` shows a village's own times |
 | `/islamic-events` | Upcoming Islamic events with expected dates and day counts |
+| `/islamic-events/<event>` | One page per event (Shab-e-Barat, Shab-e-Miraj, Shab-e-Qadr, Eid ul-Fitr, Day of Arafah, Eid ul-Adha, Islamic New Year, Ashura, 12 Rabi ul Awal): live countdown, meaning, how it is observed in Pakistan, Quran and hadith references with grades, five-year dates, FAQ. Content lives in `src/lib/event-content.ts` |
 | `/islamic-date` | Today's Hijri date, month calendar, Gregorian↔Hijri converter |
 | `/ramadan` | Ramadan countdown, key dates, first-day Sehri/Iftar in major cities |
 | `/ramadan/<province>/<city>` | City Ramadan calendar: Hanafi and Fiqh Jafria Sehri/Iftar, fast length, print layout. The top 100 cities are indexed; the rest are `noindex` |
 | `/surah` and `/surah/<name>` | All 114 surahs in Arabic (Tanzil Uthmani) with Pickthall's English translation |
 | `/duas` and `/duas/<name>` | Dua hub, plus one page per dua: Arabic, transliteration, meaning, source, FAQ |
+| `/hadith` and `/hadith/<id>` | Every hadith cited on the site, by topic, with a filter search. Each page: the Arabic text (data/hadith.json, as printed by the standard editions), Alif Meem's own English rendering of the meaning, collection, number, book, narrator, grade, and the pages that cite it. Data and English in `src/lib/references.ts` |
+| `/ayat` and `/ayat/<id>` | Quran passages cited on the site, by topic, plus a search of all 6,236 ayahs in English or Arabic (`?q=`, also `/api/quran-search?q=`; references like `2:255` work). Each page: Arabic, Pickthall's English, context, and the pages that cite it |
 | `/namaz-guide` | Prayer time windows, rakats, nafl and forbidden times |
 | `/about`, `/privacy-policy`, `/terms` | Site pages, linked from the footer |
+
+References never link to other websites: any hadith or verse cited in the content is linked to its own page here (citations such as "Sahih al-Bukhari 2017" or "Quran 97:1" in FAQs and dua sources are linked automatically). To cite a new hadith or passage, add it to `src/lib/references.ts` (and its Arabic to `data/hadith.json`). The only outside links are the licence credits in the footer.
 
 The Quran text lives in `data/quran.json`, and `npm run db:build` loads it into SQLite. The Arabic is the Tanzil Uthmani text, reproduced verbatim; keep the Tanzil attribution. The English translation is Pickthall's (1930, public domain).
 
@@ -82,6 +87,7 @@ npm run dev           # http://localhost:3000, rebuilds and restarts on change
 | `FORBIDDEN_BEFORE_SUNSET_MIN` | 20 | Forbidden window before sunset |
 | `HIJRI_OFFSET_DAYS` | 0 | Shift the Umm al-Qura date, e.g. -1 to follow Ruet-e-Hilal |
 | `RAMADAN_START` / `RAMADAN_EID` | (none) | First fast and Eid dates once Pakistan's Ruet-e-Hilal Committee announces them (e.g. `2027-02-09` / `2027-03-10`). Without them the Ramadan countdown uses the Umm al-Qura calendar (1 Ramadan 1448 = 8 Feb 2027). Ignored automatically after that Eid |
+| `EVENT_DATES` | (none) | Announced event dates as JSON, e.g. `{"shab-e-barat":"2027-01-24"}` (the Hijri day; night events start the evening before). Without it, events show the day after the Umm al-Qura date, Pakistan's usual sighting, with the Umm al-Qura date as the alternative |
 | `REFRESH_NEXT_MONTH_FROM_DAY` | 20 | Day of the month from which next month is fetched |
 | `REFRESH_CONCURRENCY` | 2 | Parallel AlAdhan requests (keep low; more triggers 503 errors) |
 

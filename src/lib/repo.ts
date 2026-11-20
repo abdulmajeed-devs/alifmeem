@@ -114,6 +114,11 @@ export class Repo {
     return this.db.prepare(`SELECT ${SURAH_COLS} FROM quran_surahs WHERE n != ? AND juz_to >= ? AND juz_from <= ? ORDER BY n`).all(s.n, s.juz_from, s.juz_to) as Surah[];
   }
 
+  /** Every ayah of the Quran in order, for search. */
+  allAyahs(): { surah: number; n: number; ar: string; en: string }[] {
+    return this.db.prepare('SELECT surah, n, ar, en FROM quran_ayahs ORDER BY surah, n').all() as { surah: number; n: number; ar: string; en: string }[];
+  }
+
   ayahs(surah: number, only?: number[]): Ayah[] {
     const rows = this.db.prepare('SELECT n, ar, en FROM quran_ayahs WHERE surah = ? ORDER BY n').all(surah) as Ayah[];
     return only ? rows.filter((r) => only.includes(r.n)) : rows;

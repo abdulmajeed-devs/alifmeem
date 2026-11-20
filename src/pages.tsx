@@ -1,15 +1,18 @@
 // Templates for the content pages: events, Islamic date, Ramadan, Quran, duas, and site pages.
 import type { Child } from 'hono/jsx';
 import { fmtDate } from './lib/content.ts';
-import { h12, hijri, ymdKey, type YMD } from './lib/date.ts';
+import { addDays, h12, hijri, ymdKey, type YMD } from './lib/date.ts';
 import type { Day } from './lib/engine.ts';
 import { HIJRI_MONTHS, type IslamicEvent } from './lib/islamic.ts';
+import { eventContentById, REFS, type EventContent, type EventFacts } from './lib/event-content.ts';
+import { AYAT, ayatLabel } from './lib/references.ts';
+import { QuranSearchBox } from './refpages.tsx';
 import type { RamadanPeriod } from './lib/ramadan.ts';
 import type { Ayah, Place, Surah } from './lib/repo.ts';
 import type { Dua, DuaGroup } from './lib/duas.ts';
 import type { SurahContent } from './lib/surah-content.ts';
 import { RAKATS } from './lib/cityfacts.ts';
-import { ArchTop, ARROW, Crumbs, crumbsLd, Faq, faqLd, Icon, Layout, RamadanTimer, Section, SITE_NAME, type RamadanCountdown } from './views.tsx';
+import { ArchTop, ARROW, Crumbs, RefText, crumbsLd, Faq, faqLd, Icon, Layout, RamadanTimer, Section, SITE_NAME, type RamadanCountdown } from './views.tsx';
 
 const longDate = (d: YMD) => fmtDate(d, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 const shortDate = (d: YMD) => fmtDate(d, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
@@ -29,6 +32,9 @@ function PageHead(p: { crumbs: [string, string | null][]; title: string; sub?: C
 }
 
 // ---------------- Upcoming events ----------------
+/** Page for an event: its own page, or the Ramadan page for the start of Ramadan. */
+export const eventHref = (id: string) => (id === 'ramadan' ? '/ramadan' : eventContentById.has(id) ? `/islamic-events/${eventContentById.get(id)!.slug}` : null);
+
 export function EventsPage(p: { site: string; today: YMD; offset: number; events: IslamicEvent[] }) {
   const url = `${p.site}/islamic-events`;
   const next = p.events[0];
@@ -52,7 +58,7 @@ export function EventsPage(p: { site: string; today: YMD; offset: number; events
                   <span class="event-month">{fmtDate(e.date, { month: 'short', year: 'numeric' })}</span>
                 </div>
                 <div class="event-body">
-                  <h2 class="event-name">{e.name}</h2>
+                  <h2 class="event-name">{eventHref(e.id) ? <a href={eventHref(e.id)!}>{e.name}</a> : e.name}</h2>
                   <p class="event-meta">
                     {e.night ? <>Night of {longDate(prevDay(e.date))} (evening)</> : longDate(e.date)}
                     <span aria-hidden="true"> · </span>{e.hijri.d} {HIJRI_MONTHS[e.hijri.m - 1]}
@@ -66,6 +72,121 @@ export function EventsPage(p: { site: string; today: YMD; offset: number; events
           <p class="muted small note-line">Dates follow the Umm al-Qura calendar and may move by a day in Pakistan after moon sighting.</p>
         </Section>
         <Section title="Frequently asked questions"><Faq list={faq} /></Section>
+      </div>
+    </Layout>
+  );
+}
+
+// ---------------- One Islamic event ----------------
+const ord = (n: number) => `${n}${n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'}`;
+
+export function EventPage(p: {
+  site: string; event: IslamicEvent; content: EventContent; startText: string;
+  timer: { start: number; end: number };
+  future: { hijriYear: number; date: YMD; alternative: YMD }[];
+  others: IslamicEvent[];
+}) {
+  const e = p.event, c = p.content;
+  const month = HIJRI_MONTHS[e.hijri.m - 1];
+  const nightOf = (d: YMD) => `the night of ${longDate(prevDay(d))}`;
+  const when = e.night ? nightOf(e.date) : longDate(e.date);
+  const alt = e.alternative ? (e.night ? nightOf(e.alternative) : longDate(e.alternative)) : null;
+  const year = e.date.y;
+  const extra: Record<string, string> = {};
+  if (e.id === 'ashura') extra.ninth = longDate(prevDay(e.date));
+  if (e.id === 'eid-ul-fitr') extra.chandRaat = `the evening of ${longDate(prevDay(e.date))}`;
+  if (e.id === 'laylat-al-qadr') {
+    const first = addDays(e.date, -26); // 1 Ramadan
+    extra.oddNights = [21, 23, 25, 27, 29].map((n) => `${ord(n)}: ${nightOf(addDays(first, n - 1)).replace('the night of ', '')}`).join('; ') + '. Each night begins at Maghrib on the evening shown.';
+  }
+  const facts: EventFacts = { name: c.name, year, hijriYear: e.hijriYear, when, alt, announced: e.announced, extra };
+  const faq = c.faq(facts);
+  const url = `${p.site}/islamic-events/${c.slug}`;
+  const dateShort = (d: YMD) => fmtDate(d, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+  const rows = [{ hijriYear: e.hijriYear, date: e.date, alternative: e.alternative }, ...p.future];
+  return (
+    <Layout title={`${c.search} ${year} Date in Pakistan – ${c.titleTail}`}
+      description={`${c.name} ${year} (${e.hijri.d} ${month} ${e.hijriYear} AH) is ${e.announced ? '' : 'expected '}in Pakistan on ${when}. Live countdown, why Muslims observe it and how it is marked in Pakistan, with Quran and hadith references.`}
+      canonical={url} path="/islamic-events" ld={[crumbsLd([['Pakistan', `${p.site}/`], ['Upcoming events', `${p.site}/islamic-events`], [c.name, url]]), faqLd(faq)]}>
+      <div class="container">
+        <PageHead crumbs={[['Home', '/'], ['Upcoming events', '/islamic-events'], [c.name, null]]} title={`${c.name} ${year} in Pakistan`}
+          sub={<>{e.hijri.d} {month} {e.hijriYear} AH · also called {c.aka}</>} />
+        <section class="card arch arch-xl ramadan-hero event-hero" aria-label={`${c.name} countdown`}>
+          <ArchTop />
+          <div class="event-timer" data-event-timer={JSON.stringify({ start: p.timer.start, end: p.timer.end, label: c.label, live: c.live, passed: c.passed })}>
+            <p class="ramadan-label" data-e-label>{c.label}</p>
+            <div class="ramadan-clock" aria-hidden="true">
+              {(['days', 'hours', 'min', 'sec'] as const).map((u) => (
+                <div class="ramadan-unit"><span class="ramadan-num" data-e={u}>--</span><span class="ramadan-unit-label">{u}</span></div>
+              ))}
+            </div>
+            <p class="event-when-line"><strong>{e.announced ? 'Announced: ' : 'Expected: '}{when}</strong>{alt && <>, or {alt} if the moon is sighted a day earlier</>}</p>
+            <p class="ramadan-note">{e.night
+              ? <>The night begins at Maghrib in Islamabad ({p.startText}) and lasts until Fajr. <a href="/islamabad/islamabad">Times for your city</a>.</>
+              : <>Counting down to the start of the day, 12:00 AM Pakistan time.</>} Dates are confirmed by Pakistan's Central Ruet-e-Hilal Committee.</p>
+            <p class="sr-only" data-e-status aria-live="polite"></p>
+          </div>
+          <dl class="event-facts">
+            <div><dt>Hijri date</dt><dd>{e.hijri.d} {month} {e.hijriYear}</dd></div>
+            <div><dt>{e.night ? 'Night of' : 'Date'}</dt><dd>{dateShort(e.night ? prevDay(e.date) : e.date)}</dd></div>
+            <div><dt>Days left</dt><dd>{e.daysUntil === 0 ? 'Today' : e.daysUntil}</dd></div>
+          </dl>
+        </section>
+
+        <Section title={`What is ${c.name}?`}>
+          <div class="prose">{c.intro.map((t) => <p>{t}</p>)}</div>
+        </Section>
+
+        <Section title={`Why Muslims observe ${c.name}`}>
+          <ul class="source-list">
+            {c.importance.map((i) => (
+              <li><p>{i.text}</p>{i.ref && REFS[i.ref] && <p class="source-line"><a href={REFS[i.ref].url}>{REFS[i.ref].label}</a>{REFS[i.ref].grade && REFS[i.ref].grade !== 'Sahih' ? ` · ${REFS[i.ref].grade}` : ''}</p>}</li>
+            ))}
+          </ul>
+        </Section>
+
+        <Section title={`How ${c.name} is observed in Pakistan`}>
+          <ul class="event-practices">{c.practices.map((t) => <li><RefText text={t} /></li>)}</ul>
+          <p class="event-holiday"><strong>Holiday status:</strong> {c.holiday}</p>
+          {c.note && <div class="card event-note"><h3>{c.note.title}</h3><p>{c.note.text}</p></div>}
+        </Section>
+
+        <Section title={`${c.name} dates for the next five years`} lead="Expected dates in Pakistan. Each may move by a day after moon sighting.">
+          <div class="table-scroll">
+            <table class="month">
+              <thead><tr><th>Hijri year</th><th>{e.night ? 'Night of (expected)' : 'Expected date'}</th><th>Or (a day earlier)</th></tr></thead>
+              <tbody>
+                {rows.map((r, i) => (
+                  <tr class={i === 0 ? 'is-today' : ''}>
+                    <td>{r.hijriYear} AH</td>
+                    <td>{dateShort(e.night ? prevDay(r.date) : r.date)}</td>
+                    <td>{r.alternative ? dateShort(e.night ? prevDay(r.alternative) : r.alternative) : '–'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Section>
+
+        <Section title="References">
+          <ol class="ref-list">
+            {c.refs.filter((k) => REFS[k]).map((k) => (
+              <li>{REFS[k].url ? <a href={REFS[k].url}>{REFS[k].label}</a> : REFS[k].label}{REFS[k].grade ? <span class="muted"> · {REFS[k].grade}</span> : ''}</li>
+            ))}
+          </ol>
+          <p class="muted small note-line">Each hadith and verse opens on its own page with the Arabic text: see all <a href="/hadith">hadith</a> and <a href="/ayat">ayats</a>.</p>
+        </Section>
+
+        <Section title="Frequently asked questions"><Faq list={faq} /></Section>
+
+        <Section title="Other Islamic events">
+          <ul class="link-list">
+            {p.others.map((o) => (
+              <li>{eventHref(o.id) ? <a href={eventHref(o.id)!}>{o.name}</a> : <strong>{o.name}</strong>}
+                <span class="muted"> · {o.night ? `night of ${fmtDate(prevDay(o.date), { day: 'numeric', month: 'short', year: 'numeric' })}` : fmtDate(o.date, { day: 'numeric', month: 'short', year: 'numeric' })}</span></li>
+            ))}
+          </ul>
+        </Section>
       </div>
     </Layout>
   );
@@ -324,6 +445,8 @@ export function QuranIndexPage(p: { site: string; surahs: Surah[] }) {
       canonical={url} path="/surah" ld={[crumbsLd([['Pakistan', `${p.site}/`], ['Read Surah', url]])]}>
       <div class="container">
         <PageHead crumbs={[['Home', '/'], ['Read Surah', null]]} title="Read Surah" sub="All 114 surahs of the Holy Quran in Arabic with English translation" />
+        <QuranSearchBox q="" />
+        <p class="muted small note-line">Search any topic, word or reference across the Quran, or browse <a href="/ayat">ayats by topic</a>.</p>
         <Section title="Popular surahs">
           <div class="surah-grid">
             {popular.map((s) => <SurahCard s={s} />)}
@@ -410,6 +533,7 @@ export function SurahPage(p: {
             <div class="ayah" id={`ayah-${a.n}`}>
               <p class="ayah-ar" lang="ar" dir="rtl">{a.ar} <span class="ayah-end" aria-label={`Ayah ${a.n}`}>{'\uFD3F'}{toArabicDigits(a.n)}{'\uFD3E'}</span></p>
               <p class="ayah-en"><span class="ayah-num">{s.n}:{a.n}</span> {a.en}{sajda.has(a.n) && <span class="sajda-mark"> · Sajda (prostration) here</span>}</p>
+              {AYAT.filter((x) => x.surah === s.n && x.from === a.n).map((x) => <p class="ayah-about"><a href={`/ayat/${x.id}`}>About {ayatLabel(x)}: {x.title}</a></p>)}
             </div>
           ))}
         </article>
@@ -554,7 +678,7 @@ export function DuaPage(p: { site: string; dua: ResolvedDua; group: ResolvedGrou
           <p class="dua-source">
             {d.verses && d.surah
               ? <>Quran, <a href={`/surah/${d.surah.slug}#ayah-${d.quran!.ayahs[0]}`}>Surah {d.surah.name} {d.quran!.surah}:{d.quran!.ayahs.join('–')}</a></>
-              : d.url ? <><a href={d.url} rel="nofollow noopener">{d.source}</a>{d.grade ? ` · ${d.grade}` : ''}</> : d.source}
+              : <><RefText text={d.source} />{d.grade ? ` · ${d.grade}` : ''}</>}
           </p>
         </article>
         {d.notes && <div class="card weak-note"><h3>Note</h3><p>{d.notes}</p></div>}

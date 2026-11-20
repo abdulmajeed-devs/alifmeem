@@ -8,6 +8,8 @@ import { createApp } from './app.tsx';
 import { openDb } from './db.ts';
 import { PROVINCE_NAMES, Repo } from './lib/repo.ts';
 import { DUA_GROUPS } from './lib/duas.ts';
+import { EVENT_CONTENT } from './lib/event-content.ts';
+import { AYAT, HADITH } from './lib/references.ts';
 
 const db = openDb();
 const root = new Hono();
@@ -41,6 +43,8 @@ async function warmUp() {
     ...repo.allCities().map((c) => `/${c.slug}`),
     ...repo.surahs().map((s) => `/surah/${s.slug}`),
     '/namaz-guide', ...DUA_GROUPS.flatMap((g) => g.duas).map((d) => `/duas/${d.id}`),
+    ...EVENT_CONTENT.map((e) => `/islamic-events/${e.slug}`),
+    '/hadith', ...HADITH.map((h) => `/hadith/${h.id}`), '/ayat', ...AYAT.map((a) => `/ayat/${a.id}`),
     ...repo.topCities(null, 100).map((c) => `/ramadan/${c.slug}`)];
   const t0 = Date.now();
   for (const p of paths) {
