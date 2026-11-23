@@ -9,6 +9,21 @@ export type Conventions = {
   hijriOffsetDays: number;         // shift Umm al-Qura date to match Ruet-e-Hilal if needed
 };
 
+export type RuntimeSettings = Partial<Record<
+  'SITE_URL' | 'MAGHRIB_OFFSET_MIN' | 'ISHRAQ_AFTER_SUNRISE_MIN' |
+  'FORBIDDEN_AFTER_SUNRISE_MIN' | 'ZAWAL_BEFORE_DHUHR_MIN' |
+  'FORBIDDEN_BEFORE_SUNSET_MIN' | 'HIJRI_OFFSET_DAYS' | 'RAMADAN_START' |
+  'RAMADAN_EID' | 'EVENT_DATES' | 'NOW_OVERRIDE' | 'FORCE_THEME' | 'FORCE_STATIC' |
+  'CACHE_MAX', string
+>>;
+
+export const clock = (settings: RuntimeSettings) => () => settings.NOW_OVERRIDE ? new Date(settings.NOW_OVERRIDE) : new Date();
+
+export const cacheMax = (settings: RuntimeSettings) => {
+  const max = Number(settings.CACHE_MAX);
+  return Number.isSafeInteger(max) && max > 0 ? max : 5000;
+};
+
 export const DEFAULT_CONVENTIONS: Conventions = {
   maghribOffsetMin: 0,
   ishraqAfterSunriseMin: 20,

@@ -1,0 +1,36 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "alifmeem-refresh",
+  "main": "src/cloudflare/refresh.ts",
+  "compatibility_date": "2026-11-19",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "triggers": { "crons": ["*/15 * * * *"] },
+  "vars": { "REFRESH_NEXT_MONTH_FROM_DAY": "20", "REFRESH_CONCURRENCY": "2" },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "alifmeem-db",
+      "database_id": "a01577f4-453c-4b0b-8618-ca0a7249a593",
+      "migrations_dir": "db/d1"
+    }
+  ],
+  "env": {
+    "preview": {
+      "workers_dev": false,
+      "preview_urls": false,
+      "observability": { "enabled": true },
+      "triggers": { "crons": ["*/15 * * * *"] },
+      "vars": { "REFRESH_NEXT_MONTH_FROM_DAY": "20", "REFRESH_CONCURRENCY": "2" },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "alifmeem-preview-db",
+          "database_id": "44d94649-ca0f-4ca2-ac9d-34e68ef03095",
+          "migrations_dir": "db/d1"
+        }
+      ]
+    }
+  }
+}

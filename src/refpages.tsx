@@ -2,8 +2,8 @@
 import type { Child } from 'hono/jsx';
 import { ARROW, ArchTop, Crumbs, crumbsLd, Faq, faqLd, Icon, Layout, Section } from './views.tsx';
 import {
-  AYAT_CATEGORIES, COLLECTIONS, HADITH_CATEGORIES, ayatLabel, hadithLabel, hadithSource,
-  type Ayat, type Hadith,
+  AYAT_CATEGORIES, COLLECTIONS, HADITH_CATEGORIES, ayatLabel, hadithLabel,
+  type Ayat, type Hadith, type HadithSource,
 } from './lib/references.ts';
 import type { QuranHit, QuranResults } from './lib/quran-search.ts';
 import type { Ayah, Surah } from './lib/repo.ts';
@@ -95,9 +95,9 @@ const gradeWord = (g: string) => g.split(/[ (,]/)[0];
 const gradeClass = (g: string) => (/^sahih|^hasan/i.test(g) ? 'accepted' : /maudu/i.test(g) ? 'fabricated' : 'weak');
 
 // ---------------- One hadith ----------------
-export function HadithPage(p: { site: string; h: Hadith; cited: CitedOn; more: Hadith[] }) {
+export function HadithPage(p: { site: string; h: Hadith; src: HadithSource | null; cited: CitedOn; more: Hadith[] }) {
   const h = p.h;
-  const src = hadithSource(h);
+  const src = p.src;
   const label = hadithLabel(h);
   const url = `${p.site}/hadith/${h.id}`;
   const cat = HADITH_CATEGORIES.find(([k]) => k === h.category)?.[1] ?? '';

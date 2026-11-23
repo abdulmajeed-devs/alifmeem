@@ -7,4 +7,4 @@ function version(file: string) {
   try { return createHash('sha1').update(readFileSync(file)).digest('hex').slice(0, 10); } catch { return 'dev'; }
 }
 
-export const asset = (name: 'style.css' | 'app.js') => `/${name}?v=${version(`public/${name}`)}`;
+export const assetVersions = () => ({ 'style.css': version('public/style.css'), 'app.js': version('public/app.js') });

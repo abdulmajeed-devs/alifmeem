@@ -1,6 +1,6 @@
 # Namaz Timings Pakistan
 
-Daily prayer times for **854 city pages** in Pakistan, plus exact times for any of **~149,000 towns and villages** through search and "Use my location". It runs on Node.js with SQLite, for an Ubuntu VPS.
+Daily prayer times for **854 city pages** in Pakistan, plus exact times for any of **~149,000 towns and villages** through search and "Use my location". The same Hono app runs on Cloudflare Pages with D1 or on Node.js with SQLite.
 
 ## How it works
 
@@ -61,6 +61,9 @@ The Quran text lives in `data/quran.json`, and `npm run db:build` loads it into 
 | `scripts/build-db.mjs` | Builds `data/namaz.db` from GeoNames and Wikidata |
 | `db/schema.sql` | SQLite schema |
 | `public/` | CSS, JS, favicon |
+| `functions/` | Cloudflare Pages entry points for the Hono app |
+| `src/cloudflare/refresh.ts` | Private scheduled Worker for AlAdhan updates |
+| `db/d1/` | D1 schema and scheduler state migrations |
 
 ## Local development
 
@@ -90,6 +93,27 @@ npm run dev           # http://localhost:3000, rebuilds and restarts on change
 | `EVENT_DATES` | (none) | Announced event dates as JSON, e.g. `{"shab-e-barat":"2027-01-24"}` (the Hijri day; night events start the evening before). Without it, events show the day after the Umm al-Qura date, Pakistan's usual sighting, with the Umm al-Qura date as the alternative |
 | `REFRESH_NEXT_MONTH_FROM_DAY` | 20 | Day of the month from which next month is fetched |
 | `REFRESH_CONCURRENCY` | 2 | Parallel AlAdhan requests (keep low; more triggers 503 errors) |
+
+## Cloudflare Pages
+
+Use the Git-integrated `alifmeem` project with `main` for production and `cloudflare-pages` for preview. Set the build command to `npm run pages:build`, the output directory to `dist/pages`, and the build environment to Node 22. Both Wrangler configs bind `DB` to the matching preview or production database. Apply the matching migrations and import the snapshot before enabling its scheduler.
+
+To take a WAL-aware copy of the current SQLite database and prepare the import, use a new private directory outside the repo. Omit `--source` when importing from an existing online backup.
+
+```powershell
+npm run d1:export -- --source data/namaz.db --snapshot '<private-path>/namaz.db' --out '<private-path>/import'
+npx wrangler d1 migrations apply alifmeem-preview-db --local --env preview
+npx wrangler d1 execute alifmeem-preview-db --local --env preview --file '<private-path>/import/<chunk>.sql'
+npm run pages:dev -- --d1 'DB=<preview D1 ID from wrangler.jsonc>'
+```
+
+Import every chunk in the order listed in `manifest.json`. The exporter requires the snapshot Quran tables to match the tracked Quran data that supplies Pages search. Stage any optional articles or surah content in the Git build inputs and carry over the timing and announcement values into the Wrangler configuration. Set testing overrides through local `.dev.vars` or preview settings.
+
+`npm run worker:deploy:preview` deploys the preview scheduler. Use `npx wrangler tail --config wrangler.refresh.jsonc --env preview` to observe it and disable its trigger after preview acceptance. `npm run worker:deploy` deploys the production scheduler after the production data import.
+
+Pages caches eligible responses on the production custom domain for up to five minutes or until Pakistan midnight. In `/api/status`, `cacheEntries` counts unexpired keys recently observed by the current isolate. Each isolate starts with an empty count.
+
+See [the deployment plan](docs/cloudflare-pages-deployment-plan.md) for route and API acceptance, data reconciliation, production cutover, and rollback.
 
 ## Deploy on an Ubuntu VPS
 

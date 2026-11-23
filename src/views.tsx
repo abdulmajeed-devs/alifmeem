@@ -1,11 +1,11 @@
-import type { Child } from 'hono/jsx';
+import { createContext, useContext, type Child } from 'hono/jsx';
 import { raw } from 'hono/html';
 import { fmtDate, type Facts } from './lib/content.ts';
 import { h12, hijri, ymdKey, type YMD } from './lib/date.ts';
 import type { Day, Window } from './lib/engine.ts';
 import { PROVINCE_NAMES, type Place } from './lib/repo.ts';
 import { RAKATS, type NearbyRow, type RamadanPreview, type YearOverview } from './lib/cityfacts.ts';
-import { asset } from './lib/assets.ts';
+import type { SiteContent } from './lib/site-content.ts';
 import { splitCitations } from './lib/references.ts';
 
 export const SITE_NAME = 'Alif Meem';
@@ -62,11 +62,18 @@ export const NAV: [string, string][] = [
 // Chrome prefetches same-site links as soon as the visitor hovers or presses, so pages open instantly.
 const SPECULATION = JSON.stringify({ prefetch: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: ['/api/*', '/search*', '/*\?*'] } }] }, eagerness: 'moderate' }] });
 
+export const LayoutRuntime = createContext<{
+  theme?: string;
+  staticMode?: string;
+  assets: SiteContent['assets'];
+}>({ assets: { 'style.css': 'dev', 'app.js': 'dev' } });
+
 export function Layout(p: LayoutProps) {
+  const { theme, staticMode, assets } = useContext(LayoutRuntime);
   return (
     <>
       {raw('<!doctype html>')}
-      <html lang="en" data-theme={process.env.FORCE_THEME || undefined} data-static={process.env.FORCE_STATIC ? "" : undefined}>
+      <html lang="en" data-theme={theme || undefined} data-static={staticMode ? "" : undefined}>
         <head>
           <meta charset="utf-8" />
           <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -82,8 +89,8 @@ export function Layout(p: LayoutProps) {
           <meta name="theme-color" content="#064e3b" />
           <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin="" />
           <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-          <link rel="stylesheet" href={asset('style.css')} />
-          <script src={asset('app.js')} defer></script>
+          <link rel="stylesheet" href={`/style.css?v=${assets['style.css']}`} />
+          <script src={`/app.js?v=${assets['app.js']}`} defer></script>
           <script type="speculationrules" dangerouslySetInnerHTML={{ __html: SPECULATION }} />
           {(p.ld ?? []).map(jsonLd)}
         </head>

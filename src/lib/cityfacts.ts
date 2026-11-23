@@ -2,7 +2,7 @@
 // and the Ramadan preview. Everything here is computed, so every city page differs.
 import type { Conventions } from './config.ts';
 import { addDays, type YMD } from './date.ts';
-import { calculateCore, type Day } from './engine.ts';
+import { calculateHanafi, type Day } from './engine.ts';
 import { bearing, compass, distanceKm } from './geo.ts';
 import type { RamadanPeriod } from './ramadan.ts';
 import type { Place, TimesSource } from './repo.ts';
@@ -31,7 +31,7 @@ export function yearOverview(place: Place, month: { y: number; m: number }, conv
   let ld: Moment | null = null, sd: Moment | null = null;
   const end = addDays({ y: from.y + 1, m: from.m, d: 1 }, 0);
   for (let d: YMD = from; !(d.y === end.y && d.m === end.m && d.d === end.d); d = addDays(d, 1)) {
-    const c = calculateCore(place.lat, place.lon, d);
+    const c = calculateHanafi(place.lat, place.lon, d);
     const maghrib = c.sunset + conv.maghribOffsetMin;
     const day = c.sunset - c.sunrise;
     if (d.d === 1) months.push({ date: d, fajr: c.fajr, sunrise: c.sunrise, dhuhr: c.dhuhr, asr: c.asrHanafi, maghrib, isha: c.isha });

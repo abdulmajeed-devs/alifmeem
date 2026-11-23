@@ -3,7 +3,6 @@
 // Hadith: the Arabic text (public-domain classical text, as printed by sunnah.com) is loaded from
 // data/hadith.json; the English is Alif Meem's own rendering of the meaning, not a published translation.
 // Quran: Arabic (Tanzil Uthmani) and English (Pickthall, public domain) come from the database.
-import { readFileSync } from 'node:fs';
 
 export type Collection = 'bukhari' | 'muslim' | 'abudawud' | 'tirmidhi' | 'ibnmajah';
 export const COLLECTIONS: Record<Collection, string> = {
@@ -202,19 +201,6 @@ export const hadithById = new Map(HADITH.map((h) => [h.id, h]));
 export const ayatById = new Map(AYAT.map((a) => [a.id, a]));
 export const hadithLabel = (h: Hadith) => `${COLLECTIONS[h.collection]} ${h.number}`;
 export const ayatLabel = (a: Ayat) => `${a.surah}:${a.from}${a.to > a.from ? `–${a.to}` : ''}`;
-
-let sources: Map<string, HadithSource> | null = null;
-/** Arabic text and book details from data/hadith.json (key "bukhari:2004"). Missing file: pages still render. */
-export function hadithSource(h: Hadith): HadithSource | null {
-  if (!sources) {
-    sources = new Map();
-    try {
-      const rows = JSON.parse(readFileSync('data/hadith.json', 'utf8')) as HadithSource[];
-      for (const r of rows) sources.set(r.key, r);
-    } catch { /* not built yet */ }
-  }
-  return sources.get(`${h.collection}:${h.number}`) ?? null;
-}
 
 const COLLECTION_NAMES: [RegExp, Collection][] = [
   [/^(?:sahih\s+)?(?:al-)?bukhari$/i, 'bukhari'], [/^(?:sahih\s+)?muslim$/i, 'muslim'],
