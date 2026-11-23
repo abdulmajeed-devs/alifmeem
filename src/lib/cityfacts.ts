@@ -1,6 +1,7 @@
 // Page-specific data for city pages: the year at a glance, nearby-city comparison,
 // and the Ramadan preview. Everything here is computed, so every city page differs.
 import type { Conventions } from './config.ts';
+import { annualSolarDays } from './annual-solar.ts';
 import { addDays, type YMD } from './date.ts';
 import { calculateHanafi, type Day } from './engine.ts';
 import { bearing, compass, distanceKm } from './geo.ts';
@@ -29,18 +30,22 @@ export function yearOverview(place: Place, month: { y: number; m: number }, conv
   const months: YearOverview['months'] = [];
   let ef: Moment | null = null, lf: Moment | null = null, em: Moment | null = null, lm: Moment | null = null;
   let ld: Moment | null = null, sd: Moment | null = null;
-  const end = addDays({ y: from.y + 1, m: from.m, d: 1 }, 0);
-  for (let d: YMD = from; !(d.y === end.y && d.m === end.m && d.d === end.d); d = addDays(d, 1)) {
-    const c = calculateHanafi(place.lat, place.lon, d);
+  const length = (Date.UTC(from.y + 1, from.m - 1, 1) - Date.UTC(from.y, from.m - 1, 1)) / 86_400_000;
+  let d = from;
+  for (const c of annualSolarDays(place.lat, place.lon, from, length)) {
     const maghrib = c.sunset + conv.maghribOffsetMin;
     const day = c.sunset - c.sunrise;
-    if (d.d === 1) months.push({ date: d, fajr: c.fajr, sunrise: c.sunrise, dhuhr: c.dhuhr, asr: c.asrHanafi, maghrib, isha: c.isha });
+    if (d.d === 1) {
+      const full = calculateHanafi(place.lat, place.lon, d);
+      months.push({ date: d, fajr: full.fajr, sunrise: full.sunrise, dhuhr: full.dhuhr, asr: full.asrHanafi, maghrib: full.sunset + conv.maghribOffsetMin, isha: full.isha });
+    }
     if (!ef || c.fajr < ef.min) ef = { date: d, min: c.fajr };
     if (!lf || c.fajr > lf.min) lf = { date: d, min: c.fajr };
     if (!em || maghrib < em.min) em = { date: d, min: maghrib };
     if (!lm || maghrib > lm.min) lm = { date: d, min: maghrib };
     if (!ld || day > ld.min) ld = { date: d, min: day };
     if (!sd || day < sd.min) sd = { date: d, min: day };
+    d = addDays(d, 1);
   }
   const out = { from, year, months, earliestFajr: ef!, latestFajr: lf!, earliestMaghrib: em!, latestMaghrib: lm!, longestDay: ld!, shortestDay: sd! };
   if (yearCache.size > 3000) yearCache.clear();
