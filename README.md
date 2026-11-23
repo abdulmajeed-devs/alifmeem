@@ -98,7 +98,7 @@ npm run dev           # http://localhost:3000, rebuilds and restarts on change
 
 Use the Git-integrated `alifmeem` project with `main` for production and `cloudflare-pages` for preview. Set the build command to `npm run pages:build`, the output directory to `dist/pages`, and the build environment to Node 22. Both Wrangler configs bind `DB` to the matching preview or production database. Apply the matching migrations and import the snapshot before enabling its scheduler.
 
-To take a WAL-aware copy of the current SQLite database and prepare the import, use a new private directory outside the repo. Omit `--source` when importing from an existing online backup.
+To take a WAL-aware copy of the current SQLite database and prepare the import, use Node 22.16 or later and a new private directory outside the repo. Omit `--source` when importing from an existing online backup.
 
 ```powershell
 npm run d1:export -- --source data/namaz.db --snapshot '<private-path>/namaz.db' --out '<private-path>/import'

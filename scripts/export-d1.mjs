@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { createReadStream, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, isAbsolute, relative, resolve, sep } from 'node:path';
-import { backup, DatabaseSync } from 'node:sqlite';
+import * as sqlite from 'node:sqlite';
 import { parseArgs } from 'node:util';
 import { quranTables } from './quran-data.mjs';
 
@@ -25,11 +25,12 @@ const snapshot = privatePath(values.snapshot);
 const out = privatePath(values.out);
 if (existsSync(out)) throw new Error(`Export directory already exists: ${out}`);
 if (values.source) {
+  if (typeof sqlite.backup !== 'function') throw new Error('Use Node 22.16 or later to create an online SQLite snapshot.');
   if (existsSync(snapshot)) throw new Error(`Snapshot already exists: ${snapshot}`);
   mkdirSync(dirname(snapshot), { recursive: true });
-  const source = new DatabaseSync(values.source, { readOnly: true });
+  const source = new sqlite.DatabaseSync(values.source, { readOnly: true });
   try {
-    await backup(source, snapshot);
+    await sqlite.backup(source, snapshot);
   } finally {
     source.close();
   }
@@ -59,7 +60,7 @@ const places = {
 const months = { table: 'aladhan_months', cols: ['place_id', 'ym', 'data', 'fetched_at'], order: 'place_id, ym' };
 const quran = quranTables();
 const select = ({ table, cols, order }) => `SELECT ${cols.join(', ')} FROM ${table} ORDER BY ${order}`;
-const db = new DatabaseSync(snapshot, { readOnly: true });
+const db = new sqlite.DatabaseSync(snapshot, { readOnly: true });
 const MAX_STATEMENT = 80 * 1024;
 const MAX_FILE = 8 * 1024 * 1024;
 
