@@ -40,8 +40,8 @@ function walk(dir: string): string[] {
 }
 
 /** key = "punjab/lahore" for cities, "punjab" for provinces. Loaded once at startup. */
-export function loadArticles(root = 'content'): { cities: Map<string, string>; provinces: Map<string, string> } {
+export function loadArticles(root = 'content') {
   const load = (dir: string) =>
     new Map(walk(dir).map((f) => [relative(dir, f).replace(/\\/g, '/').replace(/\.md$/, ''), markdownToHtml(readFileSync(f, 'utf8'))]));
-  return { cities: load(join(root, 'cities')), provinces: load(join(root, 'provinces')) };
+  return { cities: load(join(root, 'cities')), provinces: load(join(root, 'provinces')), ramadan: load(join(root, 'ramadan')) };
 }

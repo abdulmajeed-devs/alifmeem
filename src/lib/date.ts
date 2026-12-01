@@ -44,7 +44,7 @@ export function parseYm(s: string | undefined): { y: number; m: number } | null 
 export function secondsUntilPktMidnight(now: Date = new Date()): number {
   const t = now.getTime() + PKT_OFFSET_MIN * 60_000;
   const next = Math.floor(t / 86_400_000 + 1) * 86_400_000;
-  return Math.max(60, Math.floor((next - t) / 1000));
+  return Math.max(0, Math.floor((next - t) / 1000));
 }
 
 /** Minutes since PKT midnight -> "HH:MM" (24h). Wraps past midnight. */
@@ -65,13 +65,22 @@ const HIJRI_MONTHS = [
   'Rajab', "Sha'ban", 'Ramadan', 'Shawwal', "Dhu al-Qi'dah", 'Dhu al-Hijjah',
 ];
 
+const hijriFormat = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', {
+  day: 'numeric', month: 'numeric', year: 'numeric', timeZone: 'UTC',
+});
+type HijriDay = { d: number; m: number; y: number; text: string };
+const hijriDays = new Map<number, HijriDay>();
+
 /** Umm al-Qura Hijri date; `offsetDays` lets the site follow Pakistan's Ruet-e-Hilal (often -1). */
-export function hijri(date: YMD, offsetDays = 0): { d: number; m: number; y: number; text: string } {
-  const t = new Date(Date.UTC(date.y, date.m - 1, date.d + offsetDays, 12));
-  const parts = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', {
-    day: 'numeric', month: 'numeric', year: 'numeric', timeZone: 'UTC',
-  }).formatToParts(t);
+export function hijri(date: YMD, offsetDays = 0): HijriDay {
+  const time = Date.UTC(date.y, date.m - 1, date.d + offsetDays, 12);
+  const hit = hijriDays.get(time);
+  if (hit) return hit;
+  const parts = hijriFormat.formatToParts(time);
   const get = (k: string) => Number(parts.find((p) => p.type === k)?.value.replace(/\D/g, ''));
   const h = { d: get('day'), m: get('month'), y: get('year') };
-  return { ...h, text: `${h.d} ${HIJRI_MONTHS[h.m - 1]} ${h.y} AH` };
+  const result = { ...h, text: `${h.d} ${HIJRI_MONTHS[h.m - 1]} ${h.y} AH` };
+  if (hijriDays.size >= 4096) hijriDays.clear();
+  hijriDays.set(time, result);
+  return result;
 }

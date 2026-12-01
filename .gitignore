@@ -10,3 +10,7 @@ githubdetails.txt
 dist/
 data/namaz.db
 data/namaz.db-*
+
+# Local Codex shared memory
+.shared-brain/
+*.before-shared-brain.bak

@@ -3,14 +3,21 @@
   "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Namaz (prayer) timings for every city in Pakistan. Node + Hono + SQLite, for a VPS.",
-  "engines": { "node": ">=22.13" },
+  "description": "Namaz (prayer) timings for every city in Pakistan. Hono on Cloudflare Pages or Node.",
+  "engines": {
+    "node": ">=22.13"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
     "start": "node --env-file-if-exists=.env dist/server.mjs",
     "dev": "node scripts/dev.mjs",
     "db:build": "node scripts/build-db.mjs && node scripts/build-quran.mjs",
     "refresh": "node --env-file-if-exists=.env dist/refresh.mjs",
+    "pages:build": "node --experimental-strip-types --env-file-if-exists=.env scripts/build-pages.mjs",
+    "pages:dev": "npm run pages:build && wrangler pages dev dist/pages",
+    "d1:export": "node scripts/export-d1.mjs",
+    "worker:deploy:preview": "wrangler deploy --config wrangler.refresh.jsonc --env preview",
+    "worker:deploy": "wrangler deploy --config wrangler.refresh.jsonc",
     "typecheck": "tsc --noEmit",
     "verify": "node scripts/verify-engine.ts"
   },
@@ -21,8 +28,10 @@
     "lru-cache": "11.5.3"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "5.20261121.1",
     "@types/node": "26.6.6",
     "esbuild": "0.28.2",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "wrangler": "4.166.0"
   }
 }

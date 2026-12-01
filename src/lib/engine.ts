@@ -64,22 +64,31 @@ export function calculateJafria(lat: number, lon: number, date: YMD): Jafria {
   return { maghrib: toPktMin(t.maghrib) };
 }
 
-/** Local calculation (Tier B, and fallback for Tier A). */
-export function calculateCore(lat: number, lon: number, date: YMD): Core {
-  const coords = new Coordinates(lat, lon);
-  // Noon UTC keeps the calendar date stable whatever the runtime's timezone.
-  const when = new Date(Date.UTC(date.y, date.m - 1, date.d, 12));
-  const h = new PrayerTimes(coords, when, HANAFI);
-  const s = new PrayerTimes(coords, when, SHAFI);
+// Noon UTC keeps the calendar date stable whatever the runtime's timezone.
+const noonUTC = (date: YMD) => new Date(Date.UTC(date.y, date.m - 1, date.d, 12));
+
+function hanafiTimes(h: PrayerTimes): Omit<Core, 'asrShafi'> {
   return {
     fajr: toPktMin(h.fajr),
     sunrise: toPktMin(h.sunrise),
     dhuhr: toPktMin(h.dhuhr),
     asrHanafi: toPktMin(h.asr),
-    asrShafi: toPktMin(s.asr),
     sunset: toPktMin(h.sunset),
     isha: toPktMin(h.isha),
   };
+}
+
+export function calculateHanafi(lat: number, lon: number, date: YMD) {
+  return hanafiTimes(new PrayerTimes(new Coordinates(lat, lon), noonUTC(date), HANAFI));
+}
+
+/** Local calculation (Tier B, and fallback for Tier A). */
+export function calculateCore(lat: number, lon: number, date: YMD): Core {
+  const coords = new Coordinates(lat, lon);
+  const when = noonUTC(date);
+  const hanafi = hanafiTimes(new PrayerTimes(coords, when, HANAFI));
+  const shafi = new PrayerTimes(coords, when, SHAFI);
+  return { ...hanafi, asrShafi: toPktMin(shafi.asr) };
 }
 
 /**

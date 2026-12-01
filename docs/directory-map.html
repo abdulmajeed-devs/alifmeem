@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Directory map · Alif Meem</title>
+  <style>
+    @font-face {
+      font-family: Manrope;
+      src: url('../public/fonts/manrope-latin.woff2') format('woff2');
+      font-style: normal;
+      font-weight: 200 800;
+      font-display: swap;
+    }
+    :root {
+      color-scheme: light;
+      font-family: Manrope, system-ui, sans-serif;
+      color: #142c24;
+      background: #f2f5f2;
+      --muted: #4e645a;
+      --line: #d9e4dc;
+      --accent: #0b6244;
+      --paper: #fff;
+      --mono: ui-monospace, Consolas, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body { margin: 0; }
+    button, input { font: inherit; }
+    a { color: var(--accent); }
+    button, a, input { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid #1b855b; outline-offset: 3px; }
+    [hidden] { display: none !important; }
+    .frame { width: min(100% - 3rem, 90rem); margin-inline: auto; }
+    .masthead {
+      color: #fff;
+      background: radial-gradient(ellipse at 93% 6%, #28755b, transparent 58%), #10372c;
+      border-bottom: 1px solid #204a3b;
+    }
+    .topbar, .hero { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .topbar { min-height: 4.15rem; border-bottom: 1px solid #ffffff29; }
+    .topbar a { color: inherit; text-decoration: none; }
+    .brand { display: inline-flex; align-items: center; min-height: 44px; gap: .65rem; font-weight: 800; }
+    .brand-mark {
+      width: .95rem;
+      height: 1.2rem;
+      border: 2px solid #bde9c2;
+      border-radius: 65% 65% 2px 2px;
+      box-shadow: inset 0 -3px 0 #bde9c2;
+    }
+    .topbar .brand:hover, .topbar .jump:hover { text-decoration: underline; }
+    .jump { display: inline-flex; align-items: center; min-height: 44px; font-size: .88rem; font-weight: 700; }
+    .hero { align-items: end; padding-block: 2.3rem 2.7rem; flex-wrap: wrap; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(2.1rem, 4.8vw, 3.8rem); line-height: 1.06; letter-spacing: -.055em; }
+    .hero p { color: #d3e9db; margin-top: .8rem; max-width: 43rem; line-height: 1.6; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .hero-meta span { color: #d3e9db; font-size: .8rem; }
+    .hero-meta strong { display: block; font-size: 1.3rem; font-variant-numeric: tabular-nums; }
+    main { padding-block: 1.5rem 3rem; }
+    .workspace { display: grid; grid-template-columns: minmax(14rem, 23%) minmax(0, 1fr); gap: 1rem; align-items: start; }
+    .panel { border: 1px solid var(--line); border-radius: 1rem; background: var(--paper); min-width: 0; }
+    .sidebar { position: sticky; top: 1rem; overflow: hidden; }
+    .sidebar summary { cursor: pointer; min-height: 44px; padding: .85rem 1rem; font-weight: 800; }
+    .sidebar summary:focus-visible { outline-offset: -4px; }
+    .tree-scroll { max-height: min(70vh, 45rem); overflow: auto; padding: .3rem .55rem .8rem; border-top: 1px solid var(--line); }
+    .tree, .tree ul { list-style: none; margin: 0; padding: 0; }
+    .tree ul { margin-inline-start: .85rem; padding-inline-start: .35rem; border-inline-start: 1px solid var(--line); }
+    .tree-row { display: flex; align-items: center; min-height: 36px; border-radius: .42rem; }
+    .tree-row:hover { background: #f2f6f3; }
+    .tree-row:has([aria-current]) { background: #e3f1e7; color: #124b34; }
+    .tree-row a { flex: 1; color: inherit; font-size: .82rem; font-weight: 700; min-width: 0; overflow-wrap: anywhere; text-decoration: none; padding: .45rem .3rem; }
+    .tree-row a[aria-current] { font-weight: 800; }
+    .toggle, .tree-spacer { flex: 0 0 1.5rem; }
+    .toggle { border: 0; border-radius: .3rem; background: transparent; min-height: 32px; padding: 0; color: var(--muted); cursor: pointer; }
+    .toggle:hover { background: #d9eadf; }
+    .browser { padding: clamp(1rem, 2.4vw, 1.65rem); }
+    .search-bar { display: flex; gap: .5rem; align-items: center; margin-bottom: 1.25rem; }
+    .search-bar input, .path-field { min-width: 0; width: 100%; border: 1px solid #bccdc2; border-radius: .55rem; background: #f9fbf9; color: inherit; padding: .6rem .7rem; }
+    .search-bar input { min-height: 44px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .55rem .85rem; border: 1px solid #a8c7b5; border-radius: .55rem; background: #fff; color: #124b34; font-size: .85rem; font-weight: 800; text-decoration: none; cursor: pointer; }
+    .button:hover { background: #e9f3ed; }
+    .button.primary { background: #105b3f; border-color: #105b3f; color: #fff; }
+    .button.primary:hover { background: #0a4430; }
+    .breadcrumbs { display: flex; flex-wrap: wrap; align-items: baseline; gap: .32rem .5rem; margin: 0 0 .7rem; padding: 0; list-style: none; font-size: .83rem; font-weight: 700; overflow-wrap: anywhere; }
+    .breadcrumbs li + li::before { content: '/'; padding-inline-end: .5rem; color: var(--muted); }
+    h2 { font-size: clamp(1.5rem, 3vw, 2.15rem); letter-spacing: -.035em; line-height: 1.18; }
+    h3 { font-size: 1.04rem; letter-spacing: -.015em; }
+    .description, .context p { color: var(--muted); line-height: 1.65; }
+    .description { margin-top: .45rem; }
+    .selection h2, code, .source-links a { overflow-wrap: anywhere; }
+    .selection { padding-bottom: 1.15rem; border-bottom: 1px solid var(--line); }
+    .path-tools { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem; align-items: center; }
+    .path-field { flex: 1 1 17rem; min-height: 44px; font: .8rem var(--mono); }
+    .status { display: block; color: var(--muted); font-size: .81rem; }
+    .status:not(:empty) { margin-top: .45rem; }
+    .entry-heading { margin-block: 1.25rem .6rem; }
+    .entries { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr)); gap: .6rem; }
+    .tile {
+      --tint: #edf5ef;
+      --edge: #cddfd2;
+      --stripe: #398362;
+      display: flex;
+      flex-direction: column;
+      gap: .25rem;
+      min-width: 0;
+      min-height: 6rem;
+      padding: .7rem .8rem;
+      background: var(--tint);
+      border: 1px solid var(--edge);
+      border-inline-start: 4px solid var(--stripe);
+      border-radius: .6rem;
+      color: inherit;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+    .tile:hover { box-shadow: 0 0 0 1px var(--stripe); }
+    .tile[data-area="data"] { --tint: #f9f3e7; --edge: #e8dbc2; --stripe: #99702a; }
+    .tile[data-area="docs"] { --tint: #edf3f9; --edge: #d0ddec; --stripe: #517393; }
+    .tile[data-area="tooling"] { --tint: #f1eff7; --edge: #dfd9eb; --stripe: #7b6992; }
+    .tile[data-area="generated"] { --tint: #f1f4f2; --edge: #dce2dd; --stripe: #697d71; }
+    .tile strong, .file-name { font: 700 .9rem/1.4 var(--mono); }
+    .tile small, .file-hint { font-size: .79rem; color: var(--muted); line-height: 1.45; }
+    .tile .count { margin-top: auto; padding-top: .26rem; font-size: .73rem; font-weight: 800; }
+    .file-list { margin: 0; padding: 0; list-style: none; }
+    .file-list li + li { border-top: 1px solid #e6ede7; }
+    .file-link { display: grid; gap: .14rem; color: inherit; text-decoration: none; padding: .6rem .65rem; border-radius: .45rem; overflow-wrap: anywhere; }
+    .file-link:hover, .file-link[aria-current] { background: #eaf3eb; }
+    .file-link:hover .file-name { text-decoration: underline; }
+    .search-info, .empty { color: var(--muted); margin-block: .45rem .7rem; font-size: .9rem; }
+    .context { margin-top: 1.2rem; padding: clamp(1rem, 2.4vw, 1.65rem); }
+    .context > p { margin-top: .5rem; max-width: 77ch; }
+    .flow { display: grid; grid-template-columns: repeat(4, 1fr); list-style: none; gap: 1rem; margin: 1.15rem 0 1.35rem; padding: 0; }
+    .flow li { position: relative; padding: .9rem; border: 1px solid var(--line); border-block-start: 3px solid #54a078; border-radius: .55rem; background: #f5f8f5; }
+    .flow li:not(:last-child)::after { content: ''; position: absolute; top: 50%; inset-inline-end: -1.05rem; width: 1rem; height: 2px; background: #73a68a; }
+    .flow p { margin: .33rem 0 .55rem; font-size: .85rem; }
+    .source-links { display: flex; flex-wrap: wrap; gap: .3rem .65rem; font-size: .79rem; font-weight: 800; }
+    .route-grid, .notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: .65rem; gap: .6rem; }
+    .route-grid article, .notes article { padding: .8rem .9rem; border: 1px solid var(--line); border-radius: .55rem; }
+    .route-grid p, .notes p { font-size: .87rem; margin-block: .32rem .5rem; }
+    .routes { display: flex; flex-wrap: wrap; gap: .34rem; margin-top: .4rem; }
+    code { font-family: var(--mono); }
+    .routes code { background: #edf4ed; border-radius: .25rem; padding: .19rem .32rem; font-size: .76rem; }
+    .footer { color: var(--muted); font-size: .81rem; margin: 1rem 0 0; }
+    @media (max-width: 750px) {
+      .frame { width: calc(100% - 1.4rem); }
+      .workspace { grid-template-columns: minmax(0, 1fr); }
+      .sidebar { position: static; }
+      .tree-scroll { max-height: 15rem; }
+      .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+      .flow li:not(:last-child)::after { display: none; }
+    }
+    @media (max-width: 420px) {
+      .flow, .route-grid, .notes { grid-template-columns: minmax(0, 1fr); }
+      .entry-heading { margin-top: 1rem; }
+    }
+    @media (pointer: coarse) { .tree-row, .toggle { min-height: 44px; } }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame">
+      <nav class="topbar" aria-label="Map navigation">
+        <a class="brand" href="#directory" data-path=""><span class="brand-mark" aria-hidden="true"></span>Alif Meem</a>
+        <a class="jump" href="#context">Project context ↓</a>
+      </nav>
+      <div class="hero">
+        <div>
+          <h1>Directory map</h1>
+          <p>Explore the files behind Alif Meem, a Pakistan prayer-time website with city and village timings, Islamic calendars, Quran, duas and hadith.</p>
+        </div>
+        <div class="hero-meta" aria-label="Workspace totals">
+          <div><strong id="folder-total"></strong><span>Folders</span></div>
+          <div><strong id="file-total"></strong><span>Files</span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="frame">
+    <noscript><p class="panel browser">Enable JavaScript to browse and search this directory map.</p></noscript>
+    <div class="workspace" id="directory">
+      <aside class="panel sidebar" aria-label="Workspace tree">
+        <details open>
+          <summary>Workspace tree</summary>
+          <nav class="tree-scroll" aria-label="Folders and files"><ul class="tree" id="tree"></ul></nav>
+        </details>
+      </aside>
+      <section class="panel browser" aria-label="Path browser">
+        <div class="search-bar" role="search">
+          <input id="search" type="search" placeholder="Find a folder or file…" aria-label="Find a folder or file" autocomplete="off">
+          <button class="button" id="clear-search" type="button" hidden>Clear</button>
+        </div>
+        <section id="search-panel" aria-labelledby="search-heading" hidden>
+          <h2 id="search-heading">Search results</h2>
+          <p class="search-info" id="search-info" role="status"></p>
+          <ul class="file-list" id="search-results"></ul>
+        </section>
+        <div id="folder-panel">
+          <nav aria-label="Breadcrumb"><ol class="breadcrumbs" id="breadcrumbs"></ol></nav>
+          <section class="selection" aria-labelledby="selection-title">
+            <h2 id="selection-title" tabindex="-1">Alif Meem</h2>
+            <p class="description" id="selection-description"></p>
+            <div class="path-tools">
+              <input class="path-field" id="local-path" aria-label="Local Windows path" aria-describedby="path-help" readonly spellcheck="false">
+              <a class="button primary" id="open-local" target="_blank" rel="noopener">Open folder</a>
+              <button class="button" id="copy-path" type="button">Copy path</button>
+            </div>
+            <p class="status" id="path-help">Paste the path into File Explorer to open it there.</p>
+            <span class="status" id="copy-status" role="status"></span>
+          </section>
+          <div id="entries"></div>
+        </div>
+      </section>
+    </div>
+
+    <section class="panel context" id="context" aria-labelledby="context-title">
+      <h2 id="context-title">Project context</h2>
+      <p>Alif Meem helps people in Pakistan find today’s namaz times and a 30-day timetable. The product documentation describes 854 dedicated city pages and around 149,000 searchable places. A village opens its nearest city’s page with <code>?near=&lt;id&gt;</code> and uses timings calculated for its own coordinates.</p>
+      <ol class="flow" aria-label="From data to a visitor’s request">
+        <li><h3>Source data</h3><p>GeoNames supplies Pakistani place records. Wikidata helps select notable cities. Tanzil Uthmani and Pickthall provide the Quran text and translation.</p><div class="source-links"><a data-path="data">data/</a><a data-path="scripts/build-db.mjs">build-db.mjs</a><a data-path="scripts/build-quran.mjs">build-quran.mjs</a></div></li>
+        <li><h3>SQLite and calculations</h3><p>SQLite stores places, Quran text and fetched AlAdhan months. The <code>adhan</code> engine calculates village timings and fills gaps in city data.</p><div class="source-links"><a data-path="db/schema.sql">schema.sql</a><a data-path="src/lib/repo.ts">repo.ts</a><a data-path="src/lib/engine.ts">engine.ts</a></div></li>
+        <li><h3>Server and templates</h3><p>Node runs Hono and serves HTML, JSON and static assets. Cached pages roll over at Pakistan midnight. The server warms key pages at startup and after midnight.</p><div class="source-links"><a data-path="src/server.tsx">server.tsx</a><a data-path="src/app.tsx">app.tsx</a><a data-path="src/views.tsx">views.tsx</a></div></li>
+        <li><h3>Browser</h3><p>Search suggestions, geolocation, countdowns, calendar controls and prayer displays enhance the rendered pages.</p><div class="source-links"><a data-path="public/app.js">app.js</a><a data-path="public/style.css">style.css</a><a data-path="DESIGN.md">Design system</a></div></li>
+      </ol>
+
+      <h3>Site routes</h3>
+      <div class="route-grid" id="routes"></div>
+
+      <div class="notes">
+        <article><h3>Prayer and calendar rules</h3><p>Uses Karachi calculation conventions with Hanafi and Shafi‘i Asr, plus derived nafl and forbidden windows. Ramadan shows Hanafi and Fiqh Jafria fasting times. Calendar helpers use Umm al-Qura, with Pakistan sighting adjustments and configured dates where applicable.</p><div class="source-links"><a data-path="src/lib/config.ts">config.ts</a><a data-path="src/lib/islamic.ts">islamic.ts</a><a data-path="src/lib/ramadan.ts">ramadan.ts</a></div></article>
+        <article><h3>Publishing and SEO</h3><p>Village views are noindex with a city canonical. The sitemap includes the top 100 Ramadan city pages. The app can load optional Markdown for province, city and surah content. SEO research and rollout notes sit in <code>docs/</code>.</p><div class="source-links"><a data-path="src/app.tsx">Sitemap and routes</a><a data-path="src/lib/articles.ts">City and province content</a><a data-path="src/lib/surah-content.ts">Surah content</a><a data-path="docs/seo-content-plan.md">SEO content plan</a></div></article>
+        <article><h3>Development and deployment</h3><p>The Node 22 project uses esbuild to bundle the web server and refresh CLI into <code>dist/</code>. The README documents SQLite setup and Ubuntu deployment through nginx and systemd, including the scheduled AlAdhan refresh.</p><div class="source-links"><a data-path="README.md">Setup and deployment</a><a data-path="package.json">npm commands</a><a data-path=".env.example">Settings</a><a data-path="src/lib/refresh.ts">Refresh logic</a></div></article>
+        <article><h3>Product and design</h3><p>The site is designed around fast access to the current day’s times on a phone. <code>PRODUCT.md</code> explains the audience and product scope. <code>DESIGN.md</code> records the visual system, and <code>.impeccable/</code> contains design review material.</p><div class="source-links"><a data-path="PRODUCT.md">Product brief</a><a data-path="DESIGN.md">Design system</a><a data-path=".impeccable">Design artifacts</a></div></article>
+      </div>
+    </section>
+    <p class="footer" id="snapshot-note"></p>
+  </main>
+
+  <script id="inventory" type="application/json">{"capturedAt":"2026-11-22T12:36:15.845Z","root":{"name":"alifmeem","kind":"folder","children":[{"name":".claude","kind":"folder","children":[{"name":"launch.json","kind":"file"}]},{"name":".git","kind":"folder","children":[{"name":"hooks","kind":"folder","children":[{"name":"applypatch-msg.sample","kind":"file"},{"name":"commit-msg.sample","kind":"file"},{"name":"fsmonitor-watchman.sample","kind":"file"},{"name":"post-update.sample","kind":"file"},{"name":"pre-applypatch.sample","kind":"file"},{"name":"pre-commit.sample","kind":"file"},{"name":"pre-merge-commit.sample","kind":"file"},{"name":"pre-push.sample","kind":"file"},{"name":"pre-rebase.sample","kind":"file"},{"name":"pre-receive.sample","kind":"file"},{"name":"prepare-commit-msg.sample","kind":"file"},{"name":"push-to-checkout.sample","kind":"file"},{"name":"sendemail-validate.sample","kind":"file"},{"name":"update.sample","kind":"file"}]},{"name":"info","kind":"folder","children":[{"name":"exclude","kind":"file"}]},{"name":"logs","kind":"folder","children":[{"name":"refs","kind":"folder","children":[{"name":"heads","kind":"folder","children":[{"name":"main","kind":"file"}]},{"name":"remotes","kind":"folder","children":[{"name":"origin","kind":"folder","children":[{"name":"main","kind":"file"}]}]}]},{"name":"HEAD","kind":"file"}]},{"name":"objects","kind":"folder","children":[{"name":"00","kind":"folder","children":[{"name":"cc14c81fa51c5e63cd9c3d6c92e837a292f750","kind":"file"}]},{"name":"0a","kind":"folder","children":[{"name":"407db627ce2686b54dd491d840fdc1474c24e8","kind":"file"}]},{"name":"0b","kind":"folder","children":[{"name":"2b0662c11ef440c7b6c02db4cde500132f8fd4","kind":"file"},{"name":"66269ab3afeca20ab73f9f13e023ddd0fe8dd4","kind":"file"}]},{"name":"0d","kind":"folder","children":[{"name":"8d353825a9e29781cd3cfd688d768436f123c7","kind":"file"},{"name":"97847814a5bfb2296854996bd48883bc0b369a","kind":"file"}]},{"name":"0e","kind":"folder","children":[{"name":"b6912a93baadd3360e490c7710aa386cafd437","kind":"file"}]},{"name":"0f","kind":"folder","children":[{"name":"fba6687417204f68e50ecf07664551ff43af15","kind":"file"}]},{"name":"01","kind":"folder","children":[{"name":"839ee95c260c01594174a9cfd0cec0791fccbd","kind":"file"}]},{"name":"1b","kind":"folder","children":[{"name":"51299504dafcfacbbe01ce2dd3688918b3b858","kind":"file"}]},{"name":"1d","kind":"folder","children":[{"name":"bad7b175919516a43c9f3e15ec91c6378f3327","kind":"file"}]},{"name":"2a","kind":"folder","children":[{"name":"3c0f5f6814292b63998fa561b8bb6021dff0c0","kind":"file"},{"name":"8d965f82708adfab4a7c3e04327ebcf4827480","kind":"file"}]},{"name":"2b","kind":"folder","children":[{"name":"4e76923a5ef16f0860c53830054768179ef10e","kind":"file"},{"name":"0904a0817cda54a20fa3253ab588c4774dc060","kind":"file"}]},{"name":"2d","kind":"folder","children":[{"name":"30b9dfd941eb504e52c0d562cf3d31dab98ee8","kind":"file"},{"name":"45e3e21f4853748ca3c151b6e5d1519072f377","kind":"file"}]},{"name":"3a","kind":"folder","children":[{"name":"04a5cdfe257f39aeea716b5095a5a5daef9df3","kind":"file"}]},{"name":"3c","kind":"folder","children":[{"name":"1c143fc9116b8905772b661303f97e9563ecdd","kind":"file"}]},{"name":"3d","kind":"folder","children":[{"name":"75666531f0f07737e6db688ecd712b44594655","kind":"file"},{"name":"e95204a9541e4507b47bcb9d63593233ba7770","kind":"file"}]},{"name":"3e","kind":"folder","children":[{"name":"5a8bf113794a88647ab777d8bc2c1f3feccfdb","kind":"file"},{"name":"6f830c82c7581ce44a400d9051c9b8194605bb","kind":"file"},{"name":"6fc7bf191c889fc1a6977f6f106a74d99e7d56","kind":"file"},{"name":"d345beb339de454a43746e1226f616ac754829","kind":"file"}]},{"name":"4a","kind":"folder","children":[{"name":"2aa98364d298170bbdb716296f02bfc7e470b2","kind":"file"}]},{"name":"4c","kind":"folder","children":[{"name":"00cc23041bafd553b091704c36a93636b79af8","kind":"file"}]},{"name":"4f","kind":"folder","children":[{"name":"6e2b4e08bafa5fb74f0078992b371d2e8ead53","kind":"file"}]},{"name":"05","kind":"folder","children":[{"name":"ca0dca523ac8443e94afa4bed22dfb7026be4b","kind":"file"}]},{"name":"5a","kind":"folder","children":[{"name":"784c6d027d08ad6dc96e4dcf30757cab009439","kind":"file"}]},{"name":"5d","kind":"folder","children":[{"name":"3de68dc790c12ec02469d7e89dd78e176ef51e","kind":"file"},{"name":"36a8786e2505be78bd5cc7571b6855730e7dd2","kind":"file"},{"name":"aa100afbfb67ae6fbd53b3ee758fc20834f926","kind":"file"},{"name":"f6052a1b69a97a53385899b35ec2d193f356bb","kind":"file"}]},{"name":"5f","kind":"folder","children":[{"name":"85ec17547e6811502d6054626c643fb94a537a","kind":"file"}]},{"name":"06","kind":"folder","children":[{"name":"fe78b82581bd7bd2c8bae884edc71d7163b3d4","kind":"file"}]},{"name":"6a","kind":"folder","children":[{"name":"732908f74a796b0ea83c998dadf40d5c0a16f4","kind":"file"}]},{"name":"6b","kind":"folder","children":[{"name":"5e7998d71281fb76bcb58fbd2ba7b3ff637a44","kind":"file"},{"name":"310a263601ac27d4be7eaffbc707fbde33f1cb","kind":"file"}]},{"name":"6c","kind":"folder","children":[{"name":"7f55c21f1676029489552aea8dfdecd676a164","kind":"file"},{"name":"855e9ee7165ca0860ebac165253e8d131fdde4","kind":"file"}]},{"name":"6d","kind":"folder","children":[{"name":"47292d481f45a4a47a72037e28e52f39c55d45","kind":"file"}]},{"name":"6f","kind":"folder","children":[{"name":"93453ec25d3f7169611559fa4e50be3a4868f0","kind":"file"},{"name":"cfa018b8c4ea3323b33b84c023c4ab588e0086","kind":"file"}]},{"name":"07","kind":"folder","children":[{"name":"7ba1d2d3855459675bffd14ac468d79328a294","kind":"file"}]},{"name":"7b","kind":"folder","children":[{"name":"111a85d4b8992c33395e55d4992d53def7f105","kind":"file"}]},{"name":"7c","kind":"folder","children":[{"name":"da04a0004a62cecbfe178f36c9ab8afcd37de4","kind":"file"}]},{"name":"7e","kind":"folder","children":[{"name":"c8c256db8254cd8d0390fe382b555a9f211372","kind":"file"}]},{"name":"8a","kind":"folder","children":[{"name":"f7d08f8f6c9961c7fe8cfb074331c005f3912f","kind":"file"}]},{"name":"8c","kind":"folder","children":[{"name":"16fc664e67365a99101a7e609ba643e723a0f8","kind":"file"}]},{"name":"8e","kind":"folder","children":[{"name":"095500e533d3e98aee723c234aab9d832165b4","kind":"file"},{"name":"e25bc63aa21a756c46e0fbda003b9605274330","kind":"file"}]},{"name":"9b","kind":"folder","children":[{"name":"0fef5f8d87259e19e117899f7a4b37e7f763ee","kind":"file"},{"name":"4a25599a1cdb378f65922f26ca51d6f2a4a42c","kind":"file"},{"name":"8307f367deb69127d58b14ea99f43ce2f3f6dd","kind":"file"}]},{"name":"9c","kind":"folder","children":[{"name":"701629b2e00b631e410c7309816898d7f4c3f0","kind":"file"},{"name":"f6d2d2a6df1bb1885879ef6d0673fbeb2b6888","kind":"file"}]},{"name":"9d","kind":"folder","children":[{"name":"43df9e92b8df6af01dd2c59f80d66bea3242af","kind":"file"}]},{"name":"10","kind":"folder","children":[{"name":"89d5b16f70b179935711230a414127e128f3fe","kind":"file"},{"name":"3497a3f741591332c303a30bf864b680b76e4c","kind":"file"},{"name":"a23fa6621125aba3aba7388e1284020d646165","kind":"file"},{"name":"cc0ca2551e72d099a3df677a22d3cc5eb3eb5f","kind":"file"}]},{"name":"11","kind":"folder","children":[{"name":"cb19135e4f07e2de898e972a9a35c76060868d","kind":"file"}]},{"name":"12","kind":"folder","children":[{"name":"6b3739c355e87d8af01fd1a220bb7a14f01949","kind":"file"}]},{"name":"14","kind":"folder","children":[{"name":"0dfe8e730ec84126c31a3bf13b0ab914fa3a79","kind":"file"}]},{"name":"15","kind":"folder","children":[{"name":"2f081920ac8551f04e11d7152de8c7b32087a0","kind":"file"}]},{"name":"16","kind":"folder","children":[{"name":"30560ed8fa101bdf2baf8df813a52c660d5c10","kind":"file"}]},{"name":"17","kind":"folder","children":[{"name":"b58d3e500a6fb465e244a817a8525d460681cc","kind":"file"}]},{"name":"18","kind":"folder","children":[{"name":"d9d1e5d51983cd169bd237a052f9bc129a871d","kind":"file"},{"name":"e264870b33648e435f3bbd0ee65097493956dd","kind":"file"}]},{"name":"19","kind":"folder","children":[{"name":"8de37e5a7ab680027aacbbb61409e65728a63b","kind":"file"},{"name":"d15aec921b001db2c07cc2ed9973f8bf24b32f","kind":"file"}]},{"name":"20","kind":"folder","children":[{"name":"50bde993c1a2e52dc114192851b2ed190917a7","kind":"file"},{"name":"dab0627d80f6e2f01209d25e5b63cc29d4c4cf","kind":"file"}]},{"name":"21","kind":"folder","children":[{"name":"831aaf7241c93fc3d860203c02b906b95ad590","kind":"file"}]},{"name":"24","kind":"folder","children":[{"name":"a90e619fea1f14ac6321fa2dacbeb854f8c4ba","kind":"file"}]},{"name":"25","kind":"folder","children":[{"name":"7e68ee16101b7dfa59a60d3d5306ca018fb615","kind":"file"},{"name":"f468af51da543debea58bd9b05d74e1bc79fdd","kind":"file"}]},{"name":"28","kind":"folder","children":[{"name":"25f6b50af4b199ec9f515d24e22220c60a6759","kind":"file"},{"name":"addb3b02c326f527d677d0cfa1c6c805826a29","kind":"file"}]},{"name":"35","kind":"folder","children":[{"name":"c0e018b0869cda82cd5f2fdb3404a9f4bf53f6","kind":"file"}]},{"name":"36","kind":"folder","children":[{"name":"95c67e9c4284e00b260dc07d210b058d362b88","kind":"file"}]},{"name":"37","kind":"folder","children":[{"name":"45106a18967302cc3909baf50e730a1a94d3e9","kind":"file"}]},{"name":"38","kind":"folder","children":[{"name":"f27012ba6f269a260a1e9195952bf80b90c098","kind":"file"}]},{"name":"40","kind":"folder","children":[{"name":"db2712895d215d9c487194eedb1281327a5525","kind":"file"}]},{"name":"43","kind":"folder","children":[{"name":"e5e2bb621bdc93883733e26ef42e141dc88159","kind":"file"}]},{"name":"47","kind":"folder","children":[{"name":"4428413de3331d04f97205226ebc40beff4df0","kind":"file"},{"name":"c617da9808aec0927a48714558e3a90dddfce5","kind":"file"}]},{"name":"48","kind":"folder","children":[{"name":"cf474ecbd1cc94ed8641e915d452c2cd0875ea","kind":"file"}]},{"name":"50","kind":"folder","children":[{"name":"79b855fe534863a06059683c2bf3441c895b45","kind":"file"},{"name":"c807ba4303b9f8460d264f6cbf4401049f06c7","kind":"file"}]},{"name":"51","kind":"folder","children":[{"name":"541a57fb2ae9531236f8fae1b31ee86d711d8e","kind":"file"}]},{"name":"52","kind":"folder","children":[{"name":"867239b73202965fb1b3e368e08ba425973c2b","kind":"file"}]},{"name":"53","kind":"folder","children":[{"name":"8db21b7efe33ff6ad208821d55df8f5f28c22e","kind":"file"}]},{"name":"54","kind":"folder","children":[{"name":"1902e56b3e4fab76eb1703e00b0e6ca0499125","kind":"file"}]},{"name":"56","kind":"folder","children":[{"name":"767c7429f86d3f8296bb614bd33066fc8e253b","kind":"file"}]},{"name":"59","kind":"folder","children":[{"name":"1af0fb4eda346d8375bde91e6cfe3b06fc4b74","kind":"file"}]},{"name":"64","kind":"folder","children":[{"name":"531a39b33ae37e4bbbc1e10658be0361fa560d","kind":"file"}]},{"name":"66","kind":"folder","children":[{"name":"2b81324749222f8d116baa18f0a1ea4eb13c6f","kind":"file"},{"name":"479e539276a373c71b7fbb0ed452ae2887336e","kind":"file"}]},{"name":"69","kind":"folder","children":[{"name":"819ef4268891703ae1bd301c52698db8d13065","kind":"file"}]},{"name":"73","kind":"folder","children":[{"name":"0ca3e4c12e578219acc69fd484bf3bef14bb40","kind":"file"},{"name":"063bdb73ff89e6055045a1953a0235845f4231","kind":"file"}]},{"name":"74","kind":"folder","children":[{"name":"17a714f8c07dc46b4bf4427a8818f04deb701d","kind":"file"}]},{"name":"75","kind":"folder","children":[{"name":"c2737a5d21353648763bf0d01699b1c58585ef","kind":"file"}]},{"name":"76","kind":"folder","children":[{"name":"36631c40d2649fb3c0ce4bf0b14e65380d17fe","kind":"file"}]},{"name":"80","kind":"folder","children":[{"name":"d82b9e680df5ee47bd10e02e543fecae3c8ece","kind":"file"}]},{"name":"81","kind":"folder","children":[{"name":"2f4d6b9b47ef57f893802e7f60d1e4800f9b08","kind":"file"},{"name":"5d1a4cd8e17b8717d05bf051f540712de136c3","kind":"file"},{"name":"8bba6e0ced8c04863e9a857f1e659892a7e58d","kind":"file"},{"name":"38e5c7f9bc81b269309e0ed7be34951bc893f1","kind":"file"},{"name":"69b4fdf3bd446d92dc52c4499f764da695f884","kind":"file"}]},{"name":"83","kind":"folder","children":[{"name":"af2cb918a99e5eb53ba178e151d7dd0e77c7dd","kind":"file"}]},{"name":"84","kind":"folder","children":[{"name":"418837dea2595bd5e026d9551af0e6ef48324e","kind":"file"}]},{"name":"85","kind":"folder","children":[{"name":"3ab8930aae03ee66f5b4dccdbb9f8fbbc22d38","kind":"file"}]},{"name":"87","kind":"folder","children":[{"name":"278bd593c1212536c8777241c6a916fa3c897b","kind":"file"}]},{"name":"89","kind":"folder","children":[{"name":"7c525fcba69351aadbf34de79e7205ca6440c7","kind":"file"}]},{"name":"90","kind":"folder","children":[{"name":"f33512de9f7b2cef5544897c199aea83ce65a4","kind":"file"}]},{"name":"91","kind":"folder","children":[{"name":"f475f2961cc0101085202e829f08dc07c9310b","kind":"file"}]},{"name":"93","kind":"folder","children":[{"name":"48e3944250c023f091abbb17956fe456e4c080","kind":"file"}]},{"name":"94","kind":"folder","children":[{"name":"2efea26674dfa500b6dba6f9e490154eef3741","kind":"file"}]},{"name":"95","kind":"folder","children":[{"name":"c22c9335d5ec720c873deebf66f3be531745d1","kind":"file"}]},{"name":"96","kind":"folder","children":[{"name":"f7ac3387a0b6fbb2eacf0c3a95ee9eb6a77764","kind":"file"}]},{"name":"97","kind":"folder","children":[{"name":"a981ee08755611e22eda18f3de12d62a00533c","kind":"file"}]},{"name":"98","kind":"folder","children":[{"name":"202d4874cba552e28cb67e28fa3ed3da7ddafa","kind":"file"},{"name":"65551919f6f47babb45e349ce0a4b866052cf6","kind":"file"},{"name":"df66045ba567af41d8cfe3d11d49ed3ee67eed","kind":"file"}]},{"name":"a0","kind":"folder","children":[{"name":"b0f441835bc11e9367d32d7b2d6c12a02dfad0","kind":"file"}]},{"name":"a2","kind":"folder","children":[{"name":"494517264e657993c70d0719c09ecd8dc4466e","kind":"file"}]},{"name":"a5","kind":"folder","children":[{"name":"278682586ddd61460fc6772bca51132ae4eb1d","kind":"file"}]},{"name":"a6","kind":"folder","children":[{"name":"0db83fca8e368c9d2b3fbac1530ca5108999ad","kind":"file"}]},{"name":"a8","kind":"folder","children":[{"name":"2551c5c0c9b501fc0cbe0671b440840b509694","kind":"file"}]},{"name":"a9","kind":"folder","children":[{"name":"539ee6a1b3f60305d4b499b981d33638e047ca","kind":"file"}]},{"name":"aa","kind":"folder","children":[{"name":"819149e515686405437620542088e39cddfa96","kind":"file"}]},{"name":"ab","kind":"folder","children":[{"name":"36e37731e7b5d26613f7ed4a68eb7d21523ae8","kind":"file"},{"name":"dd12ba09ef613642e6038faacda3e2eb6f373c","kind":"file"}]},{"name":"af","kind":"folder","children":[{"name":"58550058ddcf66faf27627fbe26441a9747d90","kind":"file"}]},{"name":"b0","kind":"folder","children":[{"name":"5b375354fb474125c90e8d683f10a533e21742","kind":"file"},{"name":"bdf0a025ec3b172a40307ccf8ed5f94fbfc52c","kind":"file"}]},{"name":"b1","kind":"folder","children":[{"name":"c3bcf5c045a2cedcb319b67de5860f11a83855","kind":"file"}]},{"name":"b2","kind":"folder","children":[{"name":"085e24dea7c458c29dc440828533a0c0621004","kind":"file"}]},{"name":"b7","kind":"folder","children":[{"name":"fe27501ae12406f9023fa82d6c744685316d2f","kind":"file"}]},{"name":"b8","kind":"folder","children":[{"name":"510698313fed8dd4019c570a00f09fef1d0418","kind":"file"},{"name":"e1e5042b95bf8199eb3ff7bff943458648f5f1","kind":"file"}]},{"name":"ba","kind":"folder","children":[{"name":"4235ec00911fe4e7e81c7d51cbc44ed585e5da","kind":"file"}]},{"name":"bb","kind":"folder","children":[{"name":"d0d473f4304e633b84de06945b518002dda891","kind":"file"}]},{"name":"bc","kind":"folder","children":[{"name":"a367b91dde20497c0322140b9dd5686d8f9a84","kind":"file"}]},{"name":"bd","kind":"folder","children":[{"name":"a5fca63726330cc9861a860e81569dc2695d73","kind":"file"},{"name":"b851b2c94769c1464ae2ba2850f8988f1216c8","kind":"file"}]},{"name":"bf","kind":"folder","children":[{"name":"7d93a7ce87e8de251e3fdc90c8429ebc78e3a9","kind":"file"},{"name":"51154c53834118ea67899211155c8c5aab4813","kind":"file"}]},{"name":"c1","kind":"folder","children":[{"name":"705a3b4e80c0769d39f72e80720dd9878c2520","kind":"file"}]},{"name":"c2","kind":"folder","children":[{"name":"4c795bb45c1d5623d0302005ef6780f9bd5b28","kind":"file"},{"name":"2775ca5ebb81b631c4781802eb064933ce69dc","kind":"file"}]},{"name":"c4","kind":"folder","children":[{"name":"3e27dd57e8e7d49a1c45eceacc81dcc80f6ab9","kind":"file"}]},{"name":"c8","kind":"folder","children":[{"name":"10be6488189084e41d70b9e7c6c92b08b83fd4","kind":"file"},{"name":"ee7db7da3e4d96c98530ce77c962d8457d6ef5","kind":"file"}]},{"name":"cb","kind":"folder","children":[{"name":"de9b3cf253490bb91e2aed540d49e03c7ecb20","kind":"file"}]},{"name":"cc","kind":"folder","children":[{"name":"6c32591705223dcf1a1dce0f0fc8282b5b72a7","kind":"file"}]},{"name":"cd","kind":"folder","children":[{"name":"ddbde56ce48ae63a3d0cc30839e48e48683c0f","kind":"file"}]},{"name":"d0","kind":"folder","children":[{"name":"62d2c6fe64c77d0cfa2735838c58a39dc158c0","kind":"file"},{"name":"9167a39219f744495399835007d74a18fdf4cf","kind":"file"},{"name":"78472c0114f157b98ebdbfa0189f705676964d","kind":"file"}]},{"name":"d4","kind":"folder","children":[{"name":"f1b1fff289bca10d1794abfd3715fccb93e5aa","kind":"file"}]},{"name":"dc","kind":"folder","children":[{"name":"54755a0e18554f92f46137d94a33c6f8105341","kind":"file"},{"name":"a4fefe33d5df88180d621cd75dc511810ce4a4","kind":"file"}]},{"name":"dd","kind":"folder","children":[{"name":"9f5ec264acb5bce0b361007c80d7c048abe210","kind":"file"},{"name":"23c5dc99845db137daa1ff8543c881e5a054bd","kind":"file"},{"name":"9343a2ae99917aaa8ca7848d6eb51044cc3c2a","kind":"file"},{"name":"f85d7743e394b83588c55c07a2f9fea9205126","kind":"file"}]},{"name":"e1","kind":"folder","children":[{"name":"f038f2c2207597a026c06538eba0e7646bfd8a","kind":"file"}]},{"name":"e3","kind":"folder","children":[{"name":"3b2b9ec15ef61745341250ba0f9c083f4ab506","kind":"file"},{"name":"30ea58b52f0555170b6aa49f3685db132310fc","kind":"file"}]},{"name":"e4","kind":"folder","children":[{"name":"e351bde3deb94873761f829cd7def6cf9fc193","kind":"file"}]},{"name":"e6","kind":"folder","children":[{"name":"6597c2cba546b6e6f2c3f149b11ace4b2bdca0","kind":"file"}]},{"name":"e8","kind":"folder","children":[{"name":"b4b25708dd8dbc7ebfb3fad24595d0196e40ac","kind":"file"}]},{"name":"e9","kind":"folder","children":[{"name":"9e4f388f2a6060da52c402c894fa0e4c9dd18c","kind":"file"},{"name":"a84f17be42d6f2ced89252f8da7dda5a505603","kind":"file"}]},{"name":"ea","kind":"folder","children":[{"name":"327d1a62a407297b177ce9fab48bb268a21870","kind":"file"}]},{"name":"f0","kind":"folder","children":[{"name":"9e25803b52760552aea09eabbe60c1d5f8b3f4","kind":"file"}]},{"name":"f1","kind":"folder","children":[{"name":"5df72c025737bf7a45fe37c053fa3c47e946d1","kind":"file"},{"name":"010666bd1190ddbb64d5e7c42efab2f82bece4","kind":"file"},{"name":"a68989723a3f04bf00ad0d1eeeac63a032e830","kind":"file"}]},{"name":"f5","kind":"folder","children":[{"name":"7579f4408933c750dee6bcd02a31b3faedb657","kind":"file"},{"name":"e10eeb0842ccc14b3f45c979781eb8d72d61e7","kind":"file"}]},{"name":"f8","kind":"folder","children":[{"name":"19f8ea16f80da335d8fc64c3bc259b4f0f8f91","kind":"file"}]},{"name":"fa","kind":"folder","children":[{"name":"37ee7f8b364f84f367d7617acfbd072220f983","kind":"file"}]},{"name":"fc","kind":"folder","children":[{"name":"82ecd6a553826dda0dbd6c5667a7975685a001","kind":"file"}]},{"name":"fe","kind":"folder","children":[{"name":"9b2ac2b4772092ddc1df495ef0e4cef9edc39f","kind":"file"},{"name":"9514ba5432e8fb524d0a6e03d0da9454556411","kind":"file"}]},{"name":"ff","kind":"folder","children":[{"name":"3070bd65ff86191112493bc07cbd6a6caa809c","kind":"file"}]},{"name":"info","kind":"folder","children":[]},{"name":"pack","kind":"folder","children":[]}]},{"name":"refs","kind":"folder","children":[{"name":"heads","kind":"folder","children":[{"name":"main","kind":"file"}]},{"name":"remotes","kind":"folder","children":[{"name":"origin","kind":"folder","children":[{"name":"main","kind":"file"}]}]},{"name":"tags","kind":"folder","children":[]}]},{"name":"COMMIT_EDITMSG","kind":"file"},{"name":"config","kind":"file"},{"name":"description","kind":"file"},{"name":"HEAD","kind":"file"},{"name":"index","kind":"file"},{"name":"ORIG_HEAD","kind":"file"}]},{"name":".impeccable","kind":"folder","children":[{"name":"mocks","kind":"folder","children":[{"name":"decision","kind":"folder","children":[{"name":"assigned.html","kind":"file"},{"name":"canon.html","kind":"file"},{"name":"model-pick.html","kind":"file"},{"name":"payload-r1.json","kind":"file"},{"name":"payload.json","kind":"file"},{"name":"r1-assigned.html","kind":"file"},{"name":"r1-canon.html","kind":"file"},{"name":"r1-pick.html","kind":"file"},{"name":"update.log","kind":"file"}]},{"name":".gitignore","kind":"file"}]},{"name":"questions","kind":"folder","children":[{"name":"seeds","kind":"folder","children":[{"name":"843731c2376daf75.json","kind":"file"}]},{"name":".gitignore","kind":"file"},{"name":"70c0675b.log","kind":"file"}]},{"name":"review","kind":"folder","children":[{"name":"city","kind":"folder","children":[{"name":"desktop.png","kind":"file"},{"name":"mobile.png","kind":"file"}]},{"name":"events","kind":"folder","children":[{"name":"eid-ul-adha-top","kind":"folder","children":[{"name":"390x844.png","kind":"file"},{"name":"1440x900.png","kind":"file"}]},{"name":"list","kind":"folder","children":[{"name":"1440x900.png","kind":"file"}]},{"name":"shab-e-barat","kind":"folder","children":[{"name":"390x844-full.png","kind":"file"},{"name":"1440x900-full.png","kind":"file"}]}]},{"name":"features","kind":"folder","children":[{"name":"city","kind":"folder","children":[{"name":"390x844-full.png","kind":"file"},{"name":"1440x900-full.png","kind":"file"}]},{"name":"city-phone","kind":"folder","children":[{"name":"390x844.png","kind":"file"}]},{"name":"home","kind":"folder","children":[{"name":"1440x900-full.png","kind":"file"}]}]},{"name":"light","kind":"folder","children":[{"name":"home","kind":"folder","children":[{"name":"390x844-full.png","kind":"file"},{"name":"1440x900-full.png","kind":"file"}]},{"name":"punjab-lahore","kind":"folder","children":[{"name":"390x844-full.png","kind":"file"},{"name":"1440x900-full.png","kind":"file"}]}]},{"name":"motion","kind":"folder","children":[{"name":"arc","kind":"folder","children":[{"name":"normal","kind":"folder","children":[{"name":"filmstrip.png","kind":"file"},{"name":"frame-00.png","kind":"file"},{"name":"frame-01.png","kind":"file"},{"name":"frame-02.png","kind":"file"},{"name":"frame-03.png","kind":"file"},{"name":"frame-04.png","kind":"file"},{"name":"frame-05.png","kind":"file"},{"name":"frame-06.png","kind":"file"},{"name":"frame-07.png","kind":"file"},{"name":"frame-08.png","kind":"file"},{"name":"index.html","kind":"file"},{"name":"report.json","kind":"file"}]},{"name":"reduced","kind":"folder","children":[{"name":"filmstrip.png","kind":"file"},{"name":"frame-00.png","kind":"file"},{"name":"frame-01.png","kind":"file"},{"name":"frame-02.png","kind":"file"},{"name":"frame-03.png","kind":"file"},{"name":"frame-04.png","kind":"file"},{"name":"frame-05.png","kind":"file"},{"name":"frame-06.png","kind":"file"},{"name":"frame-07.png","kind":"file"},{"name":"frame-08.png","kind":"file"},{"name":"index.html","kind":"file"},{"name":"report.json","kind":"file"}]}]},{"name":"arc-hover","kind":"folder","children":[{"name":"normal","kind":"folder","children":[{"name":"filmstrip.png","kind":"file"},{"name":"frame-00.png","kind":"file"},{"name":"frame-01.png","kind":"file"},{"name":"frame-02.png","kind":"file"},{"name":"frame-03.png","kind":"file"},{"name":"frame-04.png","kind":"file"},{"name":"frame-05.png","kind":"file"},{"name":"frame-06.png","kind":"file"},{"name":"frame-07.png","kind":"file"},{"name":"frame-08.png","kind":"file"},{"name":"index.html","kind":"file"},{"name":"report.json","kind":"file"}]},{"name":"reduced","kind":"folder","children":[{"name":"filmstrip.png","kind":"file"},{"name":"frame-00.png","kind":"file"},{"name":"frame-01.png","kind":"file"},{"name":"frame-02.png","kind":"file"},{"name":"frame-03.png","kind":"file"},{"name":"frame-04.png","kind":"file"},{"name":"frame-05.png","kind":"file"},{"name":"frame-06.png","kind":"file"},{"name":"frame-07.png","kind":"file"},{"name":"frame-08.png","kind":"file"},{"name":"index.html","kind":"file"},{"name":"report.json","kind":"file"}]}]},{"name":"card-hover","kind":"folder","children":[{"name":"normal","kind":"folder","children":[{"name":"filmstrip.png","kind":"file"},{"name":"frame-00.png","kind":"file"},{"name":"frame-01.png","kind":"file"},{"name":"frame-02.png","kind":"file"},{"name":"frame-03.png","kind":"file"},{"name":"frame-04.png","kind":"file"},{"name":"frame-05.png","kind":"file"},{"name":"frame-06.png","kind":"file"},{"name":"frame-07.png","kind":"file"},{"name":"frame-08.png","kind":"file"},{"name":"index.html","kind":"file"},{"name":"report.json","kind":"file"}]},{"name":"reduced","kind":"folder","children":[{"name":"filmstrip.png","kind":"file"},{"name":"frame-00.png","kind":"file"},{"name":"frame-01.png","kind":"file"},{"name":"frame-02.png","kind":"file"},{"name":"frame-03.png","kind":"file"},{"name":"frame-04.png","kind":"file"},{"name":"frame-05.png","kind":"file"},{"name":"frame-06.png","kind":"file"},{"name":"frame-07.png","kind":"file"},{"name":"frame-08.png","kind":"file"},{"name":"index.html","kind":"file"},{"name":"report.json","kind":"file"}]}]},{"name":"countdown","kind":"folder","children":[{"name":"normal","kind":"folder","children":[{"name":"filmstrip.png","kind":"file"},{"name":"frame-00.png","kind":"file"},{"name":"frame-01.png","kind":"file"},{"name":"frame-02.png","kind":"file"},{"name":"frame-03.png","kind":"file"},{"name":"frame-04.png","kind":"file"},{"name":"frame-05.png","kind":"file"},{"name":"frame-06.png","kind":"file"},{"name":"frame-07.png","kind":"file"},{"name":"frame-08.png","kind":"file"},{"name":"index.html","kind":"file"},{"name":"report.json","kind":"file"}]},{"name":"reduced","kind":"folder","children":[{"name":"filmstrip.png","kind":"file"},{"name":"frame-00.png","kind":"file"},{"name":"frame-01.png","kind":"file"},{"name":"frame-02.png","kind":"file"},{"name":"frame-03.png","kind":"file"},{"name":"frame-04.png","kind":"file"},{"name":"frame-05.png","kind":"file"},{"name":"frame-06.png","kind":"file"},{"name":"frame-07.png","kind":"file"},{"name":"frame-08.png","kind":"file"},{"name":"index.html","kind":"file"},{"name":"report.json","kind":"file"}]}]},{"name":"faq-open","kind":"folder","children":[{"name":"normal","kind":"folder","children":[{"name":"filmstrip.png","kind":"file"},{"name":"frame-00.png","kind":"file"},{"name":"frame-01.png","kind":"file"},{"name":"frame-02.png","kind":"file"},{"name":"frame-03.png","kind":"file"},{"name":"frame-04.png","kind":"file"},{"name":"frame-05.png","kind":"file"},{"name":"frame-06.png","kind":"file"},{"name":"frame-07.png","kind":"file"},{"name":"frame-08.png","kind":"file"},{"name":"index.html","kind":"file"},{"name":"report.json","kind":"file"}]},{"name":"reduced","kind":"folder","children":[{"name":"filmstrip.png","kind":"file"},{"name":"frame-00.png","kind":"file"},{"name":"frame-01.png","kind":"file"},{"name":"frame-02.png","kind":"file"},{"name":"frame-03.png","kind":"file"},{"name":"frame-04.png","kind":"file"},{"name":"frame-05.png","kind":"file"},{"name":"frame-06.png","kind":"file"},{"name":"frame-07.png","kind":"file"},{"name":"frame-08.png","kind":"file"},{"name":"index.html","kind":"file"},{"name":"report.json","kind":"file"}]}]}]},{"name":"pages","kind":"folder","children":[{"name":"duas-iftar","kind":"folder","children":[{"name":"390x844-full.png","kind":"file"},{"name":"1440x900-full.png","kind":"file"}]},{"name":"islamic-date","kind":"folder","children":[{"name":"390x844-full.png","kind":"file"},{"name":"1440x900-full.png","kind":"file"}]},{"name":"ramadan","kind":"folder","children":[{"name":"390x844-full.png","kind":"file"},{"name":"1440x900-full.png","kind":"file"}]},{"name":"ramadan-punjab-lahore","kind":"folder","children":[{"name":"390x844-full.png","kind":"file"},{"name":"1440x900-full.png","kind":"file"}]}]},{"name":"refs","kind":"folder","children":[{"name":"ayat-page","kind":"folder","children":[{"name":"1440x900-full.png","kind":"file"}]},{"name":"ayat-search","kind":"folder","children":[{"name":"1440x900.png","kind":"file"}]},{"name":"hadith-hub","kind":"folder","children":[{"name":"1440x900-full.png","kind":"file"}]},{"name":"hadith-page","kind":"folder","children":[{"name":"390x844-full.png","kind":"file"},{"name":"1440x900-full.png","kind":"file"}]}]},{"name":"zoom","kind":"folder","children":[{"name":"city","kind":"folder","children":[{"name":"1100x760.png","kind":"file"}]},{"name":"city-light","kind":"folder","children":[{"name":"1100x760.png","kind":"file"}]},{"name":"city-phone","kind":"folder","children":[{"name":"390x844.png","kind":"file"}]},{"name":"home","kind":"folder","children":[{"name":"820x520.png","kind":"file"}]}]},{"name":"desktop.png","kind":"file"},{"name":"mobile.png","kind":"file"}]},{"name":"surfaces","kind":"folder","children":[{"name":"src-views-tsx.md","kind":"file"}]},{"name":"design.json","kind":"file"},{"name":"hook.cache.json","kind":"file"}]},{"name":"data","kind":"folder","children":[{"name":"raw","kind":"folder","children":[{"name":"PK.zip","kind":"file"}]},{"name":"hadith.json","kind":"file"},{"name":"namaz.db","kind":"file"},{"name":"namaz.db-shm","kind":"file"},{"name":"namaz.db-wal","kind":"file"},{"name":"quran.json","kind":"file"},{"name":"wikidata-sitelinks.json","kind":"file"}]},{"name":"db","kind":"folder","children":[{"name":"schema.sql","kind":"file"}]},{"name":"dist","kind":"folder","children":[{"name":"refresh.mjs","kind":"file"},{"name":"refresh.mjs.map","kind":"file"},{"name":"server.mjs","kind":"file"},{"name":"server.mjs.map","kind":"file"}]},{"name":"docs","kind":"folder","children":[{"name":"directory-map.html","kind":"file"},{"name":"seo-competitor-research.md","kind":"file"},{"name":"seo-content-plan.md","kind":"file"}]},{"name":"node_modules","kind":"folder","children":[{"name":".bin","kind":"folder","children":[{"name":"esbuild","kind":"file"},{"name":"esbuild.cmd","kind":"file"},{"name":"esbuild.ps1","kind":"file"},{"name":"tsc","kind":"file"},{"name":"tsc.cmd","kind":"file"},{"name":"tsc.ps1","kind":"file"},{"name":"tsserver","kind":"file"},{"name":"tsserver.cmd","kind":"file"},{"name":"tsserver.ps1","kind":"file"}]},{"name":".mf","kind":"folder","children":[{"name":"cf.json","kind":"file"}]},{"name":"@cloudflare","kind":"folder","children":[]},{"name":"@cspotcode","kind":"folder","children":[]},{"name":"@esbuild","kind":"folder","children":[{"name":"win32-x64","kind":"folder","children":[{"name":"esbuild.exe","kind":"file"},{"name":"package.json","kind":"file"},{"name":"README.md","kind":"file"}]}]},{"name":"@hono","kind":"folder","children":[{"name":"node-server","kind":"folder","children":[{"name":"dist","kind":"folder","children":[{"name":"utils","kind":"folder","children":[{"name":"response.cjs","kind":"file"},{"name":"response.d.cts","kind":"file"},{"name":"response.d.mts","kind":"file"},{"name":"response.mjs","kind":"file"},{"name":"stream.cjs","kind":"file"},{"name":"stream.d.cts","kind":"file"},{"name":"stream.d.mts","kind":"file"},{"name":"stream.mjs","kind":"file"}]},{"name":"conninfo.cjs","kind":"file"},{"name":"conninfo.d.cts","kind":"file"},{"name":"conninfo.d.mts","kind":"file"},{"name":"conninfo.mjs","kind":"file"},{"name":"constants-BLSFu_RU.mjs","kind":"file"},{"name":"constants-BXAKTxRC.cjs","kind":"file"},{"name":"early-hints.cjs","kind":"file"},{"name":"early-hints.d.cts","kind":"file"},{"name":"early-hints.d.mts","kind":"file"},{"name":"early-hints.mjs","kind":"file"},{"name":"index.cjs","kind":"file"},{"name":"index.d.cts","kind":"file"},{"name":"index.d.mts","kind":"file"},{"name":"index.mjs","kind":"file"},{"name":"serve-static.cjs","kind":"file"},{"name":"serve-static.d.cts","kind":"file"},{"name":"serve-static.d.mts","kind":"file"},{"name":"serve-static.mjs","kind":"file"}]},{"name":"LICENSE","kind":"file"},{"name":"package.json","kind":"file"},{"name":"README.md","kind":"file"}]}]},{"name":"@img","kind":"folder","children":[]},{"name":"@jridgewell","kind":"folder","children":[]},{"name":"@poppinss","kind":"folder","children":[]},{"name":"@sindresorhus","kind":"folder","children":[]},{"name":"@speed-highlight","kind":"folder","children":[]},{"name":"@types","kind":"folder","children":[{"name":"node","kind":"folder","children":[{"name":"assert","kind":"folder","children":[{"name":"strict.d.ts","kind":"file"}]},{"name":"dns","kind":"folder","children":[{"name":"promises.d.ts","kind":"file"}]},{"name":"fs","kind":"folder","children":[{"name":"promises.d.ts","kind":"file"}]},{"name":"inspector","kind":"folder","children":[{"name":"promises.d.ts","kind":"file"}]},{"name":"path","kind":"folder","children":[{"name":"posix.d.ts","kind":"file"},{"name":"win32.d.ts","kind":"file"}]},{"name":"readline","kind":"folder","children":[{"name":"promises.d.ts","kind":"file"}]},{"name":"stream","kind":"folder","children":[{"name":"consumers.d.ts","kind":"file"},{"name":"iter.d.ts","kind":"file"},{"name":"promises.d.ts","kind":"file"},{"name":"web.d.ts","kind":"file"}]},{"name":"test","kind":"folder","children":[{"name":"reporters.d.ts","kind":"file"}]},{"name":"timers","kind":"folder","children":[{"name":"promises.d.ts","kind":"file"}]},{"name":"ts5.6","kind":"folder","children":[{"name":"compatibility","kind":"folder","children":[{"name":"float16array.d.ts","kind":"file"}]},{"name":"buffer.buffer.d.ts","kind":"file"},{"name":"globals.typedarray.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"}]},{"name":"ts5.7","kind":"folder","children":[{"name":"compatibility","kind":"folder","children":[{"name":"float16array.d.ts","kind":"file"}]},{"name":"index.d.ts","kind":"file"}]},{"name":"util","kind":"folder","children":[{"name":"types.d.ts","kind":"file"}]},{"name":"web-globals","kind":"folder","children":[{"name":"abortcontroller.d.ts","kind":"file"},{"name":"blob.d.ts","kind":"file"},{"name":"console.d.ts","kind":"file"},{"name":"crypto.d.ts","kind":"file"},{"name":"domexception.d.ts","kind":"file"},{"name":"encoding.d.ts","kind":"file"},{"name":"events.d.ts","kind":"file"},{"name":"fetch.d.ts","kind":"file"},{"name":"importmeta.d.ts","kind":"file"},{"name":"messaging.d.ts","kind":"file"},{"name":"navigator.d.ts","kind":"file"},{"name":"performance.d.ts","kind":"file"},{"name":"storage.d.ts","kind":"file"},{"name":"streams.d.ts","kind":"file"},{"name":"timers.d.ts","kind":"file"},{"name":"url.d.ts","kind":"file"}]},{"name":"zlib","kind":"folder","children":[{"name":"iter.d.ts","kind":"file"}]},{"name":"assert.d.ts","kind":"file"},{"name":"async_hooks.d.ts","kind":"file"},{"name":"buffer.buffer.d.ts","kind":"file"},{"name":"buffer.d.ts","kind":"file"},{"name":"child_process.d.ts","kind":"file"},{"name":"cluster.d.ts","kind":"file"},{"name":"console.d.ts","kind":"file"},{"name":"constants.d.ts","kind":"file"},{"name":"crypto.d.ts","kind":"file"},{"name":"dgram.d.ts","kind":"file"},{"name":"diagnostics_channel.d.ts","kind":"file"},{"name":"dns.d.ts","kind":"file"},{"name":"domain.d.ts","kind":"file"},{"name":"events.d.ts","kind":"file"},{"name":"ffi.d.ts","kind":"file"},{"name":"fs.d.ts","kind":"file"},{"name":"globals.d.ts","kind":"file"},{"name":"globals.typedarray.d.ts","kind":"file"},{"name":"http.d.ts","kind":"file"},{"name":"http2.d.ts","kind":"file"},{"name":"https.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"inspector.d.ts","kind":"file"},{"name":"inspector.generated.d.ts","kind":"file"},{"name":"LICENSE","kind":"file"},{"name":"module.d.ts","kind":"file"},{"name":"net.d.ts","kind":"file"},{"name":"os.d.ts","kind":"file"},{"name":"package.json","kind":"file"},{"name":"path.d.ts","kind":"file"},{"name":"perf_hooks.d.ts","kind":"file"},{"name":"process.d.ts","kind":"file"},{"name":"punycode.d.ts","kind":"file"},{"name":"querystring.d.ts","kind":"file"},{"name":"quic.d.ts","kind":"file"},{"name":"readline.d.ts","kind":"file"},{"name":"README.md","kind":"file"},{"name":"repl.d.ts","kind":"file"},{"name":"sea.d.ts","kind":"file"},{"name":"sqlite.d.ts","kind":"file"},{"name":"stream.d.ts","kind":"file"},{"name":"string_decoder.d.ts","kind":"file"},{"name":"test.d.ts","kind":"file"},{"name":"timers.d.ts","kind":"file"},{"name":"tls.d.ts","kind":"file"},{"name":"trace_events.d.ts","kind":"file"},{"name":"tty.d.ts","kind":"file"},{"name":"url.d.ts","kind":"file"},{"name":"util.d.ts","kind":"file"},{"name":"v8.d.ts","kind":"file"},{"name":"vfs.d.ts","kind":"file"},{"name":"vm.d.ts","kind":"file"},{"name":"wasi.d.ts","kind":"file"},{"name":"worker_threads.d.ts","kind":"file"},{"name":"zlib.d.ts","kind":"file"}]}]},{"name":"adhan","kind":"folder","children":[{"name":"lib","kind":"folder","children":[{"name":"bundles","kind":"folder","children":[{"name":"adhan.esm.js","kind":"file"},{"name":"adhan.esm.js.map","kind":"file"},{"name":"adhan.esm.min.js","kind":"file"},{"name":"adhan.esm.min.js.map","kind":"file"},{"name":"adhan.umd.js","kind":"file"},{"name":"adhan.umd.js.map","kind":"file"},{"name":"adhan.umd.min.js","kind":"file"},{"name":"adhan.umd.min.js.map","kind":"file"}]},{"name":"cjs","kind":"folder","children":[{"name":"Adhan.js","kind":"file"},{"name":"Adhan.js.map","kind":"file"},{"name":"Astronomical.js","kind":"file"},{"name":"Astronomical.js.map","kind":"file"},{"name":"CalculationMethod.js","kind":"file"},{"name":"CalculationMethod.js.map","kind":"file"},{"name":"CalculationParameters.js","kind":"file"},{"name":"CalculationParameters.js.map","kind":"file"},{"name":"Coordinates.js","kind":"file"},{"name":"Coordinates.js.map","kind":"file"},{"name":"DateUtils.js","kind":"file"},{"name":"DateUtils.js.map","kind":"file"},{"name":"HighLatitudeRule.js","kind":"file"},{"name":"HighLatitudeRule.js.map","kind":"file"},{"name":"Madhab.js","kind":"file"},{"name":"Madhab.js.map","kind":"file"},{"name":"MathUtils.js","kind":"file"},{"name":"MathUtils.js.map","kind":"file"},{"name":"package.json","kind":"file"},{"name":"PolarCircleResolution.js","kind":"file"},{"name":"PolarCircleResolution.js.map","kind":"file"},{"name":"Prayer.js","kind":"file"},{"name":"Prayer.js.map","kind":"file"},{"name":"PrayerTimes.js","kind":"file"},{"name":"PrayerTimes.js.map","kind":"file"},{"name":"Qibla.js","kind":"file"},{"name":"Qibla.js.map","kind":"file"},{"name":"Rounding.js","kind":"file"},{"name":"Rounding.js.map","kind":"file"},{"name":"Shafaq.js","kind":"file"},{"name":"Shafaq.js.map","kind":"file"},{"name":"SolarCoordinates.js","kind":"file"},{"name":"SolarCoordinates.js.map","kind":"file"},{"name":"SolarTime.js","kind":"file"},{"name":"SolarTime.js.map","kind":"file"},{"name":"SunnahTimes.js","kind":"file"},{"name":"SunnahTimes.js.map","kind":"file"},{"name":"TimeComponents.js","kind":"file"},{"name":"TimeComponents.js.map","kind":"file"},{"name":"TypeUtils.js","kind":"file"},{"name":"TypeUtils.js.map","kind":"file"}]},{"name":"esm","kind":"folder","children":[{"name":"Adhan.js","kind":"file"},{"name":"Adhan.js.map","kind":"file"},{"name":"Astronomical.js","kind":"file"},{"name":"Astronomical.js.map","kind":"file"},{"name":"CalculationMethod.js","kind":"file"},{"name":"CalculationMethod.js.map","kind":"file"},{"name":"CalculationParameters.js","kind":"file"},{"name":"CalculationParameters.js.map","kind":"file"},{"name":"Coordinates.js","kind":"file"},{"name":"Coordinates.js.map","kind":"file"},{"name":"DateUtils.js","kind":"file"},{"name":"DateUtils.js.map","kind":"file"},{"name":"HighLatitudeRule.js","kind":"file"},{"name":"HighLatitudeRule.js.map","kind":"file"},{"name":"Madhab.js","kind":"file"},{"name":"Madhab.js.map","kind":"file"},{"name":"MathUtils.js","kind":"file"},{"name":"MathUtils.js.map","kind":"file"},{"name":"PolarCircleResolution.js","kind":"file"},{"name":"PolarCircleResolution.js.map","kind":"file"},{"name":"Prayer.js","kind":"file"},{"name":"Prayer.js.map","kind":"file"},{"name":"PrayerTimes.js","kind":"file"},{"name":"PrayerTimes.js.map","kind":"file"},{"name":"Qibla.js","kind":"file"},{"name":"Qibla.js.map","kind":"file"},{"name":"Rounding.js","kind":"file"},{"name":"Rounding.js.map","kind":"file"},{"name":"Shafaq.js","kind":"file"},{"name":"Shafaq.js.map","kind":"file"},{"name":"SolarCoordinates.js","kind":"file"},{"name":"SolarCoordinates.js.map","kind":"file"},{"name":"SolarTime.js","kind":"file"},{"name":"SolarTime.js.map","kind":"file"},{"name":"SunnahTimes.js","kind":"file"},{"name":"SunnahTimes.js.map","kind":"file"},{"name":"TimeComponents.js","kind":"file"},{"name":"TimeComponents.js.map","kind":"file"},{"name":"TypeUtils.js","kind":"file"},{"name":"TypeUtils.js.map","kind":"file"}]},{"name":"types","kind":"folder","children":[{"name":"Adhan.d.ts","kind":"file"},{"name":"Astronomical.d.ts","kind":"file"},{"name":"CalculationMethod.d.ts","kind":"file"},{"name":"CalculationParameters.d.ts","kind":"file"},{"name":"Coordinates.d.ts","kind":"file"},{"name":"DateUtils.d.ts","kind":"file"},{"name":"HighLatitudeRule.d.ts","kind":"file"},{"name":"Madhab.d.ts","kind":"file"},{"name":"MathUtils.d.ts","kind":"file"},{"name":"PolarCircleResolution.d.ts","kind":"file"},{"name":"Prayer.d.ts","kind":"file"},{"name":"PrayerTimes.d.ts","kind":"file"},{"name":"Qibla.d.ts","kind":"file"},{"name":"Rounding.d.ts","kind":"file"},{"name":"Shafaq.d.ts","kind":"file"},{"name":"SolarCoordinates.d.ts","kind":"file"},{"name":"SolarTime.d.ts","kind":"file"},{"name":"SunnahTimes.d.ts","kind":"file"},{"name":"TimeComponents.d.ts","kind":"file"},{"name":"TypeUtils.d.ts","kind":"file"}]},{"name":"tsconfig.types.tsbuildinfo","kind":"file"}]},{"name":"babel.config.cjs","kind":"file"},{"name":"CHANGELOG.md","kind":"file"},{"name":"commitlint.config.cjs","kind":"file"},{"name":"LICENSE","kind":"file"},{"name":"METHODS.md","kind":"file"},{"name":"MIGRATION.md","kind":"file"},{"name":"package.json","kind":"file"},{"name":"README.md","kind":"file"},{"name":"tsconfig.json","kind":"file"},{"name":"tsconfig.types.json","kind":"file"}]},{"name":"esbuild","kind":"folder","children":[{"name":"bin","kind":"folder","children":[{"name":"esbuild","kind":"file"}]},{"name":"lib","kind":"folder","children":[{"name":"main.d.ts","kind":"file"},{"name":"main.js","kind":"file"}]},{"name":"install.js","kind":"file"},{"name":"LICENSE.md","kind":"file"},{"name":"package.json","kind":"file"},{"name":"README.md","kind":"file"}]},{"name":"hono","kind":"folder","children":[{"name":"dist","kind":"folder","children":[{"name":"_virtual","kind":"folder","children":[{"name":"_rolldown","kind":"folder","children":[{"name":"runtime.js","kind":"file"}]}]},{"name":"adapter","kind":"folder","children":[{"name":"aws-lambda","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"types.js","kind":"file"}]},{"name":"bun","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"serve-static.js","kind":"file"},{"name":"server.js","kind":"file"},{"name":"ssg.js","kind":"file"},{"name":"websocket.js","kind":"file"}]},{"name":"cloudflare-pages","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"}]},{"name":"cloudflare-workers","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"serve-static-module.js","kind":"file"},{"name":"serve-static.js","kind":"file"},{"name":"utils.js","kind":"file"},{"name":"websocket.js","kind":"file"}]},{"name":"deno","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"deno.d.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"serve-static.js","kind":"file"},{"name":"ssg.js","kind":"file"},{"name":"websocket.js","kind":"file"}]},{"name":"lambda-edge","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"}]},{"name":"netlify","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"mod.js","kind":"file"}]},{"name":"service-worker","kind":"folder","children":[{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"types.js","kind":"file"}]},{"name":"vercel","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"}]}]},{"name":"cjs","kind":"folder","children":[{"name":"_virtual","kind":"folder","children":[{"name":"_rolldown","kind":"folder","children":[{"name":"runtime.js","kind":"file"}]}]},{"name":"adapter","kind":"folder","children":[{"name":"aws-lambda","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"types.js","kind":"file"}]},{"name":"bun","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"serve-static.js","kind":"file"},{"name":"server.js","kind":"file"},{"name":"ssg.js","kind":"file"},{"name":"websocket.js","kind":"file"}]},{"name":"cloudflare-pages","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"}]},{"name":"cloudflare-workers","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"serve-static-module.js","kind":"file"},{"name":"serve-static.js","kind":"file"},{"name":"utils.js","kind":"file"},{"name":"websocket.js","kind":"file"}]},{"name":"deno","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"deno.d.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"serve-static.js","kind":"file"},{"name":"ssg.js","kind":"file"},{"name":"websocket.js","kind":"file"}]},{"name":"lambda-edge","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"}]},{"name":"netlify","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"mod.js","kind":"file"}]},{"name":"service-worker","kind":"folder","children":[{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"types.js","kind":"file"}]},{"name":"vercel","kind":"folder","children":[{"name":"conninfo.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"index.js","kind":"file"}]}]},{"name":"client","kind":"folder","children":[{"name":"client.js","kind":"file"},{"name":"fetch-result-please.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"types.js","kind":"file"},{"name":"utils.js","kind":"file"}]},{"name":"helper","kind":"folder","children":[{"name":"accepts","kind":"folder","children":[{"name":"accepts.js","kind":"file"},{"name":"index.js","kind":"file"}]},{"name":"adapter","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"conninfo","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"types.js","kind":"file"}]},{"name":"cookie","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"css","kind":"folder","children":[{"name":"common.js","kind":"file"},{"name":"index.js","kind":"file"}]},{"name":"dev","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"factory","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"html","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"proxy","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"route","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"ssg","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"middleware.js","kind":"file"},{"name":"plugins.js","kind":"file"},{"name":"ssg.js","kind":"file"},{"name":"utils.js","kind":"file"}]},{"name":"streaming","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"sse.js","kind":"file"},{"name":"stream.js","kind":"file"},{"name":"text.js","kind":"file"},{"name":"utils.js","kind":"file"}]},{"name":"testing","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"websocket","kind":"folder","children":[{"name":"index.js","kind":"file"}]}]},{"name":"jsx","kind":"folder","children":[{"name":"dom","kind":"folder","children":[{"name":"hooks","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"intrinsic-element","kind":"folder","children":[{"name":"components.js","kind":"file"}]},{"name":"client.js","kind":"file"},{"name":"components.js","kind":"file"},{"name":"context.js","kind":"file"},{"name":"css.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"jsx-dev-runtime.js","kind":"file"},{"name":"jsx-runtime.js","kind":"file"},{"name":"render.js","kind":"file"},{"name":"server.js","kind":"file"},{"name":"utils.js","kind":"file"}]},{"name":"hooks","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"intrinsic-element","kind":"folder","children":[{"name":"common.js","kind":"file"},{"name":"components.js","kind":"file"}]},{"name":"base.js","kind":"file"},{"name":"children.js","kind":"file"},{"name":"components.js","kind":"file"},{"name":"constants.js","kind":"file"},{"name":"context.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"intrinsic-elements.js","kind":"file"},{"name":"jsx-dev-runtime.js","kind":"file"},{"name":"jsx-runtime.js","kind":"file"},{"name":"streaming.js","kind":"file"},{"name":"types.js","kind":"file"},{"name":"utils.js","kind":"file"}]},{"name":"middleware","kind":"folder","children":[{"name":"basic-auth","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"bearer-auth","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"body-limit","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"cache","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"combine","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"compress","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"context-storage","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"cors","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"csrf","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"etag","kind":"folder","children":[{"name":"digest.js","kind":"file"},{"name":"index.js","kind":"file"}]},{"name":"ip-restriction","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"jsx-renderer","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"jwk","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"jwk.js","kind":"file"}]},{"name":"jwt","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"jwt.js","kind":"file"}]},{"name":"language","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"language.js","kind":"file"}]},{"name":"logger","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"method-not-allowed","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"method-override","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"mount","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"powered-by","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"pretty-json","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"request-id","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"request-id.js","kind":"file"}]},{"name":"secure-headers","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"permissions-policy.js","kind":"file"},{"name":"secure-headers.js","kind":"file"}]},{"name":"serve-static","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"path.js","kind":"file"}]},{"name":"timeout","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"timing","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"timing.js","kind":"file"}]},{"name":"trailing-slash","kind":"folder","children":[{"name":"index.js","kind":"file"}]}]},{"name":"preset","kind":"folder","children":[{"name":"quick.js","kind":"file"},{"name":"tiny.js","kind":"file"}]},{"name":"request","kind":"folder","children":[{"name":"constants.js","kind":"file"}]},{"name":"router","kind":"folder","children":[{"name":"linear-router","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"router.js","kind":"file"}]},{"name":"pattern-router","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"router.js","kind":"file"}]},{"name":"reg-exp-router","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"matcher.js","kind":"file"},{"name":"node.js","kind":"file"},{"name":"prepared-router.js","kind":"file"},{"name":"router.js","kind":"file"},{"name":"trie.js","kind":"file"}]},{"name":"smart-router","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"router.js","kind":"file"}]},{"name":"trie-router","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"node.js","kind":"file"},{"name":"router.js","kind":"file"}]},{"name":"utils.js","kind":"file"}]},{"name":"utils","kind":"folder","children":[{"name":"jwt","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"jwa.js","kind":"file"},{"name":"jws.js","kind":"file"},{"name":"jwt.js","kind":"file"},{"name":"types.js","kind":"file"},{"name":"utf8.js","kind":"file"}]},{"name":"accept.js","kind":"file"},{"name":"basic-auth.js","kind":"file"},{"name":"body.js","kind":"file"},{"name":"buffer.js","kind":"file"},{"name":"color.js","kind":"file"},{"name":"compress.js","kind":"file"},{"name":"concurrent.js","kind":"file"},{"name":"constants.js","kind":"file"},{"name":"cookie.js","kind":"file"},{"name":"crypto.js","kind":"file"},{"name":"encode.js","kind":"file"},{"name":"filepath.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"headers.js","kind":"file"},{"name":"html.js","kind":"file"},{"name":"http-status.js","kind":"file"},{"name":"ipaddr.js","kind":"file"},{"name":"mime.js","kind":"file"},{"name":"mount.js","kind":"file"},{"name":"stream.js","kind":"file"},{"name":"types.js","kind":"file"},{"name":"url.js","kind":"file"}]},{"name":"validator","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"utils.js","kind":"file"},{"name":"validator.js","kind":"file"}]},{"name":"compose.js","kind":"file"},{"name":"context.js","kind":"file"},{"name":"hono-base.js","kind":"file"},{"name":"hono.js","kind":"file"},{"name":"http-exception.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"package.json","kind":"file"},{"name":"request.js","kind":"file"},{"name":"router.js","kind":"file"},{"name":"types.js","kind":"file"}]},{"name":"client","kind":"folder","children":[{"name":"client.js","kind":"file"},{"name":"fetch-result-please.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"types.js","kind":"file"},{"name":"utils.js","kind":"file"}]},{"name":"helper","kind":"folder","children":[{"name":"accepts","kind":"folder","children":[{"name":"accepts.js","kind":"file"},{"name":"index.js","kind":"file"}]},{"name":"adapter","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"conninfo","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"types.js","kind":"file"}]},{"name":"cookie","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"css","kind":"folder","children":[{"name":"common.js","kind":"file"},{"name":"index.js","kind":"file"}]},{"name":"dev","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"factory","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"html","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"proxy","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"route","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"ssg","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"middleware.js","kind":"file"},{"name":"plugins.js","kind":"file"},{"name":"ssg.js","kind":"file"},{"name":"utils.js","kind":"file"}]},{"name":"streaming","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"sse.js","kind":"file"},{"name":"stream.js","kind":"file"},{"name":"text.js","kind":"file"},{"name":"utils.js","kind":"file"}]},{"name":"testing","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"websocket","kind":"folder","children":[{"name":"index.js","kind":"file"}]}]},{"name":"jsx","kind":"folder","children":[{"name":"dom","kind":"folder","children":[{"name":"hooks","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"intrinsic-element","kind":"folder","children":[{"name":"components.js","kind":"file"}]},{"name":"client.js","kind":"file"},{"name":"components.js","kind":"file"},{"name":"context.js","kind":"file"},{"name":"css.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"jsx-dev-runtime.js","kind":"file"},{"name":"jsx-runtime.js","kind":"file"},{"name":"render.js","kind":"file"},{"name":"server.js","kind":"file"},{"name":"utils.js","kind":"file"}]},{"name":"hooks","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"intrinsic-element","kind":"folder","children":[{"name":"common.js","kind":"file"},{"name":"components.js","kind":"file"}]},{"name":"base.js","kind":"file"},{"name":"children.js","kind":"file"},{"name":"components.js","kind":"file"},{"name":"constants.js","kind":"file"},{"name":"context.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"intrinsic-elements.js","kind":"file"},{"name":"jsx-dev-runtime.js","kind":"file"},{"name":"jsx-runtime.js","kind":"file"},{"name":"streaming.js","kind":"file"},{"name":"types.js","kind":"file"},{"name":"utils.js","kind":"file"}]},{"name":"middleware","kind":"folder","children":[{"name":"basic-auth","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"bearer-auth","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"body-limit","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"cache","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"combine","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"compress","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"context-storage","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"cors","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"csrf","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"etag","kind":"folder","children":[{"name":"digest.js","kind":"file"},{"name":"index.js","kind":"file"}]},{"name":"ip-restriction","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"jsx-renderer","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"jwk","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"jwk.js","kind":"file"}]},{"name":"jwt","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"jwt.js","kind":"file"}]},{"name":"language","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"language.js","kind":"file"}]},{"name":"logger","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"method-not-allowed","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"method-override","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"mount","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"powered-by","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"pretty-json","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"request-id","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"request-id.js","kind":"file"}]},{"name":"secure-headers","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"permissions-policy.js","kind":"file"},{"name":"secure-headers.js","kind":"file"}]},{"name":"serve-static","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"path.js","kind":"file"}]},{"name":"timeout","kind":"folder","children":[{"name":"index.js","kind":"file"}]},{"name":"timing","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"timing.js","kind":"file"}]},{"name":"trailing-slash","kind":"folder","children":[{"name":"index.js","kind":"file"}]}]},{"name":"preset","kind":"folder","children":[{"name":"quick.js","kind":"file"},{"name":"tiny.js","kind":"file"}]},{"name":"request","kind":"folder","children":[{"name":"constants.js","kind":"file"}]},{"name":"router","kind":"folder","children":[{"name":"linear-router","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"router.js","kind":"file"}]},{"name":"pattern-router","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"router.js","kind":"file"}]},{"name":"reg-exp-router","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"matcher.js","kind":"file"},{"name":"node.js","kind":"file"},{"name":"prepared-router.js","kind":"file"},{"name":"router.js","kind":"file"},{"name":"trie.js","kind":"file"}]},{"name":"smart-router","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"router.js","kind":"file"}]},{"name":"trie-router","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"node.js","kind":"file"},{"name":"router.js","kind":"file"}]},{"name":"utils.js","kind":"file"}]},{"name":"types","kind":"folder","children":[{"name":"adapter","kind":"folder","children":[{"name":"aws-lambda","kind":"folder","children":[{"name":"conninfo.d.ts","kind":"file"},{"name":"handler.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"types.d.ts","kind":"file"}]},{"name":"bun","kind":"folder","children":[{"name":"conninfo.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"serve-static.d.ts","kind":"file"},{"name":"server.d.ts","kind":"file"},{"name":"ssg.d.ts","kind":"file"},{"name":"websocket.d.ts","kind":"file"}]},{"name":"cloudflare-pages","kind":"folder","children":[{"name":"conninfo.d.ts","kind":"file"},{"name":"handler.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"}]},{"name":"cloudflare-workers","kind":"folder","children":[{"name":"conninfo.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"serve-static-module.d.ts","kind":"file"},{"name":"serve-static.d.ts","kind":"file"},{"name":"utils.d.ts","kind":"file"},{"name":"websocket.d.ts","kind":"file"}]},{"name":"deno","kind":"folder","children":[{"name":"conninfo.d.ts","kind":"file"},{"name":"deno.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"serve-static.d.ts","kind":"file"},{"name":"ssg.d.ts","kind":"file"},{"name":"websocket.d.ts","kind":"file"}]},{"name":"lambda-edge","kind":"folder","children":[{"name":"conninfo.d.ts","kind":"file"},{"name":"handler.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"}]},{"name":"netlify","kind":"folder","children":[{"name":"conninfo.d.ts","kind":"file"},{"name":"handler.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"mod.d.ts","kind":"file"}]},{"name":"service-worker","kind":"folder","children":[{"name":"handler.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"types.d.ts","kind":"file"}]},{"name":"vercel","kind":"folder","children":[{"name":"conninfo.d.ts","kind":"file"},{"name":"handler.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"}]}]},{"name":"client","kind":"folder","children":[{"name":"client.d.ts","kind":"file"},{"name":"fetch-result-please.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"types.d.ts","kind":"file"},{"name":"utils.d.ts","kind":"file"}]},{"name":"helper","kind":"folder","children":[{"name":"accepts","kind":"folder","children":[{"name":"accepts.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"}]},{"name":"adapter","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"conninfo","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"types.d.ts","kind":"file"}]},{"name":"cookie","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"css","kind":"folder","children":[{"name":"common.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"}]},{"name":"dev","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"factory","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"html","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"proxy","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"route","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"ssg","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"middleware.d.ts","kind":"file"},{"name":"plugins.d.ts","kind":"file"},{"name":"ssg.d.ts","kind":"file"},{"name":"utils.d.ts","kind":"file"}]},{"name":"streaming","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"sse.d.ts","kind":"file"},{"name":"stream.d.ts","kind":"file"},{"name":"text.d.ts","kind":"file"},{"name":"utils.d.ts","kind":"file"}]},{"name":"testing","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"websocket","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]}]},{"name":"jsx","kind":"folder","children":[{"name":"dom","kind":"folder","children":[{"name":"hooks","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"intrinsic-element","kind":"folder","children":[{"name":"components.d.ts","kind":"file"}]},{"name":"client.d.ts","kind":"file"},{"name":"components.d.ts","kind":"file"},{"name":"context.d.ts","kind":"file"},{"name":"css.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"jsx-dev-runtime.d.ts","kind":"file"},{"name":"jsx-runtime.d.ts","kind":"file"},{"name":"render.d.ts","kind":"file"},{"name":"server.d.ts","kind":"file"},{"name":"utils.d.ts","kind":"file"}]},{"name":"hooks","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"intrinsic-element","kind":"folder","children":[{"name":"common.d.ts","kind":"file"},{"name":"components.d.ts","kind":"file"}]},{"name":"base.d.ts","kind":"file"},{"name":"children.d.ts","kind":"file"},{"name":"components.d.ts","kind":"file"},{"name":"constants.d.ts","kind":"file"},{"name":"context.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"intrinsic-elements.d.ts","kind":"file"},{"name":"jsx-dev-runtime.d.ts","kind":"file"},{"name":"jsx-runtime.d.ts","kind":"file"},{"name":"streaming.d.ts","kind":"file"},{"name":"types.d.ts","kind":"file"},{"name":"utils.d.ts","kind":"file"}]},{"name":"middleware","kind":"folder","children":[{"name":"basic-auth","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"bearer-auth","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"body-limit","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"cache","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"combine","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"compress","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"context-storage","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"cors","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"csrf","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"etag","kind":"folder","children":[{"name":"digest.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"}]},{"name":"ip-restriction","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"jsx-renderer","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"jwk","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"jwk.d.ts","kind":"file"}]},{"name":"jwt","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"jwt.d.ts","kind":"file"}]},{"name":"language","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"language.d.ts","kind":"file"}]},{"name":"logger","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"method-not-allowed","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"method-override","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"mount","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"powered-by","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"pretty-json","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"request-id","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"request-id.d.ts","kind":"file"}]},{"name":"secure-headers","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"permissions-policy.d.ts","kind":"file"},{"name":"secure-headers.d.ts","kind":"file"}]},{"name":"serve-static","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"path.d.ts","kind":"file"}]},{"name":"timeout","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]},{"name":"timing","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"timing.d.ts","kind":"file"}]},{"name":"trailing-slash","kind":"folder","children":[{"name":"index.d.ts","kind":"file"}]}]},{"name":"preset","kind":"folder","children":[{"name":"quick.d.ts","kind":"file"},{"name":"tiny.d.ts","kind":"file"}]},{"name":"request","kind":"folder","children":[{"name":"constants.d.ts","kind":"file"}]},{"name":"router","kind":"folder","children":[{"name":"linear-router","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"router.d.ts","kind":"file"}]},{"name":"pattern-router","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"router.d.ts","kind":"file"}]},{"name":"reg-exp-router","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"matcher.d.ts","kind":"file"},{"name":"node.d.ts","kind":"file"},{"name":"prepared-router.d.ts","kind":"file"},{"name":"router.d.ts","kind":"file"},{"name":"trie.d.ts","kind":"file"}]},{"name":"smart-router","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"router.d.ts","kind":"file"}]},{"name":"trie-router","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"node.d.ts","kind":"file"},{"name":"router.d.ts","kind":"file"}]},{"name":"utils.d.ts","kind":"file"}]},{"name":"utils","kind":"folder","children":[{"name":"jwt","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"jwa.d.ts","kind":"file"},{"name":"jws.d.ts","kind":"file"},{"name":"jwt.d.ts","kind":"file"},{"name":"types.d.ts","kind":"file"},{"name":"utf8.d.ts","kind":"file"}]},{"name":"accept.d.ts","kind":"file"},{"name":"basic-auth.d.ts","kind":"file"},{"name":"body.d.ts","kind":"file"},{"name":"buffer.d.ts","kind":"file"},{"name":"color.d.ts","kind":"file"},{"name":"compress.d.ts","kind":"file"},{"name":"concurrent.d.ts","kind":"file"},{"name":"constants.d.ts","kind":"file"},{"name":"cookie.d.ts","kind":"file"},{"name":"crypto.d.ts","kind":"file"},{"name":"encode.d.ts","kind":"file"},{"name":"filepath.d.ts","kind":"file"},{"name":"handler.d.ts","kind":"file"},{"name":"headers.d.ts","kind":"file"},{"name":"html.d.ts","kind":"file"},{"name":"http-status.d.ts","kind":"file"},{"name":"ipaddr.d.ts","kind":"file"},{"name":"mime.d.ts","kind":"file"},{"name":"mount.d.ts","kind":"file"},{"name":"stream.d.ts","kind":"file"},{"name":"types.d.ts","kind":"file"},{"name":"url.d.ts","kind":"file"}]},{"name":"validator","kind":"folder","children":[{"name":"index.d.ts","kind":"file"},{"name":"utils.d.ts","kind":"file"},{"name":"validator.d.ts","kind":"file"}]},{"name":"compose.d.ts","kind":"file"},{"name":"context.d.ts","kind":"file"},{"name":"hono-base.d.ts","kind":"file"},{"name":"hono.d.ts","kind":"file"},{"name":"http-exception.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"package.json","kind":"file"},{"name":"request.d.ts","kind":"file"},{"name":"router.d.ts","kind":"file"},{"name":"types.d.ts","kind":"file"}]},{"name":"utils","kind":"folder","children":[{"name":"jwt","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"jwa.js","kind":"file"},{"name":"jws.js","kind":"file"},{"name":"jwt.js","kind":"file"},{"name":"types.js","kind":"file"},{"name":"utf8.js","kind":"file"}]},{"name":"accept.js","kind":"file"},{"name":"basic-auth.js","kind":"file"},{"name":"body.js","kind":"file"},{"name":"buffer.js","kind":"file"},{"name":"color.js","kind":"file"},{"name":"compress.js","kind":"file"},{"name":"concurrent.js","kind":"file"},{"name":"constants.js","kind":"file"},{"name":"cookie.js","kind":"file"},{"name":"crypto.js","kind":"file"},{"name":"encode.js","kind":"file"},{"name":"filepath.js","kind":"file"},{"name":"handler.js","kind":"file"},{"name":"headers.js","kind":"file"},{"name":"html.js","kind":"file"},{"name":"http-status.js","kind":"file"},{"name":"ipaddr.js","kind":"file"},{"name":"mime.js","kind":"file"},{"name":"mount.js","kind":"file"},{"name":"stream.js","kind":"file"},{"name":"types.js","kind":"file"},{"name":"url.js","kind":"file"}]},{"name":"validator","kind":"folder","children":[{"name":"index.js","kind":"file"},{"name":"utils.js","kind":"file"},{"name":"validator.js","kind":"file"}]},{"name":"compose.js","kind":"file"},{"name":"context.js","kind":"file"},{"name":"hono-base.js","kind":"file"},{"name":"hono.js","kind":"file"},{"name":"http-exception.js","kind":"file"},{"name":"index.js","kind":"file"},{"name":"request.js","kind":"file"},{"name":"router.js","kind":"file"},{"name":"types.js","kind":"file"}]},{"name":"LICENSE","kind":"file"},{"name":"package.json","kind":"file"},{"name":"README.md","kind":"file"}]},{"name":"lru-cache","kind":"folder","children":[{"name":"dist","kind":"folder","children":[{"name":"commonjs","kind":"folder","children":[{"name":"browser","kind":"folder","children":[{"name":"diagnostics-channel-browser.d.ts.map","kind":"file"},{"name":"diagnostics-channel-browser.js.map","kind":"file"},{"name":"diagnostics-channel.d.ts","kind":"file"},{"name":"diagnostics-channel.js","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"index.d.ts.map","kind":"file"},{"name":"index.js","kind":"file"},{"name":"index.js.map","kind":"file"},{"name":"index.min.js","kind":"file"},{"name":"index.min.js.map","kind":"file"},{"name":"perf.d.ts","kind":"file"},{"name":"perf.d.ts.map","kind":"file"},{"name":"perf.js","kind":"file"},{"name":"perf.js.map","kind":"file"}]},{"name":"node","kind":"folder","children":[{"name":"diagnostics-channel-node.d.ts.map","kind":"file"},{"name":"diagnostics-channel-node.js.map","kind":"file"},{"name":"diagnostics-channel.d.ts","kind":"file"},{"name":"diagnostics-channel.js","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"index.d.ts.map","kind":"file"},{"name":"index.js","kind":"file"},{"name":"index.js.map","kind":"file"},{"name":"index.min.js","kind":"file"},{"name":"index.min.js.map","kind":"file"},{"name":"perf.d.ts","kind":"file"},{"name":"perf.d.ts.map","kind":"file"},{"name":"perf.js","kind":"file"},{"name":"perf.js.map","kind":"file"}]},{"name":"react-native","kind":"folder","children":[{"name":"diagnostics-channel-react-native.d.ts.map","kind":"file"},{"name":"diagnostics-channel-react-native.js.map","kind":"file"},{"name":"diagnostics-channel.d.ts","kind":"file"},{"name":"diagnostics-channel.js","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"index.d.ts.map","kind":"file"},{"name":"index.js","kind":"file"},{"name":"index.js.map","kind":"file"},{"name":"perf.d.ts","kind":"file"},{"name":"perf.d.ts.map","kind":"file"},{"name":"perf.js","kind":"file"},{"name":"perf.js.map","kind":"file"}]},{"name":"diagnostics-channel-cjs.cjs.map","kind":"file"},{"name":"diagnostics-channel-cjs.d.cts.map","kind":"file"},{"name":"diagnostics-channel.d.ts","kind":"file"},{"name":"diagnostics-channel.js","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"index.d.ts.map","kind":"file"},{"name":"index.js","kind":"file"},{"name":"index.js.map","kind":"file"},{"name":"index.min.js","kind":"file"},{"name":"index.min.js.map","kind":"file"},{"name":"package.json","kind":"file"},{"name":"perf.d.ts","kind":"file"},{"name":"perf.d.ts.map","kind":"file"},{"name":"perf.js","kind":"file"},{"name":"perf.js.map","kind":"file"}]},{"name":"esm","kind":"folder","children":[{"name":"browser","kind":"folder","children":[{"name":"diagnostics-channel-browser.d.ts.map","kind":"file"},{"name":"diagnostics-channel-browser.js.map","kind":"file"},{"name":"diagnostics-channel.d.ts","kind":"file"},{"name":"diagnostics-channel.js","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"index.d.ts.map","kind":"file"},{"name":"index.js","kind":"file"},{"name":"index.js.map","kind":"file"},{"name":"index.min.js","kind":"file"},{"name":"index.min.js.map","kind":"file"},{"name":"perf.d.ts","kind":"file"},{"name":"perf.d.ts.map","kind":"file"},{"name":"perf.js","kind":"file"},{"name":"perf.js.map","kind":"file"}]},{"name":"node","kind":"folder","children":[{"name":"diagnostics-channel-node.d.ts.map","kind":"file"},{"name":"diagnostics-channel-node.js.map","kind":"file"},{"name":"diagnostics-channel.d.ts","kind":"file"},{"name":"diagnostics-channel.js","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"index.d.ts.map","kind":"file"},{"name":"index.js","kind":"file"},{"name":"index.js.map","kind":"file"},{"name":"index.min.js","kind":"file"},{"name":"index.min.js.map","kind":"file"},{"name":"perf.d.ts","kind":"file"},{"name":"perf.d.ts.map","kind":"file"},{"name":"perf.js","kind":"file"},{"name":"perf.js.map","kind":"file"}]},{"name":"react-native","kind":"folder","children":[{"name":"diagnostics-channel-react-native.d.ts.map","kind":"file"},{"name":"diagnostics-channel-react-native.js.map","kind":"file"},{"name":"diagnostics-channel.d.ts","kind":"file"},{"name":"diagnostics-channel.js","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"index.d.ts.map","kind":"file"},{"name":"index.js","kind":"file"},{"name":"index.js.map","kind":"file"},{"name":"perf.d.ts","kind":"file"},{"name":"perf.d.ts.map","kind":"file"},{"name":"perf.js","kind":"file"},{"name":"perf.js.map","kind":"file"}]},{"name":"diagnostics-channel-esm.d.mts.map","kind":"file"},{"name":"diagnostics-channel-esm.mjs.map","kind":"file"},{"name":"diagnostics-channel.d.ts","kind":"file"},{"name":"diagnostics-channel.js","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"index.d.ts.map","kind":"file"},{"name":"index.js","kind":"file"},{"name":"index.js.map","kind":"file"},{"name":"index.min.js","kind":"file"},{"name":"index.min.js.map","kind":"file"},{"name":"package.json","kind":"file"},{"name":"perf.d.ts","kind":"file"},{"name":"perf.d.ts.map","kind":"file"},{"name":"perf.js","kind":"file"},{"name":"perf.js.map","kind":"file"}]}]},{"name":"LICENSE.md","kind":"file"},{"name":"package.json","kind":"file"},{"name":"README.md","kind":"file"}]},{"name":"typescript","kind":"folder","children":[{"name":"bin","kind":"folder","children":[{"name":"tsc","kind":"file"},{"name":"tsserver","kind":"file"}]},{"name":"lib","kind":"folder","children":[{"name":"cs","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"de","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"es","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"fr","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"it","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"ja","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"ko","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"pl","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"pt-br","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"ru","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"tr","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"zh-cn","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"zh-tw","kind":"folder","children":[{"name":"diagnosticMessages.generated.json","kind":"file"}]},{"name":"_tsc.js","kind":"file"},{"name":"_tsserver.js","kind":"file"},{"name":"_typingsInstaller.js","kind":"file"},{"name":"lib.d.ts","kind":"file"},{"name":"lib.decorators.d.ts","kind":"file"},{"name":"lib.decorators.legacy.d.ts","kind":"file"},{"name":"lib.dom.asynciterable.d.ts","kind":"file"},{"name":"lib.dom.d.ts","kind":"file"},{"name":"lib.dom.iterable.d.ts","kind":"file"},{"name":"lib.es5.d.ts","kind":"file"},{"name":"lib.es6.d.ts","kind":"file"},{"name":"lib.es2015.collection.d.ts","kind":"file"},{"name":"lib.es2015.core.d.ts","kind":"file"},{"name":"lib.es2015.d.ts","kind":"file"},{"name":"lib.es2015.generator.d.ts","kind":"file"},{"name":"lib.es2015.iterable.d.ts","kind":"file"},{"name":"lib.es2015.promise.d.ts","kind":"file"},{"name":"lib.es2015.proxy.d.ts","kind":"file"},{"name":"lib.es2015.reflect.d.ts","kind":"file"},{"name":"lib.es2015.symbol.d.ts","kind":"file"},{"name":"lib.es2015.symbol.wellknown.d.ts","kind":"file"},{"name":"lib.es2016.array.include.d.ts","kind":"file"},{"name":"lib.es2016.d.ts","kind":"file"},{"name":"lib.es2016.full.d.ts","kind":"file"},{"name":"lib.es2016.intl.d.ts","kind":"file"},{"name":"lib.es2017.arraybuffer.d.ts","kind":"file"},{"name":"lib.es2017.d.ts","kind":"file"},{"name":"lib.es2017.date.d.ts","kind":"file"},{"name":"lib.es2017.full.d.ts","kind":"file"},{"name":"lib.es2017.intl.d.ts","kind":"file"},{"name":"lib.es2017.object.d.ts","kind":"file"},{"name":"lib.es2017.sharedmemory.d.ts","kind":"file"},{"name":"lib.es2017.string.d.ts","kind":"file"},{"name":"lib.es2017.typedarrays.d.ts","kind":"file"},{"name":"lib.es2018.asyncgenerator.d.ts","kind":"file"},{"name":"lib.es2018.asynciterable.d.ts","kind":"file"},{"name":"lib.es2018.d.ts","kind":"file"},{"name":"lib.es2018.full.d.ts","kind":"file"},{"name":"lib.es2018.intl.d.ts","kind":"file"},{"name":"lib.es2018.promise.d.ts","kind":"file"},{"name":"lib.es2018.regexp.d.ts","kind":"file"},{"name":"lib.es2019.array.d.ts","kind":"file"},{"name":"lib.es2019.d.ts","kind":"file"},{"name":"lib.es2019.full.d.ts","kind":"file"},{"name":"lib.es2019.intl.d.ts","kind":"file"},{"name":"lib.es2019.object.d.ts","kind":"file"},{"name":"lib.es2019.string.d.ts","kind":"file"},{"name":"lib.es2019.symbol.d.ts","kind":"file"},{"name":"lib.es2020.bigint.d.ts","kind":"file"},{"name":"lib.es2020.d.ts","kind":"file"},{"name":"lib.es2020.date.d.ts","kind":"file"},{"name":"lib.es2020.full.d.ts","kind":"file"},{"name":"lib.es2020.intl.d.ts","kind":"file"},{"name":"lib.es2020.number.d.ts","kind":"file"},{"name":"lib.es2020.promise.d.ts","kind":"file"},{"name":"lib.es2020.sharedmemory.d.ts","kind":"file"},{"name":"lib.es2020.string.d.ts","kind":"file"},{"name":"lib.es2020.symbol.wellknown.d.ts","kind":"file"},{"name":"lib.es2021.d.ts","kind":"file"},{"name":"lib.es2021.full.d.ts","kind":"file"},{"name":"lib.es2021.intl.d.ts","kind":"file"},{"name":"lib.es2021.promise.d.ts","kind":"file"},{"name":"lib.es2021.string.d.ts","kind":"file"},{"name":"lib.es2021.weakref.d.ts","kind":"file"},{"name":"lib.es2022.array.d.ts","kind":"file"},{"name":"lib.es2022.d.ts","kind":"file"},{"name":"lib.es2022.error.d.ts","kind":"file"},{"name":"lib.es2022.full.d.ts","kind":"file"},{"name":"lib.es2022.intl.d.ts","kind":"file"},{"name":"lib.es2022.object.d.ts","kind":"file"},{"name":"lib.es2022.regexp.d.ts","kind":"file"},{"name":"lib.es2022.string.d.ts","kind":"file"},{"name":"lib.es2023.array.d.ts","kind":"file"},{"name":"lib.es2023.collection.d.ts","kind":"file"},{"name":"lib.es2023.d.ts","kind":"file"},{"name":"lib.es2023.full.d.ts","kind":"file"},{"name":"lib.es2023.intl.d.ts","kind":"file"},{"name":"lib.es2024.arraybuffer.d.ts","kind":"file"},{"name":"lib.es2024.collection.d.ts","kind":"file"},{"name":"lib.es2024.d.ts","kind":"file"},{"name":"lib.es2024.full.d.ts","kind":"file"},{"name":"lib.es2024.object.d.ts","kind":"file"},{"name":"lib.es2024.promise.d.ts","kind":"file"},{"name":"lib.es2024.regexp.d.ts","kind":"file"},{"name":"lib.es2024.sharedmemory.d.ts","kind":"file"},{"name":"lib.es2024.string.d.ts","kind":"file"},{"name":"lib.esnext.array.d.ts","kind":"file"},{"name":"lib.esnext.collection.d.ts","kind":"file"},{"name":"lib.esnext.d.ts","kind":"file"},{"name":"lib.esnext.decorators.d.ts","kind":"file"},{"name":"lib.esnext.disposable.d.ts","kind":"file"},{"name":"lib.esnext.error.d.ts","kind":"file"},{"name":"lib.esnext.float16.d.ts","kind":"file"},{"name":"lib.esnext.full.d.ts","kind":"file"},{"name":"lib.esnext.intl.d.ts","kind":"file"},{"name":"lib.esnext.iterator.d.ts","kind":"file"},{"name":"lib.esnext.promise.d.ts","kind":"file"},{"name":"lib.esnext.sharedmemory.d.ts","kind":"file"},{"name":"lib.scripthost.d.ts","kind":"file"},{"name":"lib.webworker.asynciterable.d.ts","kind":"file"},{"name":"lib.webworker.d.ts","kind":"file"},{"name":"lib.webworker.importscripts.d.ts","kind":"file"},{"name":"lib.webworker.iterable.d.ts","kind":"file"},{"name":"tsc.js","kind":"file"},{"name":"tsserver.js","kind":"file"},{"name":"tsserverlibrary.d.ts","kind":"file"},{"name":"tsserverlibrary.js","kind":"file"},{"name":"typescript.d.ts","kind":"file"},{"name":"typescript.js","kind":"file"},{"name":"typesMap.json","kind":"file"},{"name":"typingsInstaller.js","kind":"file"},{"name":"watchGuard.js","kind":"file"}]},{"name":"LICENSE.txt","kind":"file"},{"name":"package.json","kind":"file"},{"name":"README.md","kind":"file"},{"name":"SECURITY.md","kind":"file"},{"name":"ThirdPartyNoticeText.txt","kind":"file"}]},{"name":"undici-types","kind":"folder","children":[{"name":"agent.d.ts","kind":"file"},{"name":"api.d.ts","kind":"file"},{"name":"balanced-pool.d.ts","kind":"file"},{"name":"cache-interceptor.d.ts","kind":"file"},{"name":"cache.d.ts","kind":"file"},{"name":"client-stats.d.ts","kind":"file"},{"name":"client.d.ts","kind":"file"},{"name":"connector.d.ts","kind":"file"},{"name":"content-type.d.ts","kind":"file"},{"name":"cookies.d.ts","kind":"file"},{"name":"diagnostics-channel.d.ts","kind":"file"},{"name":"dispatcher.d.ts","kind":"file"},{"name":"dispatcher1-wrapper.d.ts","kind":"file"},{"name":"env-http-proxy-agent.d.ts","kind":"file"},{"name":"errors.d.ts","kind":"file"},{"name":"eventsource.d.ts","kind":"file"},{"name":"fetch.d.ts","kind":"file"},{"name":"formdata.d.ts","kind":"file"},{"name":"global-dispatcher.d.ts","kind":"file"},{"name":"global-origin.d.ts","kind":"file"},{"name":"h2c-client.d.ts","kind":"file"},{"name":"handlers.d.ts","kind":"file"},{"name":"header.d.ts","kind":"file"},{"name":"index.d.ts","kind":"file"},{"name":"interceptors.d.ts","kind":"file"},{"name":"LICENSE","kind":"file"},{"name":"mock-agent.d.ts","kind":"file"},{"name":"mock-call-history.d.ts","kind":"file"},{"name":"mock-client.d.ts","kind":"file"},{"name":"mock-errors.d.ts","kind":"file"},{"name":"mock-interceptor.d.ts","kind":"file"},{"name":"mock-pool.d.ts","kind":"file"},{"name":"package.json","kind":"file"},{"name":"patch.d.ts","kind":"file"},{"name":"pool-stats.d.ts","kind":"file"},{"name":"pool.d.ts","kind":"file"},{"name":"proxy-agent.d.ts","kind":"file"},{"name":"readable.d.ts","kind":"file"},{"name":"README.md","kind":"file"},{"name":"retry-agent.d.ts","kind":"file"},{"name":"retry-handler.d.ts","kind":"file"},{"name":"round-robin-pool.d.ts","kind":"file"},{"name":"snapshot-agent.d.ts","kind":"file"},{"name":"socks5-proxy-agent.d.ts","kind":"file"},{"name":"util.d.ts","kind":"file"},{"name":"utility.d.ts","kind":"file"},{"name":"webidl.d.ts","kind":"file"},{"name":"websocket.d.ts","kind":"file"}]},{"name":".package-lock.json","kind":"file"}]},{"name":"public","kind":"folder","children":[{"name":"fonts","kind":"folder","children":[{"name":"amiri-quran-arabic.woff2","kind":"file"},{"name":"manrope-latin-ext.woff2","kind":"file"},{"name":"manrope-latin.woff2","kind":"file"}]},{"name":"app.js","kind":"file"},{"name":"favicon.svg","kind":"file"},{"name":"style.css","kind":"file"}]},{"name":"scripts","kind":"folder","children":[{"name":"build-db.mjs","kind":"file"},{"name":"build-quran.mjs","kind":"file"},{"name":"build.mjs","kind":"file"},{"name":"check-uniqueness.mjs","kind":"file"},{"name":"dev.mjs","kind":"file"},{"name":"verify-engine.ts","kind":"file"}]},{"name":"src","kind":"folder","children":[{"name":"lib","kind":"folder","children":[{"name":"aladhan.ts","kind":"file"},{"name":"articles.ts","kind":"file"},{"name":"assets.ts","kind":"file"},{"name":"cityfacts.ts","kind":"file"},{"name":"config.ts","kind":"file"},{"name":"content.ts","kind":"file"},{"name":"date.ts","kind":"file"},{"name":"duas.ts","kind":"file"},{"name":"engine.ts","kind":"file"},{"name":"event-content.ts","kind":"file"},{"name":"geo.ts","kind":"file"},{"name":"islamic.ts","kind":"file"},{"name":"quran-search.ts","kind":"file"},{"name":"ramadan.ts","kind":"file"},{"name":"references.ts","kind":"file"},{"name":"refresh.ts","kind":"file"},{"name":"repo.ts","kind":"file"},{"name":"surah-content.ts","kind":"file"}]},{"name":"app.tsx","kind":"file"},{"name":"db.ts","kind":"file"},{"name":"pages.tsx","kind":"file"},{"name":"refpages.tsx","kind":"file"},{"name":"refresh-cli.ts","kind":"file"},{"name":"server.tsx","kind":"file"},{"name":"views.tsx","kind":"file"}]},{"name":".env.example","kind":"file"},{"name":".gitattributes","kind":"file"},{"name":".gitignore","kind":"file"},{"name":"DESIGN.md","kind":"file"},{"name":"githubdetails.txt","kind":"file"},{"name":"package-lock.json","kind":"file"},{"name":"package.json","kind":"file"},{"name":"PRODUCT.md","kind":"file"},{"name":"README.md","kind":"file"},{"name":"tsconfig.json","kind":"file"}]}}</script>
+  <script>
+    'use strict';
+
+    const descriptions = {
+      '': 'Workspace root for Alif Meem. Browse application code, datasets, design references and local tooling.',
+      'src': 'TypeScript application, server entry, page templates and shared libraries.',
+      'src/lib': 'Prayer times, calendar logic, storage access, Quran search and content helpers.',
+      'src/server.tsx': 'Node server entry. Mounts Hono, serves cached assets, and schedules page warm-up at startup and after PKT midnight.',
+      'src/app.tsx': 'Hono routes, LRU response cache, city and village resolution, JSON API, sitemap, robots rules and site pages.',
+      'src/views.tsx': 'Shared page shell, navigation, SEO helpers, homepage, province and city templates, and the 404 page.',
+      'src/pages.tsx': 'Templates for Islamic events and dates, Ramadan, Quran, duas, the namaz guide and site prose.',
+      'src/refpages.tsx': 'Hadith and ayat hubs and detail pages, Quran search results, and citations back to related pages.',
+      'src/db.ts': 'Opens the application SQLite database and configures WAL mode and connection settings.',
+      'src/refresh-cli.ts': 'Command-line entry for refreshing the city prayer calendars.',
+      'src/lib/aladhan.ts': 'Fetches monthly AlAdhan calendars and converts their entries for the timing engine.',
+      'src/lib/articles.ts': 'Loads optional Markdown articles for city and province pages and renders them as HTML.',
+      'src/lib/assets.ts': 'Builds versioned stylesheet and script URLs from the public files.',
+      'src/lib/cityfacts.ts': 'Builds monthly summaries, nearby-city comparisons, Ramadan previews and rakat tables.',
+      'src/lib/config.ts': 'Holds timing conventions and applies environment overrides.',
+      'src/lib/content.ts': 'Generates location-specific paragraphs and FAQs using city facts.',
+      'src/lib/date.ts': 'Pakistan date and time utilities, formatting, midnight calculations and base Hijri conversion.',
+      'src/lib/duas.ts': 'Dua groups, Arabic or Quran references, transliteration, meanings and FAQs.',
+      'src/lib/engine.ts': 'Karachi-method prayer calculations, Asr variants, Fiqh Jafria fasting times and derived windows.',
+      'src/lib/event-content.ts': 'Islamic event articles, FAQs and supporting religious references.',
+      'src/lib/geo.ts': 'Distance, bearing and Qibla calculations.',
+      'src/lib/islamic.ts': 'Hijri calendars, Gregorian conversion and Islamic event scheduling with Pakistan adjustments.',
+      'src/lib/quran-search.ts': 'Surah and verse lookup plus English and normalized Arabic text search.',
+      'src/lib/ramadan.ts': 'Resolves current or upcoming Ramadan dates using announcements, expected Pakistan dates and the calendar.',
+      'src/lib/references.ts': 'Hadith and ayat catalogs, citation recognition and canonical internal links.',
+      'src/lib/refresh.ts': 'Fills missing AlAdhan city calendars, including the next month when configured.',
+      'src/lib/repo.ts': 'SQLite queries for places, Quran text and calendars, plus the AlAdhan and local calculation selection.',
+      'src/lib/surah-content.ts': 'Parses optional Markdown commentary for individual surahs.',
+      'data': 'Geography, Quran and hadith inputs alongside the built SQLite database.',
+      'data/raw': 'Raw geographic source downloads used to build the database.',
+      'data/raw/PK.zip': 'GeoNames Pakistan archive. The database builder reads the populated-place records from PK.txt.',
+      'data/wikidata-sitelinks.json': 'Wikidata sitelink counts used to select notable towns.',
+      'data/quran.json': 'Tanzil Uthmani Arabic Quran text, Pickthall English and surah metadata.',
+      'data/hadith.json': 'Arabic source text for the curated hadith references.',
+      'data/namaz.db': 'Local generated SQLite database with place, Quran and AlAdhan calendar tables.',
+      'data/namaz.db-shm': 'SQLite shared-memory companion file for WAL mode.',
+      'data/namaz.db-wal': 'SQLite write-ahead log companion file.',
+      'db': 'Schema defining the database tables and indexes.',
+      'db/schema.sql': 'Creates place records and indexes, cached AlAdhan months, surahs and ayahs.',
+      'public': 'Browser assets exposed by the application server.',
+      'public/app.js': 'Browser behavior for location lookup, search, countdowns, calendars and timetable displays.',
+      'public/style.css': 'Site design tokens, responsive layouts, components and print styles.',
+      'public/favicon.svg': 'Alif Meem browser tab icon.',
+      'public/fonts': 'Local Manrope and Amiri Quran font files.',
+      'public/fonts/manrope-latin.woff2': 'Manrope font for Latin text across the application.',
+      'public/fonts/manrope-latin-ext.woff2': 'Additional Manrope glyphs for extended Latin text.',
+      'public/fonts/amiri-quran-arabic.woff2': 'Amiri Quran font for Arabic Quran rendering.',
+      'scripts': 'Development, bundling, database generation and maintenance scripts.',
+      'scripts/build-db.mjs': 'Imports GeoNames and Wikidata data, selects public cities, assigns slugs and finds nearby cities.',
+      'scripts/build-quran.mjs': 'Loads Quran JSON into the surah and ayah tables.',
+      'scripts/build.mjs': 'Bundles the Hono web server and refresh command with esbuild.',
+      'scripts/dev.mjs': 'Watches source files and restarts the bundled local server after a successful rebuild.',
+      'scripts/check-uniqueness.mjs': 'Samples rendered city pages for repetitive paragraphs.',
+      'scripts/verify-engine.ts': 'Compares the local timing engine with AlAdhan on sample dates and places.',
+      'dist': 'Generated server and prayer-calendar refresh bundles and source maps.',
+      'dist/server.mjs': 'Generated runtime entry used by the start command.',
+      'dist/refresh.mjs': 'Generated runtime entry used by the refresh command.',
+      'dist/server.mjs.map': 'Source map connecting the generated web server to its TypeScript and JSX sources.',
+      'dist/refresh.mjs.map': 'Source map connecting the generated refresh command to its TypeScript sources.',
+      'docs': 'SEO research, the content plan and this workspace map.',
+      'docs/seo-competitor-research.md': 'Dated competitor research across prayer times, surahs, duas and Ramadan pages.',
+      'docs/seo-content-plan.md': 'Content structure, technical SEO and phased writing priorities.',
+      'docs/directory-map.html': 'This interactive workspace snapshot and project guide.',
+      '.claude': 'Local tooling configuration.',
+      '.claude/launch.json': 'Development server launch profile used by the local tooling.',
+      '.git': 'Local Git repository metadata, including objects, refs and history.',
+      '.git/objects': 'Git object database, including objects and packed history.',
+      '.git/refs': 'Local and remote reference names.',
+      '.git/logs': 'Git reflogs for recent changes to refs.',
+      '.git/hooks': 'Git hooks and hook samples.',
+      '.impeccable': 'Design notes, mocks, review captures and motion reports.',
+      '.impeccable/design.json': 'Structured representation of the project design instructions.',
+      '.impeccable/hook.cache.json': 'Local design tooling cache.',
+      '.impeccable/mocks': 'Local design mockups and decisions.',
+      '.impeccable/questions': 'Saved design prompts and discussion material.',
+      '.impeccable/review': 'Screenshots and motion captures across routes and viewport sizes.',
+      '.impeccable/surfaces': 'Notes about the application UI surfaces.',
+      'node_modules': 'Installed npm dependencies, executables, type definitions and package metadata.',
+      'README.md': 'Project overview, route reference, local setup, configuration and deployment.',
+      'PRODUCT.md': 'Audience, product purpose, feature scope, brand and accessibility principles.',
+      'DESIGN.md': 'Visual system, typography, color, layout, components and interface behavior.',
+      'package.json': 'Node project manifest, dependency versions and npm commands.',
+      'package-lock.json': 'Reproducible npm dependency resolution and integrity metadata.',
+      'tsconfig.json': 'TypeScript configuration for the server and JSX code.',
+      '.env.example': 'Example runtime settings for ports, domains, prayer timing and calendar overrides.',
+      '.gitignore': 'Paths excluded from Git, including generated files and private configuration.',
+      '.gitattributes': 'Git file attribute and line-ending rules.',
+      'githubdetails.txt': 'Git-ignored local file. The map records its path only.'
+    };
+
+    const routeGroups = [
+      ['Prayer times and place discovery', ['/', '/:province', '/:province/:city', '/search'], 'Today’s prayer times, city lists and place discovery. A village result opens a city route with a near query.', ['src/app.tsx', 'src/views.tsx']],
+      ['Islamic events and dates', ['/islamic-events', '/islamic-events/:slug', '/islamic-date'], 'Upcoming observances, event detail pages, a Hijri calendar and a Gregorian–Hijri converter.', ['src/pages.tsx', 'src/lib/event-content.ts', 'src/lib/islamic.ts']],
+      ['Ramadan', ['/ramadan', '/ramadan/:province/:city'], 'Ramadan countdowns and printable city fasting calendars with Sehri, Iftar and fast duration.', ['src/pages.tsx', 'src/lib/ramadan.ts']],
+      ['Quran and duas', ['/surah', '/surah/:slug', '/duas', '/duas/:slug'], 'All 114 surahs with Arabic and English, plus categorized duas with individual detail pages.', ['src/pages.tsx', 'src/lib/duas.ts', 'data/quran.json']],
+      ['Hadith and ayat', ['/hadith', '/hadith/:id', '/ayat', '/ayat/:id'], 'Collected citations, related pages and Arabic, English or reference-based Quran search.', ['src/refpages.tsx', 'src/lib/references.ts', 'src/lib/quran-search.ts']],
+      ['Guidance and site information', ['/namaz-guide', '/about', '/privacy-policy', '/terms'], 'Prayer windows, rakats and nafl guidance, along with the site’s purpose and policies.', ['src/app.tsx', 'src/pages.tsx']],
+      ['JSON API', ['/api/cities', '/api/search', '/api/nearest', '/api/times', '/api/month', '/api/status', '/api/quran-search'], 'City A–Z lists, place lookups, timing data, refresh status and Quran search responses.', ['src/app.tsx', 'src/lib/repo.ts']],
+      ['Crawling and static assets', ['/sitemap.xml', '/robots.txt', '/style.css', '/app.js', '/fonts/*', '/favicon.svg'], 'Sitemap and crawler rules, plus static files served by the Node entry point.', ['src/app.tsx', 'src/server.tsx', 'public']]
+    ];
+
+    const $ = (id) => document.getElementById(id);
+    const rootUrl = new URL('../', document.baseURI);
+    const rootPath = windowsPath(rootUrl).toLocaleLowerCase();
+    const inventory = JSON.parse($('inventory').textContent);
+    const entries = new Map();
+    const allNodes = [];
+    const treeNodes = new Map();
+    const number = new Intl.NumberFormat('en');
+    const overviewOrder = ['src', 'data', 'db', 'public', 'scripts', 'docs', '.impeccable', '.claude', 'dist', 'node_modules', '.git'];
+    let selected = inventory.root;
+
+    function make(tag, className, label) {
+      const item = document.createElement(tag);
+      if (className) item.className = className;
+      if (label !== undefined) item.textContent = label;
+      return item;
+    }
+
+    function index(node, parent = null) {
+      node.path = parent ? [parent.path, node.name].filter(Boolean).join('/') : '';
+      node.parent = parent;
+      node.folderCount = 0;
+      node.fileCount = 0;
+      entries.set(node.path, node);
+      if (parent) allNodes.push(node);
+      if (node.children) {
+        for (const child of node.children) {
+          index(child, node);
+          node.folderCount += child.folderCount + Number(isFolder(child));
+          node.fileCount += child.fileCount + Number(!isFolder(child));
+        }
+      }
+    }
+
+    function isFolder(node) {
+      return node.kind === 'folder' || node.kind === 'folder-link';
+    }
+
+    function description(node) {
+      if (Object.hasOwn(descriptions, node.path)) return descriptions[node.path];
+      if (node.kind.endsWith('-link')) return 'Linked filesystem entry.';
+      if (node.path.startsWith('.impeccable/review/')) {
+        if (isFolder(node)) return 'Design review captures for this page, viewport or motion state.';
+        if (node.name.endsWith('.png')) return 'Saved visual review image.';
+        if (node.name === 'report.json') return 'Recorded motion review measurements.';
+        if (node.name === 'index.html') return 'Motion review artifact index.';
+      }
+      if (node.path.startsWith('.git/')) return 'Git metadata.';
+      if (node.path.startsWith('node_modules/')) return 'Installed dependency material.';
+      return isFolder(node) ? 'Workspace folder.' : 'Workspace file.';
+    }
+
+    function countLabel(node) {
+      const count = (n, noun) => `${number.format(n)} ${noun}${n === 1 ? '' : 's'}`;
+      return `${count(node.folderCount, 'folder')} · ${count(node.fileCount, 'file')}`;
+    }
+
+    function pathHash(path) {
+      return path ? `#path=${encodeURIComponent(path)}` : '#directory';
+    }
+
+    function pathLink(path, label, className) {
+      const link = make('a', className, label);
+      link.href = pathHash(path);
+      link.dataset.path = path;
+      return link;
+    }
+
+    function fileUrl(node) {
+      const path = node.path.split('/').map(encodeURIComponent).join('/');
+      return new URL(path + (path && isFolder(node) ? '/' : ''), rootUrl);
+    }
+
+    function windowsPath(url) {
+      const path = decodeURIComponent(url.pathname);
+      if (url.hostname) return `\\\\${url.hostname}${path.replaceAll('/', '\\')}`;
+      return path.replace(/^\/(?=[a-z]:)/i, '').replaceAll('/', '\\');
+    }
+
+    function labelFor(node) {
+      return node.parent ? node.name : 'Alif Meem';
+    }
+
+    function renderTreeNode(node) {
+      const li = make('li');
+      const row = make('div', 'tree-row');
+      const link = pathLink(node.path, labelFor(node));
+      const children = make('ul');
+      const state = { link, children, populated: false, toggle: null };
+      if (node.children?.length) {
+        state.toggle = make('button', 'toggle');
+        state.toggle.type = 'button';
+        const label = labelFor(node);
+        state.toggle.setAttribute('aria-label', `Expand ${label}`);
+        state.toggle.setAttribute('aria-expanded', 'false');
+        state.toggle.textContent = '▸';
+        state.toggle.addEventListener('click', () => setExpanded(node, children.hidden));
+        row.append(state.toggle);
+        children.hidden = true;
+      } else {
+        row.append(make('span', 'tree-spacer'));
+      }
+      row.append(link);
+      li.append(row);
+      if (state.toggle) li.append(children);
+      treeNodes.set(node.path, state);
+      return li;
+    }
+
+    function setExpanded(node, expand) {
+      const state = treeNodes.get(node.path);
+      if (!state?.toggle) return;
+      if (expand && !state.populated) {
+        state.children.append(...node.children.map(renderTreeNode));
+        state.populated = true;
+      }
+      state.children.hidden = !expand;
+      state.toggle.textContent = expand ? '▾' : '▸';
+      state.toggle.setAttribute('aria-expanded', String(expand));
+      state.toggle.setAttribute('aria-label', `${expand ? 'Collapse' : 'Expand'} ${labelFor(node)}`);
+    }
+
+    function ancestors(node) {
+      const path = [];
+      for (let item = node; item; item = item.parent) path.unshift(item);
+      return path;
+    }
+
+    function renderBreadcrumbs(node) {
+      $('breadcrumbs').replaceChildren(...ancestors(node).map((item) => {
+        const li = make('li');
+        if (item === node) {
+          li.setAttribute('aria-current', 'page');
+          li.textContent = labelFor(item);
+        } else {
+          li.append(pathLink(item.path, labelFor(item)));
+        }
+        return li;
+      }));
+    }
+
+    function tileArea(node) {
+      const top = node.path.split('/')[0];
+      if (['data', 'db'].includes(top)) return 'data';
+      if (top === 'docs') return 'docs';
+      if (['scripts', '.claude', '.impeccable'].includes(top)) return 'tooling';
+      if (['node_modules', 'dist', '.git'].includes(top)) return 'generated';
+      return 'application';
+    }
+
+    function folderTile(node) {
+      const tile = pathLink(node.path, undefined, 'tile');
+      tile.dataset.area = tileArea(node);
+      tile.append(make('strong', '', `${node.name}/`), make('small', '', description(node)), make('small', 'count', countLabel(node)));
+      return tile;
+    }
+
+    function fileRow(node, hint) {
+      const row = make('li');
+      const link = pathLink(node.path, undefined, 'file-link');
+      if (node === selected) link.setAttribute('aria-current', 'page');
+      link.append(make('span', 'file-name', node.name + (isFolder(node) ? '/' : '')), make('span', 'file-hint', hint));
+      row.append(link);
+      return row;
+    }
+
+    function renderEntries(node) {
+      const folder = isFolder(node) ? node : node.parent;
+      const holder = $('entries');
+      const children = folder.children ?? [];
+      const folders = children.filter(isFolder);
+      const files = children.filter((entry) => !isFolder(entry));
+      holder.replaceChildren();
+      if (!folder.parent) {
+        const order = (entry) => {
+          const position = overviewOrder.indexOf(entry.name);
+          return position === -1 ? overviewOrder.length : position;
+        };
+        folders.sort((a, b) => order(a) - order(b));
+      }
+      if (folders.length) {
+        const tiles = make('div', 'entries');
+        tiles.append(...folders.map(folderTile));
+        holder.append(make('h3', 'entry-heading', 'Folders'), tiles);
+      }
+      if (files.length) {
+        const list = make('ul', 'file-list');
+        list.append(...files.map((entry) => fileRow(entry, description(entry))));
+        holder.append(make('h3', 'entry-heading', 'Files'), list);
+      }
+      if (!children.length) holder.append(make('p', 'empty', folder.kind === 'folder-link' ? 'Open the linked folder to browse its target.' : 'This folder was empty in the snapshot.'));
+    }
+
+    function select(node) {
+      treeNodes.get(selected.path)?.link.removeAttribute('aria-current');
+      selected = node;
+      for (const item of ancestors(node)) setExpanded(item, true);
+      treeNodes.get(node.path)?.link.setAttribute('aria-current', 'page');
+      renderBreadcrumbs(node);
+      $('selection-title').textContent = labelFor(node);
+      $('selection-description').textContent = description(node);
+      $('local-path').value = windowsPath(fileUrl(node));
+      $('open-local').href = fileUrl(node).href;
+      $('open-local').textContent = isFolder(node) ? 'Open folder' : 'Open file';
+      $('copy-status').textContent = '';
+      renderEntries(node);
+    }
+
+    function renderSearch() {
+      const input = $('search').value.trim().toLocaleLowerCase();
+      $('clear-search').hidden = !input;
+      $('folder-panel').hidden = Boolean(input);
+      $('search-panel').hidden = !input;
+      if (!input) return;
+      const normalized = input.replaceAll('/', '\\');
+      const rootRequested = normalized === rootPath || `${normalized}\\` === rootPath;
+      const query = (normalized.startsWith(rootPath) ? normalized.slice(rootPath.length) : input).replaceAll('\\', '/');
+      const terms = query.split(/\s+/);
+      const matches = rootRequested ? [inventory.root] : allNodes.filter((entry) => {
+        const path = entry.path.toLocaleLowerCase() + (isFolder(entry) ? '/' : '');
+        return terms.every((term) => path.includes(term));
+      });
+      matches.sort((a, b) => {
+        const rank = (entry) => {
+          const name = entry.name.toLocaleLowerCase();
+          if (name === query) return 0;
+          if (name.startsWith(query)) return 1;
+          return 2;
+        };
+        return rank(a) - rank(b) || a.path.localeCompare(b.path, 'en', { numeric: true });
+      });
+      $('search-info').textContent = matches.length ? `${number.format(matches.length)} ${matches.length === 1 ? 'match' : 'matches'}` : 'No matching files or folders.';
+      $('search-results').replaceChildren(...matches.map((entry) => fileRow(entry, entry.path || windowsPath(rootUrl))));
+    }
+
+    function clearSearch() {
+      $('search').value = '';
+      renderSearch();
+    }
+
+    function restoreFromHash() {
+      if (location.hash.startsWith('#path=')) {
+        try {
+          const entry = entries.get(decodeURIComponent(location.hash.slice(6)));
+          if (entry) {
+            clearSearch();
+            select(entry);
+          }
+        } catch (error) {
+          if (!(error instanceof URIError)) throw error;
+        }
+      } else if (!location.hash || location.hash === '#directory') {
+        clearSearch();
+        select(inventory.root);
+      }
+    }
+
+    function renderRoutes() {
+      for (const [name, paths, purpose, sources] of routeGroups) {
+        const article = make('article');
+        const urls = make('div', 'routes');
+        const links = make('div', 'source-links');
+        urls.append(...paths.map((path) => make('code', '', path)));
+        links.append(...sources.map((path) => pathLink(path, path.split('/').at(-1))));
+        article.append(make('h3', '', name), urls, make('p', '', purpose), links);
+        $('routes').append(article);
+      }
+    }
+
+    index(inventory.root);
+    $('folder-total').textContent = number.format(inventory.root.folderCount);
+    $('file-total').textContent = number.format(inventory.root.fileCount);
+    $('snapshot-note').textContent = `Workspace snapshot · ${new Date(inventory.capturedAt).toLocaleString()} · Includes hidden folders, installed dependencies and generated files.`;
+    $('tree').append(renderTreeNode(inventory.root));
+    renderRoutes();
+    document.querySelectorAll('a[data-path]:not([href])').forEach((link) => {
+      link.href = pathHash(link.dataset.path);
+    });
+    select(inventory.root);
+    restoreFromHash();
+
+    document.addEventListener('click', (event) => {
+      const link = event.target.closest('a[data-path]');
+      if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const node = entries.get(link.dataset.path);
+      if (!node) return;
+      event.preventDefault();
+      const hash = pathHash(node.path);
+      if (hash !== location.hash) {
+        try {
+          history.pushState(null, '', hash);
+        } catch {
+          location.hash = hash;
+        }
+      }
+      clearSearch();
+      select(node);
+      if (link.closest('.tree') && !matchMedia('(max-width: 750px)').matches) return;
+      $('selection-title').focus({ preventScroll: true });
+      $('selection-title').scrollIntoView({ block: 'nearest' });
+    });
+
+    window.addEventListener('hashchange', restoreFromHash);
+    $('search').addEventListener('input', renderSearch);
+    $('search').addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && $('search').value) clearSearch();
+    });
+    $('clear-search').addEventListener('click', () => {
+      clearSearch();
+      $('search').focus();
+    });
+    $('local-path').addEventListener('focus', () => $('local-path').select());
+    $('copy-path').addEventListener('click', async () => {
+      const field = $('local-path');
+      try {
+        await navigator.clipboard.writeText(field.value);
+        $('copy-status').textContent = 'Path copied.';
+      } catch {
+        field.focus();
+        field.select();
+        const copied = document.execCommand('copy');
+        $('copy-status').textContent = copied ? 'Path copied.' : 'Press Ctrl+C to copy the selected path.';
+      }
+    });
+  </script>
+</body>
+</html>

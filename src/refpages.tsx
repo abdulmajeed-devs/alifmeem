@@ -2,8 +2,8 @@
 import type { Child } from 'hono/jsx';
 import { ARROW, ArchTop, Crumbs, crumbsLd, Faq, faqLd, Icon, Layout, Section } from './views.tsx';
 import {
-  AYAT_CATEGORIES, COLLECTIONS, HADITH_CATEGORIES, ayatLabel, hadithLabel, hadithSource,
-  type Ayat, type Hadith,
+  AYAT_CATEGORIES, COLLECTIONS, HADITH_CATEGORIES, ayatLabel, hadithLabel,
+  type Ayat, type Hadith, type HadithSource,
 } from './lib/references.ts';
 import type { QuranHit, QuranResults } from './lib/quran-search.ts';
 import type { Ayah, Surah } from './lib/repo.ts';
@@ -95,9 +95,9 @@ const gradeWord = (g: string) => g.split(/[ (,]/)[0];
 const gradeClass = (g: string) => (/^sahih|^hasan/i.test(g) ? 'accepted' : /maudu/i.test(g) ? 'fabricated' : 'weak');
 
 // ---------------- One hadith ----------------
-export function HadithPage(p: { site: string; h: Hadith; cited: CitedOn; more: Hadith[] }) {
+export function HadithPage(p: { site: string; h: Hadith; src: HadithSource | null; cited: CitedOn; more: Hadith[] }) {
   const h = p.h;
-  const src = hadithSource(h);
+  const src = p.src;
   const label = hadithLabel(h);
   const url = `${p.site}/hadith/${h.id}`;
   const cat = HADITH_CATEGORIES.find(([k]) => k === h.category)?.[1] ?? '';
@@ -105,7 +105,7 @@ export function HadithPage(p: { site: string; h: Hadith; cited: CitedOn; more: H
     <Layout title={`${label}: ${h.title} – Hadith in Arabic and English`}
       description={`${label}, narrated by ${h.narrator}: ${words(h.en.replace(/"/g, ''), 24)} Arabic text, English meaning and grade (${h.grade}).`}
       canonical={url} path="/hadith" ld={[crumbsLd([['Pakistan', `${p.site}/`], ['Hadith', `${p.site}/hadith`], [label, url]])]}>
-      <div class="container">
+      <div class="container reading-page">
         <Head crumbs={[['Home', '/'], ['Hadith', '/hadith'], [label, null]]} title={h.title}
           sub={<>{label} · narrated by {h.narrator}</>} />
         <article class="card arch ref-single">
@@ -222,7 +222,7 @@ export function AyatPage(p: { site: string; a: Ayat; surah: Surah; ayahs: Ayah[]
     <Layout title={`Quran ${label}: ${a.title} – Surah ${surah.name} in Arabic and English`}
       description={`Surah ${surah.name} ${label} in Arabic with English translation: ${words(a.about, 26)}`}
       canonical={url} path="/ayat" ld={[crumbsLd([['Pakistan', `${p.site}/`], ['Ayats', `${p.site}/ayat`], [`Quran ${label}`, url]])]}>
-      <div class="container">
+      <div class="container reading-page">
         <Head crumbs={[['Home', '/'], ['Ayats', '/ayat'], [`Quran ${label}`, null]]} title={a.title}
           sub={<>Surah {surah.name} ({surah.meaning}) · ayah{a.to > a.from ? 's' : ''} {label}</>} />
         <article class="card arch ref-single">

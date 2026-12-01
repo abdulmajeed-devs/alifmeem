@@ -1,11 +1,11 @@
-import type { Child } from 'hono/jsx';
+import { createContext, useContext, type Child } from 'hono/jsx';
 import { raw } from 'hono/html';
 import { fmtDate, type Facts } from './lib/content.ts';
 import { h12, hijri, ymdKey, type YMD } from './lib/date.ts';
 import type { Day, Window } from './lib/engine.ts';
 import { PROVINCE_NAMES, type Place } from './lib/repo.ts';
 import { RAKATS, type NearbyRow, type RamadanPreview, type YearOverview } from './lib/cityfacts.ts';
-import { asset } from './lib/assets.ts';
+import type { SiteContent } from './lib/site-content.ts';
 import { splitCitations } from './lib/references.ts';
 
 export const SITE_NAME = 'Alif Meem';
@@ -62,11 +62,18 @@ export const NAV: [string, string][] = [
 // Chrome prefetches same-site links as soon as the visitor hovers or presses, so pages open instantly.
 const SPECULATION = JSON.stringify({ prefetch: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: ['/api/*', '/search*', '/*\?*'] } }] }, eagerness: 'moderate' }] });
 
+export const LayoutRuntime = createContext<{
+  theme?: string;
+  staticMode?: string;
+  assets: SiteContent['assets'];
+}>({ assets: { 'style.css': 'dev', 'app.js': 'dev' } });
+
 export function Layout(p: LayoutProps) {
+  const { theme, staticMode, assets } = useContext(LayoutRuntime);
   return (
     <>
       {raw('<!doctype html>')}
-      <html lang="en" data-theme={process.env.FORCE_THEME || undefined} data-static={process.env.FORCE_STATIC ? "" : undefined}>
+      <html lang="en" data-theme={theme || undefined} data-static={staticMode ? "" : undefined}>
         <head>
           <meta charset="utf-8" />
           <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -82,13 +89,14 @@ export function Layout(p: LayoutProps) {
           <meta name="theme-color" content="#064e3b" />
           <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin="" />
           <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-          <link rel="stylesheet" href={asset('style.css')} />
-          <script src={asset('app.js')} defer></script>
+          <link rel="stylesheet" href={`/style.css?v=${assets['style.css']}`} />
+          <script src={`/app.js?v=${assets['app.js']}`} defer></script>
           <script type="speculationrules" dangerouslySetInnerHTML={{ __html: SPECULATION }} />
           {(p.ld ?? []).map(jsonLd)}
         </head>
         <body>
           <div class={p.hero ? 'masthead has-hero' : 'masthead'}>
+            {p.hero && <span class="masthead-light" aria-hidden="true"></span>}
             <header class="site-header">
               <div class="container header-row">
                 <a class="brand" href="/" aria-label={`${SITE_NAME} home`}><Mark /> {SITE_NAME}</a>
@@ -264,19 +272,24 @@ export function HomePage(p: {
       hero={
         <section class="hero" data-cursor-light>
           <div class="container hero-inner">
-            <h1 class="hero-title">Namaz Timings in Pakistan Today</h1>
-            <p class="hero-lead">Accurate prayer times for {p.cityCount} cities and every village, with Sehri, Iftar and the next 30 days.</p>
-            <p class="hero-date">
-              <time datetime={ymdKey(p.date)}>{fmtDate(p.date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</time>
-              <span class="sep" aria-hidden="true">·</span>
-              <span>{hijri(p.date, p.hijriOffset).text}</span>
-            </p>
-            <SearchBox />
-            <p class="hero-note">Pakistan time <strong data-pk-clock>&nbsp;</strong> · times refresh at 12:00 AM</p>
+            <div class="hero-search">
+              <h1 class="hero-title">Namaz Timings in Pakistan Today</h1>
+              <p class="hero-lead">Accurate prayer times for {p.cityCount} cities and every village, with Sehri, Iftar and the next 30 days.</p>
+              <SearchBox />
+            </div>
+            <div class="hero-calendar">
+              <ArchTop />
+              <p class="hero-date">
+                <time datetime={ymdKey(p.date)}>{fmtDate(p.date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</time>
+                <span class="sep" aria-hidden="true">·</span>
+                <span>{hijri(p.date, p.hijriOffset).text}</span>
+              </p>
+              <p class="hero-note">Pakistan time <strong data-pk-clock>&nbsp;</strong><span><span class="sep" aria-hidden="true"> · </span>times refresh at 12:00 AM</span></p>
+            </div>
           </div>
         </section>
       }>
-      <div class="container">
+      <div class="container home-sections">
         <Section title="Today in major cities" id="cities" lead="The next prayer is marked in each city. Open a city for Sunrise, Sehri, Iftar, nafl times and the 30-day timetable.">
           <CityCards items={p.majors} date={p.date} />
         </Section>
@@ -527,25 +540,6 @@ export function CityPage(p: {
             <p class="next-then" data-n-then>&nbsp;</p>
             <p class="sr-only" data-n-status aria-live="polite"></p>
           </section>
-          <section class="card">
-            <h2 class="card-title">Sehri &amp; Iftar</h2>
-            <table class="times compact"><tbody>
-              <tr><th scope="row">Sehri ends</th><td>{h12(day.sehriEnd)}</td></tr>
-              <tr><th scope="row">Iftar</th><td>{h12(day.iftar)}</td></tr>
-              <tr><th scope="row">Fast length</th><td>{durShort(day.iftar - day.sehriEnd)}</td></tr>
-              <tr class="sub"><th scope="row">Sehri ends (Jafria)</th><td>{h12(day.jafria.sehriEnd)}</td></tr>
-              <tr class="sub"><th scope="row">Iftar (Jafria)</th><td>{h12(day.jafria.iftar)}</td></tr>
-            </tbody></table>
-          </section>
-          </div>
-          <section class="card">
-            <h2 class="card-title">Nafl prayers</h2>
-            <table class="times compact"><tbody>
-              <tr><th scope="row">Tahajjud</th><td>{win(day.tahajjud)}</td></tr>
-              <tr><th scope="row">Ishraq</th><td>{win(day.ishraq)}</td></tr>
-              <tr><th scope="row">Chasht</th><td>{win(day.chasht)}</td></tr>
-            </tbody></table>
-          </section>
           <section class="card warn">
             <h2 class="card-title">Forbidden times</h2>
             <table class="times compact"><tbody>
@@ -554,6 +548,15 @@ export function CityPage(p: {
               <tr><th scope="row">Before sunset</th><td>{win(day.forbidden.sunset)}</td></tr>
             </tbody></table>
           </section>
+          <section class="card">
+            <h2 class="card-title">Nafl prayers</h2>
+            <table class="times compact"><tbody>
+              <tr><th scope="row">Tahajjud</th><td>{win(day.tahajjud)}</td></tr>
+              <tr><th scope="row">Ishraq</th><td>{win(day.ishraq)}</td></tr>
+              <tr><th scope="row">Chasht</th><td>{win(day.chasht)}</td></tr>
+            </tbody></table>
+          </section>
+          </div>
         </div>
 
         {p.ramadan && (
@@ -568,7 +571,7 @@ export function CityPage(p: {
 
         <Section title={`${target.name} prayer timetable – next 30 days`} id="timetable">
           <div class="table-scroll">
-            <table class="month">
+            <table class="month numeric-columns">
               <thead><tr><th>Date</th><th>Hijri</th><th>Fajr</th><th>Sunrise</th><th>Dhuhr</th><th>Asr</th><th>Asr (S)</th><th>Maghrib</th><th>Isha</th></tr></thead>
               <tbody>
                 {p.month.map(({ date, day: d }, i) => (
@@ -588,7 +591,7 @@ export function CityPage(p: {
         <Section title={`${target.name} prayer times month by month`} id="year"
           lead={`Over the next 12 months Fajr is earliest on ${fmtDate(p.year.earliestFajr.date)} (${h12(p.year.earliestFajr.min)}) and latest on ${fmtDate(p.year.latestFajr.date)} (${h12(p.year.latestFajr.min)}). The longest day has ${durShort(p.year.longestDay.min)} of daylight (${fmtDate(p.year.longestDay.date, { day: 'numeric', month: 'long' })}); the shortest has ${durShort(p.year.shortestDay.min)} (${fmtDate(p.year.shortestDay.date, { day: 'numeric', month: 'long' })}).`}>
           <div class="table-scroll">
-            <table class="month">
+            <table class="month numeric-columns">
               <thead><tr><th>Date</th><th>Fajr</th><th>Sunrise</th><th>Dhuhr</th><th>Asr</th><th>Maghrib</th><th>Isha</th></tr></thead>
               <tbody>
                 {p.year.months.map((m) => (
@@ -607,7 +610,7 @@ export function CityPage(p: {
           <Section title={`${target.name} compared with nearby cities`} id="nearby"
             lead="Today's Fajr and Maghrib difference. Places to the west see each prayer later, because the sun reaches them later.">
             <div class="table-scroll">
-              <table class="month">
+              <table class="month numeric-columns">
                 <thead><tr><th>City</th><th>Distance</th><th>Fajr</th><th>Maghrib</th></tr></thead>
                 <tbody>
                   {p.compare.map((r) => (
@@ -638,7 +641,7 @@ export function CityPage(p: {
 
         <Section title="Namaz in brief" id="rakats" lead="Rakats as commonly prayed in Pakistan (Hanafi).">
           <div class="table-scroll">
-            <table class="month">
+            <table class="month numeric-columns">
               <thead><tr><th>Prayer</th><th>Sunnah before</th><th>Fard</th><th>Sunnah after</th><th>Witr</th></tr></thead>
               <tbody>{RAKATS.map((r) => <tr><td>{r.prayer}</td><td>{r.before}</td><td>{r.fard}</td><td>{r.after}</td><td>{r.witr}</td></tr>)}</tbody>
             </table>

@@ -320,7 +320,7 @@ export function RamadanPage(p: {
 
         <Section title="First-day Sehri and Iftar in major cities" lead="Open a city for its full 30-day Ramadan timetable with Hanafi and Fiqh Jafria times.">
           <div class="table-scroll">
-            <table class="month">
+            <table class="month numeric-columns">
               <thead><tr><th>City</th><th>Sehri ends</th><th>Iftar</th><th>Sehri (Jafria)</th><th>Iftar (Jafria)</th></tr></thead>
               <tbody>
                 {p.cities.map((c) => (
@@ -343,6 +343,7 @@ export function RamadanPage(p: {
 export function RamadanCityPage(p: {
   site: string; today: YMD; period: RamadanPeriod; city: Place; countdown: RamadanCountdown;
   rows: { date: YMD; day: Day }[]; nearby: Place[]; indexable: boolean; hijriOffset: number;
+  article?: string;
 }) {
   const c = p.city;
   const url = `${p.site}/ramadan/${c.slug}`;
@@ -414,6 +415,7 @@ export function RamadanCityPage(p: {
           <p class="muted small note-line">• Odd nights of the last ten days begin at Maghrib on the evening before the marked fast. {p.period.announced ? '' : 'Dates move by a day if Ramadan starts on the alternative date.'} Hanafi: Karachi method; Fiqh Jafria: Sehri 10 min before Fajr, Iftar at 4.5°.</p>
         </Section>
 
+        {p.article && <Section><article class="prose" dangerouslySetInnerHTML={{ __html: p.article }} /></Section>}
         <div class="split no-print">
           <Section title="Ramadan duas">
             <ul class="link-list">
@@ -508,7 +510,7 @@ export function SurahPage(p: {
         crumbsLd([['Pakistan', `${p.site}/`], ['Read Surah', `${p.site}/surah`], [`Surah ${s.name}`, url]]),
         faqLd(faq),
       ]}>
-      <div class="container">
+      <div class="container reading-page">
         <Crumbs items={[['Home', '/'], ['Read Surah', '/surah'], [`Surah ${s.name}`, null]]} />
         <header class="page-head surah-head">
           <p class="surah-head-ar" lang="ar" dir="rtl">{s.ar_name}</p>
@@ -659,7 +661,7 @@ export function DuaPage(p: { site: string; dua: ResolvedDua; group: ResolvedGrou
         crumbsLd([['Pakistan', `${p.site}/`], ['Duas', `${p.site}/duas`], [d.roman ?? d.title, url]]),
         faqLd(faq),
       ]}>
-      <div class="container">
+      <div class="container reading-page">
         <Crumbs items={[['Home', '/'], ['Duas', '/duas'], [d.roman ?? d.title, null]]} />
         <header class="page-head">
           <h1>{d.roman ?? d.title}</h1>
@@ -718,7 +720,7 @@ export function NamazGuidePage(p: { site: string; example: { city: Place; day: D
         <PageHead crumbs={[['Home', '/'], ['Namaz guide', null]]} title="Namaz guide" sub="Prayer times, rakats and nafl prayers, as commonly practised in Pakistan (Hanafi)" />
         <Section title="The five daily prayers and their times" lead={`Example: today in ${city.name}. Open your city for its own times.`}>
           <div class="table-scroll">
-            <table class="month">
+            <table class="month guide-times">
               <thead><tr><th>Prayer</th><th>Begins</th><th>Ends</th><th>Today in {city.name}</th></tr></thead>
               <tbody>
                 <tr><td>Fajr</td><td>True dawn, when the sun is 18° below the horizon</td><td>Sunrise</td><td>{h12(day.fajr)} – {h12(day.sunrise)}</td></tr>
@@ -732,7 +734,7 @@ export function NamazGuidePage(p: { site: string; example: { city: Place; day: D
         </Section>
         <Section title="Rakats in each prayer" lead="Hanafi practice common in Pakistan.">
           <div class="table-scroll">
-            <table class="month">
+            <table class="month numeric-columns">
               <thead><tr><th>Prayer</th><th>Sunnah before</th><th>Fard</th><th>Sunnah after</th><th>Witr</th></tr></thead>
               <tbody>{RAKATS.map((r) => <tr><td>{r.prayer}</td><td>{r.before}</td><td>{r.fard}</td><td>{r.after}</td><td>{r.witr}</td></tr>)}</tbody>
             </table>
@@ -759,7 +761,7 @@ export function SitePage(p: { site: string; path: string; title: string; heading
   return (
     <Layout title={`${p.title} – ${SITE_NAME}`} description={p.description} canonical={url} path={p.path}
       ld={[crumbsLd([['Pakistan', `${p.site}/`], [p.heading, url]])]}>
-      <div class="container">
+      <div class="container reading-page">
         <PageHead crumbs={[['Home', '/'], [p.heading, null]]} title={p.heading} sub={p.updated ? `Last updated ${p.updated}` : undefined} />
         <Section><div class="prose legal">{p.children}</div></Section>
       </div>

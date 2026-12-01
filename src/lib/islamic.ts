@@ -65,7 +65,7 @@ const diffDays = (a: YMD, b: YMD) => Math.round((Date.UTC(b.y, b.m - 1, b.d) - D
 
 /** Every event in the next ~12 months, soonest first. Ramadan dates use the shared period (announcement-aware). */
 export function upcomingEvents(today: YMD, offset: number, ramadan: RamadanPeriod | null,
-  env: Record<string, string | undefined> = process.env): IslamicEvent[] {
+  env: Record<string, string | undefined> = {}): IslamicEvent[] {
   const out: IslamicEvent[] = [];
   const found = new Set<string>();
   const pinned = announcedDates(env);
