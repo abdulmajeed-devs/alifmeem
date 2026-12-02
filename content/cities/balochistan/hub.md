@@ -1,0 +1,5 @@
+## Prayer times in Hub: Hanafi and Shafi'i Asr
+
+This page shows two Asr times for Hub because the Hanafi and Shafi'i calculations differ, and the gap between them is the practical point to understand. The Hanafi Asr comes later, when the shadow is twice the length of the object, while the Shafi'i Asr comes earlier, at one shadow length. If you follow the Hanafi school, use the later time; if you follow the Shafi'i school, use the earlier one. Either way, pray Asr before the sun turns low and yellow, and do not leave it until the last few minutes.
+
+The times here use the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and they are calculated for Hub itself, in the south of Balochistan. Your local mosque may still show a slightly different time, because mosques often add a few minutes as a precaution, or follow their own printed timetable. That is normal, and it does not mean either time is wrong. For prayer at home, use the time on this page; for congregation, follow the mosque's announced time.

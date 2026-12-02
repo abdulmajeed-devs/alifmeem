@@ -1,0 +1,5 @@
+## Prayer times in Zhob: Tahajjud and the night prayer
+
+Tahajjud in Zhob is prayed in the last part of the night, before Fajr begins, and the Fajr time on this page tells you exactly when that window closes. Waking an hour before Fajr usually leaves enough time for a short Tahajjud and then Fajr itself, without cutting into the night too deeply. In the longer nights of winter the window is generous, while in summer it is shorter, so the same habit needs an earlier alarm. Set the alarm by the Fajr time shown here, and work backwards from it.
+
+The times here use the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and they are calculated for Zhob itself, in the north of Balochistan. Your local mosque may still show a slightly different time, because mosques often add a few minutes as a precaution, or follow their own printed timetable. That is normal, and it does not mean either time is wrong. For prayer at home, use the time on this page; for congregation, follow the mosque's announced time.

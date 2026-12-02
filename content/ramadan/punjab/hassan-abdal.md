@@ -1,0 +1,5 @@
+## Hassan Abdal Ramadan: the shorter February fasts
+
+The Ramadan timetable for Hassan Abdal gives a Sehri and Iftar entry for every fast, with Hanafi times and a separate Jafria column, so each household can use the row it follows. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement.
+
+Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

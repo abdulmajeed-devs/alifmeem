@@ -1,0 +1,5 @@
+## Prayer times in Bhagowal: the mosque and the timetable
+
+This page gives Bhagowal its own prayer times, calculated for this town in north-central Punjab, so you do not have to adjust a neighbouring city's timetable by guesswork. When you head towards Kot Rajkour, around 4.8 km to the south-west, the prayer times stay almost the same as in Bhagowal, and this page and that one together cover the whole trip. Through the year the times move with the seasons: in June the days are longest, so Fajr comes earliest and Maghrib latest, and in December the pattern turns around.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. The timetable for Kot Rajkour, about 4.8 km to the south-west of Bhagowal, is the nearest second opinion if you ever doubt a time on this page.

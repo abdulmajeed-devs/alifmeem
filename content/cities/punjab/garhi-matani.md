@@ -1,0 +1,5 @@
+## Prayer times in Garhi Matani: Qibla and the prayer windows
+
+Garhi Matani sits in northern Punjab, and its prayer times follow the same Karachi method used across the site, with Fajr and Isha calculated at 18 degrees below the horizon. The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Garhi Matani may follow either one.
+
+The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. For Garhi Matani, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

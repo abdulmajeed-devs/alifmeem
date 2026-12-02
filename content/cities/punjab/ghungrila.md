@@ -1,0 +1,5 @@
+## Prayer times in Ghungrila: Hanafi and Shafi'i Asr, side by side
+
+Ghungrila sits in northern Punjab, and its prayer times follow the same Karachi method used across the site, with Fajr and Isha calculated at 18 degrees below the horizon. The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. New visitors sometimes use a neighbouring town's times out of habit, but Ghungrila has its own page for a reason, and the nearest alternative, Mankiala, is 6.8 km away.
+
+Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

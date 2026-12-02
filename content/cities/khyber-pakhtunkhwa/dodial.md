@@ -1,0 +1,5 @@
+## Prayer times in Dodial: prayer times while travelling
+
+Travellers leaving Dodial should check the prayer times for their destination as well as for home, because even a short journey changes the times by a few minutes. The nearest city page to Dodial is Chaksawari, 12.4 km to the south-east, and its Fajr and Maghrib are the closest guide when the exact village or stop on the road has no page of its own. A journey that crosses the sunset hour needs a plan made before leaving, so that Maghrib is not caught on a stretch of road with nowhere to stop.
+
+If the trip is towards Abbottabad, about 99.7 km away, its city page gives the times for the far end of the journey, and the two pages together cover the whole route. Keeping both pages open on the phone, or noting the Maghrib time for the destination before setting off, is simpler than trying to work it out from the road. Prayer on a journey is still due in its window, so a short stop at a roadside mosque or a quiet place is better than delaying the prayer until after arrival.

@@ -1,0 +1,5 @@
+## Mangla Ramadan: Eid ul-Fitr after the month ends
+
+In Mangla, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes.
+
+Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. For Mangla, the plan is short: confirm the first fast, set the Sehri alarm from the table, and open each fast at the Iftar entry for that day.

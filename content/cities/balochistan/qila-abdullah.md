@@ -1,0 +1,5 @@
+## Prayer times in Qila Abdullah: Tahajjud and the night prayer
+
+Tahajjud in Qila Abdullah is prayed in the last part of the night, before Fajr begins, and the Fajr time on this page tells you exactly when that window closes. Waking an hour before Fajr usually leaves enough time for a short Tahajjud and then Fajr itself, without cutting into the night too deeply. In the longer nights of winter the window is generous, while in summer it is shorter, so the same habit needs an earlier alarm. Set the alarm by the Fajr time shown here, and work backwards from it.
+
+Followers of Fiqh Jafria in Qila Abdullah will find their own Sehri, Iftar, Maghrib and Isha times on this page as well, calculated by the Jafari method, and they differ from the Hanafi times in a small but important way. Jafria Maghrib comes a little later, after the redness has left the eastern sky, and Jafria Iftar follows that Maghrib time rather than the sunset time. Check the Jafria column before breaking a fast or starting Maghrib, and do not mix the two columns in the same evening.

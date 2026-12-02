@@ -1,0 +1,5 @@
+## Prayer times in Thagus: when the day's prayers fall, and how to use them
+
+Use the table above as today's reference for Thagus: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, all calculated by the Karachi method with Fajr and Isha at 18 degrees. The day's first decision is the Fajr time, since Sehri ends with it, and the second is Maghrib, when the fast opens. If you are on the road, the nearest city page is Holdi, roughly 5.9 km north-west of here, and its Fajr and Maghrib will differ slightly, so use that page once you arrive.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Thagus itself, not borrowed from a bigger city. The Qibla here is about 257 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

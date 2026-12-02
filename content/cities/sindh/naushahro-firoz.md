@@ -1,0 +1,5 @@
+## Prayer times in Naushahro Firoz: the forbidden windows around sunrise and sunset
+
+There are three short windows each day in Naushahro Firoz when prayer is not offered: just after sunrise, around midday before Dhuhr, and just before sunset. This page shows the sunrise, Dhuhr and sunset times for Naushahro Firoz in central Sindh, and the forbidden windows sit around those points, so a glance at the timetable tells you when to wait. The midday window, known as Zawal, ends as Dhuhr begins, which makes the Dhuhr time the practical marker for the afternoon. Bhiria is the closest city with its own page, roughly 10.6 km north-east of here.
+
+Outside those windows, the day is open for prayer, including the nafl prayers and any prayer you need to make up. If you arrive at the mosque early for Dhuhr, the few minutes before the time begins are the Zawal window, so wait for the Dhuhr time shown here. For Naushahro Firoz, that is the point of this page, with Bhiria about 10.6 km to the north-east as the nearest other timetable.

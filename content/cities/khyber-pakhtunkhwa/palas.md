@@ -1,0 +1,5 @@
+## Prayer times in Palas: using the day's own times
+
+The prayer times on this page are calculated for **Palas** itself, using the University of Islamic Sciences, Karachi method, with Hanafi Asr first and Shafi'i Asr beside it. Patan is the nearest city page, about 1.0 km to the north-east, so its Fajr and Maghrib sit close to Palas's without matching it exactly. Set the Fajr alarm from this page the night before, and give yourself a small margin, because Fajr moves earlier or later through the year and yesterday's time is already out of date.
+
+Jumu'ah follows the Dhuhr time shown here, though the sermon and congregation start when your local mosque announces them, so arrive with the Dhuhr time in mind and confirm the gathering time there. Families sharing one timetable often find it helps to read the Sehri and Iftar rows together at the start of the week, so everyone in the house is working from the same Fajr and Maghrib. For Palas, the nearest comparison is Patan, about 1.0 km to the north-east.

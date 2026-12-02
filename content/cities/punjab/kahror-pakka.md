@@ -1,0 +1,5 @@
+## Prayer times in Kahror Pakka: the forbidden windows, in plain words
+
+Anyone searching for namaz time in Kahror Pakka usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone.
+
+Travelling from Kahror Pakka towards Dhanot means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop. Shia households in Kahror Pakka can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. That is the whole point of a city page like this one: the right times for Kahror Pakka, without borrowing them from somewhere else.

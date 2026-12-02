@@ -1,0 +1,5 @@
+## Prayer times in Gilgit: when the day's prayers fall, and how to use them
+
+Start with the table at the top of this page: it lists Fajr through Isha for Gilgit today, worked out by the Karachi method, and it changes every day, so a time memorised last week will already be a minute or two out. Fajr matters most before dawn, because Sehri ends when it begins, while Maghrib marks both Iftar and the evening prayer. If you are on the road, the nearest city page is Jaglot, roughly 38.0 km south-east of here, and its Fajr and Maghrib will differ slightly, so use that page once you arrive.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Gilgit itself, not borrowed from a bigger city. The Qibla here is about 254 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

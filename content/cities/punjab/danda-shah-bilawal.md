@@ -1,0 +1,5 @@
+## Prayer times in Danda Shah Bilawal: prayer times for travellers
+
+Checking Danda Shah Bilawal prayer times here means you are looking at times for this town, in north-central Punjab, instead of guessing from a timetable printed for somewhere else. A short trip to Lawa, about 8.8 km to the south, needs no new timetable: the times for Danda Shah Bilawal and for Lawa are close enough that one glance at either page is enough. Asr is shown with the Hanafi time first, and the Shafi'i time beside it, so followers of either school can read the same page and each take the time they follow.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. Anyone in Danda Shah Bilawal can cross-check against Lawa, roughly 8.8 km to the south, whenever a journey in that direction is planned.

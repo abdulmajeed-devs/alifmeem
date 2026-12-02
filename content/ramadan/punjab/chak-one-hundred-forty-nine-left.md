@@ -1,0 +1,5 @@
+## Chak One Hundred Forty Nine Left Ramadan: a month planned from one page
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. Fasting in Chak One Hundred Forty Nine Left is easier to plan with a timetable made for the town itself, and this page carries the Sehri and Iftar entries for the whole month. A family split between Chak One Hundred Forty Nine Left and Chak One Hundred Forty-one Nine Left, around 2.8 km to the north-west, should use each town's own Iftar time rather than one shared time for both places.
+
+Reading down the table shows the fasts growing slightly longer day by day, which helps the household prepare for the last ten days. The duas for Sehri and Iftar are linked from the Ramadan pages, and reading them together as a family turns the timetable into a shared routine. Households in Chak One Hundred Forty Nine Left can compare with Chak One Hundred Forty-one Nine Left, roughly 2.8 km to the north-west, before agreeing on a shared Iftar time with relatives there.

@@ -1,0 +1,5 @@
+## Mananwala Ramadan: travelling at sunset during Ramadan
+
+The Ramadan timetable for Mananwala gives a Sehri and Iftar entry for every fast, with Hanafi times and a separate Jafria column, so each household can use the row it follows. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking.
+
+Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. For Mananwala, the plan is short: confirm the first fast, set the Sehri alarm from the table, and open each fast at the Iftar entry for that day.

@@ -1,0 +1,5 @@
+## Alik Ghund Ramadan: Taraweeh after Isha
+
+After Iftar in Alik Ghund, Taraweeh begins after the Isha prayer, and the Isha time in the timetable is the point from which the evening's prayers run. Eating a light Iftar makes it easier to stand for Taraweeh, while a heavy meal makes the same prayers feel long, so the timetable and the meal are worth planning together. The mosque sets its own Taraweeh start, usually a little after Isha, so check the local announcement as well as the time on this page. A short rest between Iftar and Isha helps most people.
+
+Compared with Ziarat, about 22.9 km to the south-east of Alik Ghund, Iftar falls at a slightly different minute, and that is the detail to watch when family in the two places arrange to break the fast together by phone. Agree on each place's own Iftar time first, then agree on a call time after both have eaten, rather than assuming one time serves both. The same applies to Sehri: a shared alarm only works if both households are using the same town's time. Use the Alik Ghund timetable at home, and the Ziarat timetable when you are there.

@@ -1,0 +1,5 @@
+## Prayer times in Jamgah: keeping Fajr in winter
+
+The prayer times for Jamgah on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+Set the Sehri alarm from the Fajr entry, not from memory, because Fajr moves by a minute or two most days and the drift is easy to miss over a week. The Qibla from Jamgah faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. If anything on this page looks different from the mosque's board, the difference is usually the mosque's own margin, and the prayer window here is the underlying time.

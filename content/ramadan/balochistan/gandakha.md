@@ -1,0 +1,5 @@
+## Gandakha Ramadan: Laylat al-Qadr and the odd nights
+
+The odd nights of the last ten days of Ramadan are the nights to keep free in Gandakha, because Laylat al-Qadr falls on one of them, and each night begins at Maghrib. The timetable marks the odd nights, so you can see them in advance and arrange work and sleep around them. Spend those nights in prayer and recitation rather than in ordinary evening plans, and rest during the day so the night itself can be used well. The exact night is not known, which is why all five odd nights are worth the effort.
+
+When Ramadan ends in Gandakha, the timetable's job is not quite finished, because the six fasts of Shawwal follow, and the same Sehri and Iftar pattern applies to them. Those fasts can be kept on any six days of Shawwal, together or apart, and Mondays and Thursdays are a natural choice for many people. Use the Gandakha prayer-times page for the Sehri and Iftar times in Shawwal, since the Ramadan timetable itself stops at Eid. Keeping a few voluntary fasts after Ramadan is a gentle way to hold on to the month's habits.

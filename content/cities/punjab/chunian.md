@@ -1,0 +1,5 @@
+## Prayer times in Chunian: Qibla, Ishraq and the nafl windows
+
+The times for Chunian on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. The nearest city page, Alahabad, lies about 12.3 km to the south-east of Chunian, so a journey in that direction rarely changes the prayer times by more than a minute or two. Through the year the times move with the seasons: in June the days are longest, so Fajr comes earliest and Maghrib latest, and in December the pattern turns around.
+
+Isha stretches late into the night, which makes it the easiest prayer to fit around family time, provided it is not left until the last minutes. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. The timetable for Alahabad, about 12.3 km to the south-east of Chunian, is the nearest second opinion if you ever doubt a time on this page.

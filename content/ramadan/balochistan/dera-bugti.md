@@ -1,0 +1,5 @@
+## Dera Bugti Ramadan: keeping the timetable to hand
+
+Print the Ramadan timetable for Dera Bugti or save it on your phone before the month begins, so Sehri and Iftar times are available even when the internet is not. A printed copy on the kitchen wall works for the whole household, and a saved copy on the phone works when you are away from home. The timetable runs from the first fast, expected on Tuesday 9 February 2027, through to Eid, with the Ashras marked and the odd nights highlighted. Check it each evening for the next day, rather than trying to remember a whole month of times.
+
+Eid ul-Fitr follows the last fast in Dera Bugti, and its date depends on the moon sighting at the end of Ramadan, so the timetable's final days are the ones to watch for the announcement. Plan the Eid prayer, the family meal and any travel only after the sighting is confirmed, and keep the last evening free in case the announcement comes late. Fitrana is given before the Eid prayer, and its amount is announced closer to the time, so check for that announcement rather than guessing.

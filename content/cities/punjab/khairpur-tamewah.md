@@ -1,0 +1,5 @@
+## Prayer times in Khairpur Tamewah: travelling to Mailsi without missing a prayer
+
+The prayer times for Khairpur Tamewah on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. Travelling from Khairpur Tamewah towards Mailsi means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins.
+
+Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

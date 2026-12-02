@@ -1,0 +1,5 @@
+## Prayer times in Shahdadpur: the forbidden windows around sunrise and sunset
+
+There are three short windows each day in Shahdadpur when prayer is not offered: just after sunrise, around midday before Dhuhr, and just before sunset. This page shows the sunrise, Dhuhr and sunset times for Shahdadpur in southern Sindh, and the forbidden windows sit around those points, so a glance at the timetable tells you when to wait. The midday window, known as Zawal, ends as Dhuhr begins, which makes the Dhuhr time the practical marker for the afternoon. Goth Dargahi Khan Laghari is the closest city with its own page, roughly 12.8 km east of here.
+
+Outside those windows, the day is open for prayer, including the nafl prayers and any prayer you need to make up. If you arrive at the mosque early for Dhuhr, the few minutes before the time begins are the Zawal window, so wait for the Dhuhr time shown here. For Shahdadpur, that is the point of this page, with Goth Dargahi Khan Laghari about 12.8 km to the east as the nearest other timetable.

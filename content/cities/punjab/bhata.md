@@ -1,0 +1,5 @@
+## Prayer times in Bhata: Sehri, Asr and the day's rhythm
+
+The prayer times on this page are worked out for Bhata itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. The closest other city page is Kuri Dulal, about 5.2 km to the south-west, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. Asr is shown with the Hanafi time first, and the Shafi'i time beside it, so followers of either school can read the same page and each take the time they follow.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. Anyone in Bhata can cross-check against Kuri Dulal, roughly 5.2 km to the south-west, whenever a journey in that direction is planned.

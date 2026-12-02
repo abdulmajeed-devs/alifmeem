@@ -1,0 +1,5 @@
+## Prayer times in Tolti: when the day's prayers fall, and how to use them
+
+The table above gives today's Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha for Tolti, calculated by the Karachi method with Fajr and Isha at 18 degrees below the horizon, and it rolls over at midnight Pakistan time. Set your Sehri alarm a little before Fajr ends, and treat Maghrib as the moment the fast opens. Kharmang is the nearest city page, about 14.7 km to the south-east, and it is the better reference once you leave Tolti, since prayer times follow where you are standing. Tolti sits in Gilgit-Baltistan at about 35.0 degrees north, so its winter days run shorter than the plains further south.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Tolti itself, not borrowed from a bigger city. The Qibla here is about 257 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

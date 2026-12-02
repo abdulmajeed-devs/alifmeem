@@ -1,0 +1,5 @@
+## Prayer times in Mankera: setting a reliable Sehri alarm
+
+The nearest other city page to Mankera is Fatehpur, about 32.4 km to the SW, yet Mankera has its own Fajr and Maghrib, and the difference between the two towns is worth checking before travelling. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early.
+
+Shia households in Mankera can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

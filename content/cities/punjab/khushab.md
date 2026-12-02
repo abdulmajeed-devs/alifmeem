@@ -1,0 +1,5 @@
+## Prayer times in Khushab: keeping Fajr in winter
+
+Khushab lies about 38 km from Sargodha, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Khushab rather than copying Sargodha's. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Khushab may follow either one. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry.
+
+Set the Sehri alarm from the Fajr entry, not from memory, because Fajr moves by a minute or two most days and the drift is easy to miss over a week. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

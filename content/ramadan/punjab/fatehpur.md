@@ -1,0 +1,5 @@
+## Fatehpur Ramadan: travelling at sunset during Ramadan
+
+Planning Ramadan in Fatehpur starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. A shared family timetable, one copy on the fridge and one on the phone, keeps everyone in Fatehpur on the same Sehri and Iftar, even when work and school split the day. The Jafria column gives a later Maghrib and a separate Isha for Shia households in Fatehpur, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it.
+
+The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. The month will pass quickly, and the timetable for Fatehpur is there to make each fast a little easier to plan than the last.

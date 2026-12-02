@@ -1,0 +1,5 @@
+## Gulmiri Ramadan: odd nights and Laylat al-Qadr
+
+Planning Ramadan in Gulmiri starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Gulmiri. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes.
+
+The middle of the month is usually the hardest stretch, when the new routine stops feeling new, so keeping the same Sehri and Iftar times from the table removes one decision a day. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. With the timetable in hand, Ramadan in Gulmiri is a matter of reading the day's row each morning and letting the rest of the day follow.

@@ -1,0 +1,5 @@
+## Guliana Ramadan: the first fast and the last ten days
+
+For Guliana, in northern Punjab, Ramadan 2027 falls in February, which makes the fasts among the shorter ones of the year, with Sehri in the early morning and Iftar in the early evening. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes. The table stays useful all year round, since after Eid it rolls to the next Ramadan, and the countdown on this page always points to the coming month.
+
+Fasting while travelling has its own rulings, so anyone on a long journey from Guliana during Ramadan should check the guidance on the namaz guide rather than improvising. A shared family timetable, one copy on the fridge and one on the phone, keeps everyone in Guliana on the same Sehri and Iftar, even when work and school split the day. The month will pass quickly, and the timetable for Guliana is there to make each fast a little easier to plan than the last.

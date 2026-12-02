@@ -1,0 +1,5 @@
+## Jatoi Shimali Ramadan: Taraweeh after Isha
+
+Planning Ramadan in Jatoi Shimali starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. Fasting while travelling has its own rulings, so anyone on a long journey from Jatoi Shimali during Ramadan should check the guidance on the namaz guide rather than improvising. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement.
+
+Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes. For Jatoi Shimali, the plan is short: confirm the first fast, set the Sehri alarm from the table, and open each fast at the Iftar entry for that day.

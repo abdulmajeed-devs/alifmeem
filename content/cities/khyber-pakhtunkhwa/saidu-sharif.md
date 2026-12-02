@@ -1,0 +1,5 @@
+## Prayer times in Saidu Sharif: Hanafi and Shafi'i Asr side by side
+
+The times above are **Saidu Sharif** times, not a district average: they are calculated for this place by the Karachi method, with Hanafi Asr first and Shafi'i Asr beside it. Mingora lies about 3.7 km to the north and is the nearest city page to Saidu Sharif, which makes it a useful cross-check. Before a journey, look up the place where you expect to be at prayer time rather than the place you are leaving, because the times change with the location, not with your plans.
+
+The Qibla direction and the nafl windows for Tahajjud, Ishraq and Chasht are given on this page as well, so one visit covers the night prayer, the morning prayer and the direction of prayer. Keep the 30-day timetable in mind when planning a wedding, a journey or a late shift, because a prayer that falls during the event is much easier to fit in when you have seen it coming. For Saidu Sharif, the nearest comparison is Mingora, about 3.7 km to the north.

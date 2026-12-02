@@ -1,0 +1,5 @@
+## Jhelum Ramadan: the three Ashras, week by week
+
+The Ramadan timetable for Jhelum gives a Sehri and Iftar entry for every fast, with Hanafi times and a separate Jafria column, so each household can use the row it follows. If the moon is sighted a day early and Ramadan begins on Monday 8 February instead, the whole table shifts by one day, so confirm the start with the official announcement. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes.
+
+Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer. The Sehri and Iftar duas are linked from this page, and reading them at the table is a small habit that marks the start and the end of each fast. That is the whole use of this page: the local Sehri and Iftar for Jhelum, day by day, without borrowing another town's times.

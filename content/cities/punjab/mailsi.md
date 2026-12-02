@@ -1,0 +1,5 @@
+## Prayer times in Mailsi: Fajr and Maghrib through the year
+
+For anyone in Mailsi, in southern Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+Travelling from Mailsi towards Khairpur Tamewah means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. That is the whole point of a city page like this one: the right times for Mailsi, without borrowing them from somewhere else.

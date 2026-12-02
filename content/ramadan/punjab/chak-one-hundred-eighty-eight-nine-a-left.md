@@ -1,0 +1,5 @@
+## Chak One Hundred Eighty-eight Nine A Left Ramadan: the three Ashras
+
+For Ramadan 2027, plan on the first fast falling on Tuesday 9 February 2027, and keep Monday 8 February in mind as the alternative if the moon is sighted. The Ramadan table for Chak One Hundred Eighty-eight Nine A Left covers every fast of the month, with Sehri ending before Fajr and Iftar at Maghrib, both set to this town's own times. Travelling to Chak One Hundred Eighty-seven Nine Left, roughly 1.9 km to the south, during Ramadan means checking that town's times too, since Sehri and Iftar shift slightly with the journey.
+
+Laylat al-Qadr is sought on the odd nights of the last ten days, and each of those nights begins at Maghrib, so the Iftar entry marks its start. Eid ul-Fitr follows the end of the month, so the last rows of this table lead straight into the Eid preparations for Chak One Hundred Eighty-eight Nine A Left. If you fast in Chak One Hundred Eighty-eight Nine A Left but travel towards Chak One Hundred Eighty-seven Nine Left, about 1.9 km to the south, check that town's timetable as well before sunset.

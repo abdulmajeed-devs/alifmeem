@@ -1,0 +1,5 @@
+## Arif Wala Ramadan: how the fast length changes
+
+The fast in Arif Wala is shortest at the start of Ramadan 2027 and grows a little longer as February turns towards March, because the days are lengthening at that time of year. The timetable shows the fast length for every day, so you can see the change coming instead of feeling it as a surprise in the second week. Plan the heavier meals for Sehri and Iftar in the later days, when the gap between them is wider, and keep water nearby in the evening. The longest fasts of the month are still far shorter than a summer fast.
+
+Ramadan nights in Arif Wala are for more than Taraweeh alone, and the timetable's Isha and Fajr times frame the whole night for prayer and recitation. After Taraweeh, a short rest and then a little Quran before sleep uses the night well, and the last part of the night before Sehri is the best time for Tahajjud. Reading a small portion each night, rather than a large one on a single night, is the habit that usually lasts the month.

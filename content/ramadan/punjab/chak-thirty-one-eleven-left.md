@@ -1,0 +1,5 @@
+## Chak Thirty-one -Eleven Left Ramadan: a calm first week
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February 2027, with Monday 8 February as the possible earlier start once the moon sighting is announced. For Chak Thirty-one -Eleven Left, the Ramadan timetable on this page lists Sehri and Iftar for each day of the month, calculated for this town in central Punjab rather than borrowed from a larger city. Travelling to Chichawatni, roughly 11.8 km to the north, during Ramadan means checking that town's times too, since Sehri and Iftar shift slightly with the journey.
+
+Fiqh Jafria times are shown alongside the Hanafi ones, with a later Maghrib and Iftar, so Shia households in Chak Thirty-one -Eleven Left can follow the same page without a separate timetable. Eid ul-Fitr follows the end of the month, so the last rows of this table lead straight into the Eid preparations for Chak Thirty-one -Eleven Left. If you fast in Chak Thirty-one -Eleven Left but travel towards Chichawatni, about 11.8 km to the north, check that town's timetable as well before sunset.

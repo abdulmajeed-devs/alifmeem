@@ -1,0 +1,5 @@
+## Prayer times in Jalalpur Sharif: travelling to Chakri without missing a prayer
+
+Anyone searching for namaz time in Jalalpur Sharif usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. The Qibla from Jalalpur Sharif faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate.
+
+For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

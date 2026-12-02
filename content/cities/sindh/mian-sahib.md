@@ -1,0 +1,5 @@
+## Prayer times in Mian Sahib: prayer windows and congregation times
+
+Your local mosque in Mian Sahib sets its own congregation times, which can differ by a few minutes from the prayer windows on this page. The windows come from the sun: Fajr before sunrise, Dhuhr after midday, Maghrib at sunset, and Isha after dark. The congregation time is the mosque's choice within that window. Use this page for the windows in Mian Sahib in far northern Sindh, and your mosque's timetable for the congregation itself, and the two will agree. If you travel, Nao Mian Sahib is the nearest city page, around 0.5 km to the west.
+
+That distinction matters most for Fajr and Maghrib, where a few minutes decide whether you are early or late. If you are new to Mian Sahib or visiting for a few days, ask at the mosque for its congregation times and keep this page for the windows and the 30-day view. Use the timetable for Mian Sahib itself, and for the next town use Nao Mian Sahib, about 0.5 km west, rather than these times.

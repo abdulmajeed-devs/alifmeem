@@ -1,0 +1,5 @@
+## Dadhar Ramadan: Taraweeh after Isha
+
+After Iftar in Dadhar, Taraweeh begins after the Isha prayer, and the Isha time in the timetable is the point from which the evening's prayers run. Eating a light Iftar makes it easier to stand for Taraweeh, while a heavy meal makes the same prayers feel long, so the timetable and the meal are worth planning together. The mosque sets its own Taraweeh start, usually a little after Isha, so check the local announcement as well as the time on this page. A short rest between Iftar and Isha helps most people.
+
+Ramadan nights in Dadhar are for more than Taraweeh alone, and the timetable's Isha and Fajr times frame the whole night for prayer and recitation. After Taraweeh, a short rest and then a little Quran before sleep uses the night well, and the last part of the night before Sehri is the best time for Tahajjud. Reading a small portion each night, rather than a large one on a single night, is the habit that usually lasts the month. The Fajr time marks the end of the night's worship, so work backwards from it.

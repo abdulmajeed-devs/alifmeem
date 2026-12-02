@@ -1,0 +1,5 @@
+## Liliani Ramadan: the first fast and the last ten days
+
+For Liliani, in central Punjab, Ramadan 2027 falls in February, which makes the fasts among the shorter ones of the year, with Sehri in the early morning and Iftar in the early evening. The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day.
+
+The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. The month will pass quickly, and the timetable for Liliani is there to make each fast a little easier to plan than the last.

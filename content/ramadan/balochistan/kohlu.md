@@ -1,0 +1,5 @@
+## Kohlu Ramadan: Laylat al-Qadr and the odd nights
+
+The odd nights of the last ten days of Ramadan are the nights to keep free in Kohlu, because Laylat al-Qadr falls on one of them, and each night begins at Maghrib. The timetable marks the odd nights, so you can see them in advance and arrange work and sleep around them. Spend those nights in prayer and recitation rather than in ordinary evening plans, and rest during the day so the night itself can be used well. The exact night is not known, which is why all five odd nights are worth the effort.
+
+Children in Kohlu who are keeping their first fasts will find February a kinder month to start in, because the days are short and the fast ends in the early evening. Let a child try a full fast on a day when the family is at home, and a half fast on a school day, opening it at midday and trying again the next day. Praise the effort rather than the length, and keep the Iftar meal ready at the timetable's time so the first fast ends on a happy note.

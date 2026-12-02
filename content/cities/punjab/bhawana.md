@@ -1,0 +1,5 @@
+## Prayer times in Bhawana: the Hanafi and Shafi'i Asr times
+
+For anyone in Bhawana, the times above are the local answer: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha are all calculated for this town's position. If you are travelling, Sheikhan is the nearest city page, roughly 18.2 km to the west, and comparing its times with Bhawana shows how little the clock shifts over that short distance. Three short windows are best avoided for prayer: just after sunrise, around midday before Dhuhr, and just before sunset, and the timetable makes each of them easy to spot.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. From Bhawana, the closest comparison is Sheikhan, about 18.2 km to the west, and its times sit within a minute or two of the ones here.

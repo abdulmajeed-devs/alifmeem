@@ -1,0 +1,5 @@
+## Kot Khaira Ramadan: travelling at sunset during Ramadan
+
+In Kot Khaira, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork.
+
+The Jafria column gives a later Maghrib and a separate Isha for Shia households in Kot Khaira, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it. Fasting while travelling has its own rulings, so anyone on a long journey from Kot Khaira during Ramadan should check the guidance on the namaz guide rather than improvising. Ramadan rewards a steady routine, and a printed timetable for Kot Khaira is the simplest way to keep one.

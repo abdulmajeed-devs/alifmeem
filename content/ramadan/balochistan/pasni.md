@@ -1,0 +1,5 @@
+## Pasni Ramadan: Jafria Sehri and Iftar
+
+The Ramadan timetable for Pasni carries a separate Jafria column, and followers of Fiqh Jafria should use that column for Sehri, Iftar and Maghrib throughout the month. Jafria Sehri ends at the same Fajr time, but Jafria Iftar comes a little after the Hanafi Iftar, once Maghrib has fully arrived, so the two Iftar times on the same row are not interchangeable. Families with both Hanafi and Jafria members can use the two columns side by side and open the fast at each person's own time, without confusion at the table.
+
+Eid ul-Fitr follows the last fast in Pasni, and its date depends on the moon sighting at the end of Ramadan, so the timetable's final days are the ones to watch for the announcement. Plan the Eid prayer, the family meal and any travel only after the sighting is confirmed, and keep the last evening free in case the announcement comes late. Fitrana is given before the Eid prayer, and its amount is announced closer to the time, so check for that announcement rather than guessing. The timetable carries you to the end of the month, and Eid begins from there.

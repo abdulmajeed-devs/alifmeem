@@ -1,0 +1,5 @@
+## Prayer times in Baddoki: Qibla, Ishraq and the nafl windows
+
+The prayer times on this page are worked out for Baddoki itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. If you are travelling, Qila Didar Singh is the nearest city page, roughly 11.7 km to the east, and comparing its times with Baddoki shows how little the clock shifts over that short distance. Through the year the times move with the seasons: in June the days are longest, so Fajr comes earliest and Maghrib latest, and in December the pattern turns around.
+
+A useful habit is to set two alarms for Fajr, one a few minutes before the time shown, so there is room for wudu without rushing. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. The timetable for Qila Didar Singh, about 11.7 km to the east of Baddoki, is the nearest second opinion if you ever doubt a time on this page.

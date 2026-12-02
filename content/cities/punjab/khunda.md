@@ -1,0 +1,5 @@
+## Prayer times in Khunda: planning around the Jumu'ah break
+
+Prayer times in Khunda are calculated for this exact place, not borrowed from the nearest big city, so the Fajr and Maghrib entries here are the ones to trust for Khunda itself. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer.
+
+Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. Travelling from Khunda towards Thatta means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop. For Khunda, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

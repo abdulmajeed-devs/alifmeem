@@ -1,0 +1,5 @@
+## Prayer times in Bhung: winter and summer prayer times
+
+Checking Bhung prayer times here means you are looking at times for this town, in southern Punjab, instead of guessing from a timetable printed for somewhere else. A short trip to Saddiqabad, about 24.6 km to the south-east, needs no new timetable: the times for Bhung and for Saddiqabad are close enough that one glance at either page is enough. Through the year the times move with the seasons: in June the days are longest, so Fajr comes earliest and Maghrib latest, and in December the pattern turns around.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. The timetable for Saddiqabad, about 24.6 km to the south-east of Bhung, is the nearest second opinion if you ever doubt a time on this page.

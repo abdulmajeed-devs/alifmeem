@@ -1,0 +1,5 @@
+## Prayer times in Hujra Shah Muqim: Iftar and Maghrib on a working day
+
+The prayer times for Hujra Shah Muqim on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone.
+
+Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. That is the whole point of a city page like this one: the right times for Hujra Shah Muqim, without borrowing them from somewhere else.

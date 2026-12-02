@@ -1,0 +1,5 @@
+## Khuzdar Ramadan: keeping the timetable to hand
+
+Print the Ramadan timetable for Khuzdar or save it on your phone before the month begins, so Sehri and Iftar times are available even when the internet is not. A printed copy on the kitchen wall works for the whole household, and a saved copy on the phone works when you are away from home. The timetable runs from the first fast, expected on Tuesday 9 February 2027, through to Eid, with the Ashras marked and the odd nights highlighted. Check it each evening for the next day, rather than trying to remember a whole month of times.
+
+Not everyone in Khuzdar fasts every day of Ramadan, and the timetable is still useful for those who do not, because it gives the Sehri and Iftar times for the household around them. Travellers, the sick, and those who are pregnant or breastfeeding are exempt, and they make up the fasts later or give fidya where that applies, following the guidance of a scholar they trust. Children who are learning to fast can try a half day and open it at Dhuhr.

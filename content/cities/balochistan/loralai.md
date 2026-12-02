@@ -1,0 +1,5 @@
+## Prayer times in Loralai: setting a Fajr alarm
+
+The Fajr time on the Loralai page is the one to set an alarm by, and it is worth checking it the night before rather than trusting yesterday's time, because Fajr moves a little every day. In northern Balochistan the change is gradual, so a time that worked last week can already be a minute or two out. Set the alarm a few minutes before Fajr, so there is time to wake properly, make wudu, and pray without rushing. The page rolls over at midnight Pakistan time, so the time you see in the evening is already tomorrow's time.
+
+Across the year in Loralai, Fajr is earliest around the longest days and latest around the shortest days, while Maghrib does the opposite, and the 12-month table on this page makes that pattern visible at a glance. That matters when a regular habit, such as Fajr before work or Maghrib with the family, slowly drifts against the clock. Instead of adjusting by guesswork, check the first of each month in the table and move the alarm or the evening plan by the amount shown. The change is slow, but it never stops.

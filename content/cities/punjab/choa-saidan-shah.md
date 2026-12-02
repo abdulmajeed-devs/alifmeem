@@ -1,0 +1,5 @@
+## Prayer times in Choa Saidan Shah: Jumu'ah and the weekly pattern
+
+The prayer times on this page are worked out for Choa Saidan Shah itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. When you head towards Dulmial, around 6.1 km to the west, the prayer times stay almost the same as in Choa Saidan Shah, and this page and that one together cover the whole trip. Maghrib is the moment the fast opens, so during Ramadan the Maghrib entry on this page doubles as the Iftar time for Choa Saidan Shah.
+
+A useful habit is to set two alarms for Fajr, one a few minutes before the time shown, so there is room for wudu without rushing. This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. From Choa Saidan Shah, the closest comparison is Dulmial, about 6.1 km to the west, and its times sit within a minute or two of the ones here.

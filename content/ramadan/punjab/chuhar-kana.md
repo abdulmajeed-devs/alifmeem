@@ -1,0 +1,5 @@
+## Chuhar Kana Ramadan: Jafria times on the same page
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. For Chuhar Kana, the Ramadan timetable on this page lists Sehri and Iftar for each day of the month, calculated for this town in north-central Punjab rather than borrowed from a larger city. A family split between Chuhar Kana and Jandiala Sher Khan, around 13.7 km to the north-east, should use each town's own Iftar time rather than one shared time for both places.
+
+The month is traditionally divided into three Ashras of ten days each, and the timetable marks them so the household can follow the month's progress at a glance. Eid ul-Fitr follows the end of the month, so the last rows of this table lead straight into the Eid preparations for Chuhar Kana. Households in Chuhar Kana can compare with Jandiala Sher Khan, roughly 13.7 km to the north-east, before agreeing on a shared Iftar time with relatives there.

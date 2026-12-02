@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Thirty-nine Nine Left: Isha, Witr and the night
+
+Checking Chak One Hundred Thirty-nine Nine Left prayer times here means you are looking at times for this town, in central Punjab, instead of guessing from a timetable printed for somewhere else. Travellers can use Chak One Hundred Forty-one Nine Left, the nearest city page about 2.8 km to the south-west, as a cross-check, since its times sit very close to the ones for Chak One Hundred Thirty-nine Nine Left. Maghrib is the moment the fast opens, so during Ramadan the Maghrib entry on this page doubles as the Iftar time for Chak One Hundred Thirty-nine Nine Left.
+
+This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. From Chak One Hundred Thirty-nine Nine Left, the closest comparison is Chak One Hundred Forty-one Nine Left, about 2.8 km to the south-west, and its times sit within a minute or two of the ones here.

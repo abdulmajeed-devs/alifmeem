@@ -1,0 +1,5 @@
+## Prayer times in Bagh: using today's table before you head out
+
+Use the table above as today's reference for Bagh: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, all calculated by the Karachi method with Fajr and Isha at 18 degrees. The day's first decision is the Fajr time, since Sehri ends with it, and the second is Maghrib, when the fast opens. If you are on the road, the nearest city page is Rawalakot, roughly 13.8 km south of here, and its Fajr and Maghrib will differ slightly, so use that page once you arrive. Bagh sits in Azad Jammu and Kashmir at about 34.0 degrees north, so its winter days run shorter than the plains further south.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Bagh itself, not borrowed from a bigger city. The Qibla here is about 256 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

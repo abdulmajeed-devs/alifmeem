@@ -1,0 +1,5 @@
+## Prayer times in Skardu: Sehri, Jumu'ah and the evening windows
+
+Use the table above as today's reference for Skardu: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, all calculated by the Karachi method with Fajr and Isha at 18 degrees. The day's first decision is the Fajr time, since Sehri ends with it, and the second is Maghrib, when the fast opens. The nearest city page is Shigar, about 16.9 km to the north-east; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so. Skardu sits in Gilgit-Baltistan at about 35.3 degrees north, so its winter days run shorter than the plains further south.
+
+Asr is shown both ways here: the Hanafi time first, with the Shafi'i time alongside it, so follow whichever your household or mosque uses. The Qibla from Skardu is about 256 degrees, roughly west, and the short forbidden windows fall just after Fajr until shortly after sunrise, briefly before Dhuhr, and in the last minutes before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

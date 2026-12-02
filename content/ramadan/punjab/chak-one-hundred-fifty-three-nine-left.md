@@ -1,0 +1,5 @@
+## Chak One Hundred Fifty-three -Nine Left Ramadan: preparing for Eid
+
+For Ramadan 2027, plan on the first fast falling on Tuesday 9 February 2027, and keep Monday 8 February in mind as the alternative if the moon is sighted. For Chak One Hundred Fifty-three -Nine Left, the Ramadan timetable on this page lists Sehri and Iftar for each day of the month, calculated for this town in central Punjab rather than borrowed from a larger city. A family split between Chak One Hundred Fifty-three -Nine Left and Chak One Hundred Twenty-one Nine Left, around 2.3 km to the south-east, should use each town's own Iftar time rather than one shared time for both places.
+
+Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. In Chak One Hundred Fifty-three -Nine Left, the Sehri and Iftar entries on this page are the local ones, with Chak One Hundred Twenty-one Nine Left, about 2.3 km to the south-east, as the nearest comparison.

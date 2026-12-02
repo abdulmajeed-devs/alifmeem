@@ -1,0 +1,5 @@
+## Jahanian Shah Ramadan: planning Sehri and Iftar for 2027
+
+Ramadan in Jahanian Shah follows the same expected dates as the rest of Pakistan, with the first fast expected on Tuesday 9 February 2027 and the possibility of Monday 8 February if the moon is sighted early. The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid.
+
+The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. The first Ashra covers the opening ten days, the second the middle ten, and the third the last ten, and the table marks them so the month's shape is visible at a glance. That is the whole use of this page: the local Sehri and Iftar for Jahanian Shah, day by day, without borrowing another town's times.

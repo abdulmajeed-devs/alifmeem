@@ -1,0 +1,5 @@
+## Jalalpur Pirwala Ramadan: keeping Sehri simple on workdays
+
+The Ramadan timetable for Jalalpur Pirwala gives a Sehri and Iftar entry for every fast, with Hanafi times and a separate Jafria column, so each household can use the row it follows. Iftar is the Maghrib entry for that day, so if you are on the road at sunset, plan the stop before Maghrib rather than hoping to reach home in time. Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer.
+
+The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. Fasting while travelling has its own rulings, so anyone on a long journey from Jalalpur Pirwala during Ramadan should check the guidance on the namaz guide rather than improvising. The month will pass quickly, and the timetable for Jalalpur Pirwala is there to make each fast a little easier to plan than the last.

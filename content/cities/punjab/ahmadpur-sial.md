@@ -1,0 +1,5 @@
+## Prayer times in Ahmadpur Sial: the Hanafi and Shafi'i Asr times
+
+If you live in Ahmadpur Sial, this page is the one to check before Fajr, because its times are calculated for this exact place in central Punjab and not for the nearest big city. When you head towards Garh Maharaja, around 23.2 km to the north-east, the prayer times stay almost the same as in Ahmadpur Sial, and this page and that one together cover the whole trip. Three short windows are best avoided for prayer: just after sunrise, around midday before Dhuhr, and just before sunset, and the timetable makes each of them easy to spot.
+
+During the winter months the gap between Maghrib and Isha shortens, so an evening plan that works in summer may need to move earlier in December. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. From Ahmadpur Sial, the closest comparison is Garh Maharaja, about 23.2 km to the north-east, and its times sit within a minute or two of the ones here.

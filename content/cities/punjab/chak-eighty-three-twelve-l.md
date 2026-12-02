@@ -1,0 +1,5 @@
+## Prayer times in Chak Eighty Three Twelve L: Asr in both schools
+
+The prayer times on this page are worked out for Chak Eighty Three Twelve L itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. Travellers can use Burewala, the nearest city page about 19.1 km to the south-east, as a cross-check, since its times sit very close to the ones for Chak Eighty Three Twelve L. On Friday, Dhuhr is replaced by Jumu'ah, so check the Dhuhr entry as your starting point and then follow your local mosque, which sets its own congregation time.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. The timetable for Burewala, about 19.1 km to the south-east of Chak Eighty Three Twelve L, is the nearest second opinion if you ever doubt a time on this page.

@@ -1,0 +1,5 @@
+## Prayer times in Bakhri Ahmad Khan: reading the 30-day table
+
+The prayer times on this page are worked out for Bakhri Ahmad Khan itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. When you head towards Basti Aukharvand, around 4.6 km to the north-east, the prayer times stay almost the same as in Bakhri Ahmad Khan, and this page and that one together cover the whole trip. Three short windows are best avoided for prayer: just after sunrise, around midday before Dhuhr, and just before sunset, and the timetable makes each of them easy to spot.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. From Bakhri Ahmad Khan, the closest comparison is Basti Aukharvand, about 4.6 km to the north-east, and its times sit within a minute or two of the ones here.

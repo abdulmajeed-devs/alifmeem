@@ -1,0 +1,5 @@
+## Kaley Gujran Ramadan: a printed timetable for the kitchen wall
+
+Planning Ramadan in Kaley Gujran starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. The first Ashra covers the opening ten days, the second the middle ten, and the third the last ten, and the table marks them so the month's shape is visible at a glance. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement.
+
+A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day. That is the whole use of this page: the local Sehri and Iftar for Kaley Gujran, day by day, without borrowing another town's times.

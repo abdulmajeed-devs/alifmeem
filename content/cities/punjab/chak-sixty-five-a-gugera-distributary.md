@@ -1,0 +1,5 @@
+## Prayer times in Chak Sixty-five A Gugera Distributary: Qibla, Ishraq and the nafl windows
+
+Checking Chak Sixty-five A Gugera Distributary prayer times here means you are looking at times for this town, in central Punjab, instead of guessing from a timetable printed for somewhere else. Travellers can use Tibbi Jay Singh, the nearest city page about 6.5 km to the north, as a cross-check, since its times sit very close to the ones for Chak Sixty-five A Gugera Distributary. After sunrise, Ishraq begins a little later and Chasht follows in the late morning, giving two short nafl windows that fit easily into a working day.
+
+Isha stretches late into the night, which makes it the easiest prayer to fit around family time, provided it is not left until the last minutes. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. Anyone in Chak Sixty-five A Gugera Distributary can cross-check against Tibbi Jay Singh, roughly 6.5 km to the north, whenever a journey in that direction is planned.

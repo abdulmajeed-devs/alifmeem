@@ -1,0 +1,5 @@
+## Hazro City Ramadan: planning Sehri and Iftar for 2027
+
+Families in Hazro City who coordinate Iftar with relatives in Nartopa, about 2.5 km to the E, should compare the two towns' Iftar entries, because the time to open the fast belongs to each place. The middle of the month is usually the hardest stretch, when the new routine stops feeling new, so keeping the same Sehri and Iftar times from the table removes one decision a day. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid.
+
+Fasting while travelling has its own rulings, so anyone on a long journey from Hazro City during Ramadan should check the guidance on the namaz guide rather than improvising. Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Hazro City. Once the first fast is done, the table does the remembering, and each morning in Hazro City begins with the same small check.

@@ -1,0 +1,5 @@
+## Prayer times in Wana: the Fajr alarm and the neighbour's clock
+
+This page gives **Wana** its own prayer times, worked out by the Karachi method, so the Fajr and Maghrib you see here belong to this place and not to a larger town nearby. Travellers sometimes use the nearest big town as a shortcut, but Datta Khel, about 69.7 km to the north, still has its own Fajr and Maghrib. The Dhuhr window is wide, so a midday errand rarely costs a prayer, but Asr is easier to miss, and a glance at this page in the morning keeps the afternoon on track.
+
+The forbidden windows around sunrise, at midday before Dhuhr, and before sunset are marked on this page, and they are the short stretches when voluntary prayer is paused, not the times of the obligatory prayers themselves. The site caches each day's page until midnight Pakistan time, so the times you see in the morning are the same ones you will see in the evening, and they roll over automatically overnight. For Wana, the nearest comparison is Datta Khel, about 69.7 km to the north.

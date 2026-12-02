@@ -1,0 +1,5 @@
+## Ziarat Ramadan: the first fast and Sehri
+
+Ramadan 2027 in Ziarat is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted, so the exact start depends on the Ruet-e-Hilal announcement. Treat the 9 February date as the plan and keep the evening of 8 February open, in case the announcement brings the fast forward by a day. The first Sehri ends at Fajr, so set the alarm from the Sehri entry for that morning, and check the timetable again once the start is confirmed.
+
+Eid ul-Fitr follows the last fast in Ziarat, and its date depends on the moon sighting at the end of Ramadan, so the timetable's final days are the ones to watch for the announcement. Plan the Eid prayer, the family meal and any travel only after the sighting is confirmed, and keep the last evening free in case the announcement comes late. Fitrana is given before the Eid prayer, and its amount is announced closer to the time, so check for that announcement rather than guessing.

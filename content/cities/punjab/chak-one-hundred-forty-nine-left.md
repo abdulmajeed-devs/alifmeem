@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Forty Nine Left: a steady daily routine
+
+If you live in Chak One Hundred Forty Nine Left, this page is the one to check before Fajr, because its times are calculated for this exact place in central Punjab and not for the nearest big city. A short trip to Chak One Hundred Forty-one Nine Left, about 2.8 km to the north-west, needs no new timetable: the times for Chak One Hundred Forty Nine Left and for Chak One Hundred Forty-one Nine Left are close enough that one glance at either page is enough. Isha is the last of the five daily prayers, and Witr follows it, so an evening routine that starts with the Isha entry on this page covers both.
+
+Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. Anyone in Chak One Hundred Forty Nine Left can cross-check against Chak One Hundred Forty-one Nine Left, roughly 2.8 km to the north-west, whenever a journey in that direction is planned.

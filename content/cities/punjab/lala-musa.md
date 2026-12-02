@@ -1,0 +1,5 @@
+## Prayer times in Lala Musa: Hanafi and Shafi'i Asr, side by side
+
+Prayer times in Lala Musa are calculated for this exact place, not borrowed from the nearest big city, so the Fajr and Maghrib entries here are the ones to trust for Lala Musa itself. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset.
+
+Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Lala Musa may follow either one. Shia households in Lala Musa can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

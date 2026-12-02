@@ -1,0 +1,5 @@
+## Chak Five Hundred Seventy-five Ramadan: planning the first fast
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February 2027, with Monday 8 February as the possible earlier start once the moon sighting is announced. For Chak Five Hundred Seventy-five, the Ramadan timetable on this page lists Sehri and Iftar for each day of the month, calculated for this town in north-central Punjab rather than borrowed from a larger city. Travelling to Kot Shah Muhammad, roughly 2.8 km to the west, during Ramadan means checking that town's times too, since Sehri and Iftar shift slightly with the journey.
+
+The month is traditionally divided into three Ashras of ten days each, and the timetable marks them so the household can follow the month's progress at a glance. Drink water steadily between Iftar and Sehri rather than all at once, since the February nights give a good stretch of hours to rehydrate. If you fast in Chak Five Hundred Seventy-five but travel towards Kot Shah Muhammad, about 2.8 km to the west, check that town's timetable as well before sunset.

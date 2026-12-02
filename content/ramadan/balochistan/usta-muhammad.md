@@ -1,0 +1,5 @@
+## Usta Muhammad Ramadan: Jafria Sehri and Iftar
+
+The Ramadan timetable for Usta Muhammad carries a separate Jafria column, and followers of Fiqh Jafria should use that column for Sehri, Iftar and Maghrib throughout the month. Jafria Sehri ends at the same Fajr time, but Jafria Iftar comes a little after the Hanafi Iftar, once Maghrib has fully arrived, so the two Iftar times on the same row are not interchangeable. Families with both Hanafi and Jafria members can use the two columns side by side and open the fast at each person's own time, without confusion at the table.
+
+Not everyone in Usta Muhammad fasts every day of Ramadan, and the timetable is still useful for those who do not, because it gives the Sehri and Iftar times for the household around them. Travellers, the sick, and those who are pregnant or breastfeeding are exempt, and they make up the fasts later or give fidya where that applies, following the guidance of a scholar they trust. Children who are learning to fast can try a half day and open it at Dhuhr. The rest of the household can still use the same timetable for its own fasts.

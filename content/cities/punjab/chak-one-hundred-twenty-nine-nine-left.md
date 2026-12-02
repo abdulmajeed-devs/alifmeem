@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Twenty-nine -Nine Left: a steady daily routine
+
+Checking Chak One Hundred Twenty-nine -Nine Left prayer times here means you are looking at times for this town, in central Punjab, instead of guessing from a timetable printed for somewhere else. When you head towards Chak One Hundred Four -Nine Left, around 3.4 km to the north-east, the prayer times stay almost the same as in Chak One Hundred Twenty-nine -Nine Left, and this page and that one together cover the whole trip. The Qibla from Chak One Hundred Twenty-nine -Nine Left faces roughly west, and a compass or a phone app can confirm the direction from the exact spot where you stand to pray.
+
+Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. The timetable for Chak One Hundred Four -Nine Left, about 3.4 km to the north-east of Chak One Hundred Twenty-nine -Nine Left, is the nearest second opinion if you ever doubt a time on this page.

@@ -1,0 +1,5 @@
+## Prayer times in Faqirwali: keeping Fajr in winter
+
+The nearest other city page to Faqirwali is Harunabad, about 18.9 km to the NNE, yet Faqirwali has its own Fajr and Maghrib, and the difference between the two towns is worth checking before travelling. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone.
+
+Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Faqirwali may follow either one. Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

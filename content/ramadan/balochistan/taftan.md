@@ -1,0 +1,5 @@
+## Taftan Ramadan: Jafria Sehri and Iftar
+
+The Ramadan timetable for Taftan carries a separate Jafria column, and followers of Fiqh Jafria should use that column for Sehri, Iftar and Maghrib throughout the month. Jafria Sehri ends at the same Fajr time, but Jafria Iftar comes a little after the Hanafi Iftar, once Maghrib has fully arrived, so the two Iftar times on the same row are not interchangeable. Families with both Hanafi and Jafria members can use the two columns side by side and open the fast at each person's own time, without confusion at the table.
+
+Sehri in Taftan is not just a meal before dawn, it is the fuel for the whole fast, so it deserves more thought than a hurried snack at the last minute. Eat something slow and filling, drink water through the night rather than all at once, and finish eating a few minutes before Fajr so the fast begins calmly. In February the nights are cool, which makes the early rise easier, but the days still need the water and food taken at Sehri. The timetable's Sehri entry is the deadline, not the time to start eating.

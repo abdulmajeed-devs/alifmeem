@@ -1,0 +1,5 @@
+## Prayer times in Kalabagh: Fajr and Maghrib through the year
+
+In Kalabagh, northern Punjab, the prayer windows move with the seasons, so a time that felt right in summer will be wrong by winter, and the 30-day table below is the simple way to stay current. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early.
+
+A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

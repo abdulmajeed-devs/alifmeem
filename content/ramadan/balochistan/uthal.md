@@ -1,0 +1,5 @@
+## Uthal Ramadan: the first fast and Sehri
+
+Ramadan 2027 in Uthal is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted, so the exact start depends on the Ruet-e-Hilal announcement. Treat the 9 February date as the plan and keep the evening of 8 February open, in case the announcement brings the fast forward by a day. The first Sehri ends at Fajr, so set the alarm from the Sehri entry for that morning, and check the timetable again once the start is confirmed.
+
+Sehri in Uthal is not just a meal before dawn, it is the fuel for the whole fast, so it deserves more thought than a hurried snack at the last minute. Eat something slow and filling, drink water through the night rather than all at once, and finish eating a few minutes before Fajr so the fast begins calmly. In February the nights are cool, which makes the early rise easier, but the days still need the water and food taken at Sehri. The timetable's Sehri entry is the deadline, not the time to start eating.

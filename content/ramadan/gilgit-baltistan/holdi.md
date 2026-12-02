@@ -1,0 +1,5 @@
+## Holdi Ramadan: using the timetable through the month
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February, with Monday 8 February possible after moon sighting, and this page's table lists Sehri and Iftar for Holdi day by day. The Sehri entry is the time by which eating must stop, because it is tied to Fajr, and Iftar falls at Maghrib; the Jafria column gives the times for Fiqh Jafria. In northern Pakistan the February days are short, so the fasts here are shorter than in high summer, and the fast-length column shows how they grow day by day.
+
+February fasts are among the shorter ones of the year in northern Pakistan, and they lengthen a little as the month goes on, so the last days feel longer than the first. On a journey, use the Ramadan page of the town where you will be at sunset; Thagus is roughly 5.9 km south-east of here, and its Maghrib opens your fast that evening. After Isha, Taraweeh follows in the mosque, and the odd nights of the last ten days carry Laylat al-Qadr, which begins at Maghrib.

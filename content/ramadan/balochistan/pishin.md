@@ -1,0 +1,5 @@
+## Pishin Ramadan: Jafria Sehri and Iftar
+
+The Ramadan timetable for Pishin carries a separate Jafria column, and followers of Fiqh Jafria should use that column for Sehri, Iftar and Maghrib throughout the month. Jafria Sehri ends at the same Fajr time, but Jafria Iftar comes a little after the Hanafi Iftar, once Maghrib has fully arrived, so the two Iftar times on the same row are not interchangeable. Families with both Hanafi and Jafria members can use the two columns side by side and open the fast at each person's own time, without confusion at the table.
+
+Children in Pishin who are keeping their first fasts will find February a kinder month to start in, because the days are short and the fast ends in the early evening. Let a child try a full fast on a day when the family is at home, and a half fast on a school day, opening it at midday and trying again the next day. Praise the effort rather than the length, and keep the Iftar meal ready at the timetable's time so the first fast ends on a happy note.

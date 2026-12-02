@@ -1,0 +1,5 @@
+## Prayer times in Besima: Ishraq, Chasht and the forbidden windows
+
+Between sunrise and the start of Ishraq there is a short forbidden window in Besima, and the same applies just before sunset and around midday, so the times on this page are worth reading as windows, not just as single moments. Ishraq begins a little after sunrise, and Chasht runs from then until just before Dhuhr, which makes the late morning a good time for voluntary prayer. Do not pray during the forbidden minutes themselves. The page gives the sunrise and Dhuhr times you need to place those windows each day.
+
+Each prayer in Besima has a window, not just a starting minute, and knowing the end of the window is as useful as knowing the start. Fajr runs until sunrise, Dhuhr until Asr, Asr until sunset, Maghrib until Isha, and Isha until midnight and then Fajr. The times on this page mark the start of each window, so a prayer delayed by work or travel is still in time if it falls inside the window. Aim for the start, but do not panic if the start has passed, and do not delay until the window is nearly closed.

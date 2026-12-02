@@ -1,0 +1,5 @@
+## Hot Chat Ramadan: Iftar at sunset
+
+Iftar in Hot Chat is at Maghrib, when the sun has set, and the Iftar entry in the timetable is the time to open the fast, whether you are at home or on the road. If you expect to be travelling at sunset, look up the town where you plan to stop and use its Iftar time, because the sunset time shifts as you move across southern Balochistan. Keep dates and water within reach before Maghrib, so the fast can be opened at the right minute without having to search for them.
+
+Sehri in Hot Chat is not just a meal before dawn, it is the fuel for the whole fast, so it deserves more thought than a hurried snack at the last minute. Eat something slow and filling, drink water through the night rather than all at once, and finish eating a few minutes before Fajr so the fast begins calmly. In February the nights are cool, which makes the early rise easier, but the days still need the water and food taken at Sehri. The timetable's Sehri entry is the deadline, not the time to start eating.

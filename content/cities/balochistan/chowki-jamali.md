@@ -1,0 +1,5 @@
+## Prayer times in Chowki Jamali: setting a Fajr alarm
+
+The Fajr time on the Chowki Jamali page is the one to set an alarm by, and it is worth checking it the night before rather than trusting yesterday's time, because Fajr moves a little every day. In central Balochistan the change is gradual, so a time that worked last week can already be a minute or two out. Set the alarm a few minutes before Fajr, so there is time to wake properly, make wudu, and pray without rushing. The page rolls over at midnight Pakistan time, so the time you see in the evening is already tomorrow's time.
+
+Followers of Fiqh Jafria in Chowki Jamali will find their own Sehri, Iftar, Maghrib and Isha times on this page as well, calculated by the Jafari method, and they differ from the Hanafi times in a small but important way. Jafria Maghrib comes a little later, after the redness has left the eastern sky, and Jafria Iftar follows that Maghrib time rather than the sunset time. Check the Jafria column before breaking a fast or starting Maghrib, and do not mix the two columns in the same evening.

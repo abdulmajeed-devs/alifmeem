@@ -1,0 +1,5 @@
+## Prayer times in Khakhi: planning around the Jumu'ah break
+
+The nearest other city page to Khakhi is Dera Ghazi Khan, about 7.6 km to the NW, yet Khakhi has its own Fajr and Maghrib, and the difference between the two towns is worth checking before travelling. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself.
+
+Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Khakhi may follow either one. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. Keep this page bookmarked, and the question of when to pray in Khakhi is answered in a few seconds, every day of the year.

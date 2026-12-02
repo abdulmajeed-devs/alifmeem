@@ -1,0 +1,5 @@
+## Prayer times in Daurdad: Sehri, Asr and the day's rhythm
+
+Checking Daurdad prayer times here means you are looking at times for this town, in northern Punjab, instead of guessing from a timetable printed for somewhere else. If you are travelling, Akhori is the nearest city page, roughly 8.0 km to the south-west, and comparing its times with Daurdad shows how little the clock shifts over that short distance. The 30-day timetable below the main times lets you plan ahead, whether that means a Sehri alarm for next week or an Iftar plan for a family gathering.
+
+During the winter months the gap between Maghrib and Isha shortens, so an evening plan that works in summer may need to move earlier in December. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. From Daurdad, the closest comparison is Akhori, about 8.0 km to the south-west, and its times sit within a minute or two of the ones here.

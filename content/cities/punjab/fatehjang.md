@@ -1,0 +1,5 @@
+## Prayer times in Fatehjang: the forbidden windows, in plain words
+
+The nearest other city page to Fatehjang is Dhari Rai Ditta, about 18.5 km to the SSE, yet Fatehjang has its own Fajr and Maghrib, and the difference between the two towns is worth checking before travelling. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry. For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself.
+
+In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Fatehjang may follow either one. Used daily, this page is simply the local answer for Fatehjang: today's times first, the month below, and the method stated plainly.

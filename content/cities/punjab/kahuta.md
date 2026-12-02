@@ -1,0 +1,5 @@
+## Prayer times in Kahuta: when the mosque timetable differs
+
+The prayer times for Kahuta on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr.
+
+Travelling from Kahuta towards Sharifabad means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Kahuta may follow either one. If anything on this page looks different from the mosque's board, the difference is usually the mosque's own margin, and the prayer window here is the underlying time.

@@ -1,0 +1,5 @@
+## Prayer times in Jalalpur Pirwala: Qibla and the prayer windows
+
+The prayer times for Jalalpur Pirwala on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. New visitors sometimes use a neighbouring town's times out of habit, but Jalalpur Pirwala has its own page for a reason, and the nearest alternative, Shahr Sultan, is 20.9 km away. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. Keep this page bookmarked, and the question of when to pray in Jalalpur Pirwala is answered in a few seconds, every day of the year.

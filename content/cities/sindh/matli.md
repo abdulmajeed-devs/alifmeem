@@ -1,0 +1,5 @@
+## Prayer times in Matli: Fiqh Jafria times for this town
+
+Readers who follow Fiqh Jafria will find their own times on this page for Matli, alongside the Hanafi times. The Jafria Sehri ends, Maghrib and Isha are calculated separately, and Maghrib in particular comes a little after sunset, so reading the Hanafi Maghrib by mistake would end the fast or start the prayer too early. Use the Jafria column for Matli in southern Sindh if that is the practice you follow, and keep it in mind when family members follow different fiqh. If you travel, Tando Muhammad Khan is the nearest city page, around 15.0 km to the north-west.
+
+The rest of the day, Fajr, sunrise, Dhuhr and Asr, is shared in the same timetable, so one page serves the whole household. During Ramadan the Jafria Sehri and Iftar times matter most, and the Ramadan page for Matli carries both sets of times side by side. For Matli, that is the point of this page, with Tando Muhammad Khan about 15.0 km to the north-west as the nearest other timetable.

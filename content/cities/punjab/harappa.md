@@ -1,0 +1,5 @@
+## Prayer times in Harappa: keeping Fajr in winter
+
+In Harappa, central Punjab, the prayer windows move with the seasons, so a time that felt right in summer will be wrong by winter, and the 30-day table below is the simple way to stay current. The Qibla from Harappa faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins.
+
+If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Used daily, this page is simply the local answer for Harappa: today's times first, the month below, and the method stated plainly.

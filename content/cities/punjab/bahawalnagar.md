@@ -1,0 +1,5 @@
+## Prayer times in Bahawalnagar: the short Maghrib window
+
+For anyone in Bahawalnagar, the times above are the local answer: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha are all calculated for this town's position. A short trip to Dinan Bashnoian Wala, about 25.9 km to the south, needs no new timetable: the times for Bahawalnagar and for Dinan Bashnoian Wala are close enough that one glance at either page is enough. The Qibla from Bahawalnagar faces roughly west, and a compass or a phone app can confirm the direction from the exact spot where you stand to pray.
+
+When Asr approaches, remember that the Hanafi time comes later than the Shafi'i one, and the page shows both so nobody has to convert between them. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. The timetable for Dinan Bashnoian Wala, about 25.9 km to the south of Bahawalnagar, is the nearest second opinion if you ever doubt a time on this page.

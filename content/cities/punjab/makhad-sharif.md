@@ -1,0 +1,5 @@
+## Prayer times in Makhad Sharif: the forbidden windows, in plain words
+
+Anyone searching for namaz time in Makhad Sharif usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Makhad Sharif may follow either one.
+
+Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

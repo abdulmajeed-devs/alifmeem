@@ -1,0 +1,5 @@
+## Jalalpur Sharif Ramadan: the three Ashras, week by week
+
+February fasts in Jalalpur Sharif are kinder than summer ones, since the days are short, but Sehri still needs an alarm, because Fajr comes early and the window to eat and drink closes with it. The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day. The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations.
+
+Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement. Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. That is the whole use of this page: the local Sehri and Iftar for Jalalpur Sharif, day by day, without borrowing another town's times.

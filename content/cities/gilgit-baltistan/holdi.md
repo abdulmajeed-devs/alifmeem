@@ -1,0 +1,5 @@
+## Prayer times in Holdi: reading the times for a town off the main road
+
+Start with the table at the top of this page: it lists Fajr through Isha for Holdi today, worked out by the Karachi method, and it changes every day, so a time memorised last week will already be a minute or two out. Fajr matters most before dawn, because Sehri ends when it begins, while Maghrib marks both Iftar and the evening prayer. If you are on the road, the nearest city page is Thagus, roughly 5.9 km south-east of here, and its Fajr and Maghrib will differ slightly, so use that page once you arrive.
+
+Asr is shown both ways here: the Hanafi time first, with the Shafi'i time alongside it, so follow whichever your household or mosque uses. The Qibla from Holdi is about 257 degrees, roughly west, and the short forbidden windows fall just after Fajr until shortly after sunrise, briefly before Dhuhr, and in the last minutes before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

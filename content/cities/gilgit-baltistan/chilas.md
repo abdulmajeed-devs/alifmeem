@@ -1,0 +1,5 @@
+## Prayer times in Chilas: reading the times for a town off the main road
+
+Today's times for Chilas are on the table above, from Fajr to Isha, calculated by the Karachi method and refreshed daily at midnight Pakistan time. Because the times move a little every day, check the page on the day itself rather than relying on a timetable printed weeks ago. The nearest city page is Bunji, about 54.3 km to the north-east; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so. Chilas sits in Gilgit-Baltistan at about 35.4 degrees north, so its winter days run shorter than the plains further south.
+
+Asr is shown both ways here: the Hanafi time first, with the Shafi'i time alongside it, so follow whichever your household or mosque uses. The Qibla from Chilas is about 254 degrees, roughly west, and the short forbidden windows fall just after Fajr until shortly after sunrise, briefly before Dhuhr, and in the last minutes before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

@@ -1,0 +1,5 @@
+## Prayer times in Hazro City: Fajr and Maghrib through the year
+
+Life in Hazro City runs on the same five daily prayers as everywhere in Punjab, and this page gives the local times for Hazro City in northern Punjab so there is no need to guess from another town's timetable. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early.
+
+A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. For Hazro City, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

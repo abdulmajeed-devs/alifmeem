@@ -1,0 +1,5 @@
+## Prayer times in Chak Ninety-nine -Six Right: Fajr first, everything after it
+
+If you live in Chak Ninety-nine -Six Right, this page is the one to check before Fajr, because its times are calculated for this exact place in central Punjab and not for the nearest big city. Travellers can use Chak One Hundred Thirty-two -Nine Left, the nearest city page about 1.8 km to the south-east, as a cross-check, since its times sit very close to the ones for Chak Ninety-nine -Six Right. Your local mosque may set its congregation a few minutes after the times shown here, so use this page for the prayer window and the mosque for the congregation.
+
+When Asr approaches, remember that the Hanafi time comes later than the Shafi'i one, and the page shows both so nobody has to convert between them. This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. Anyone in Chak Ninety-nine -Six Right can cross-check against Chak One Hundred Thirty-two -Nine Left, roughly 1.8 km to the south-east, whenever a journey in that direction is planned.

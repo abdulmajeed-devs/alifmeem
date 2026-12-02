@@ -1,0 +1,5 @@
+## Prayer times in Lakhra: Hanafi and Shafi'i Asr
+
+This page shows two Asr times for Lakhra because the Hanafi and Shafi'i calculations differ, and the gap between them is the practical point to understand. The Hanafi Asr comes later, when the shadow is twice the length of the object, while the Shafi'i Asr comes earlier, at one shadow length. If you follow the Hanafi school, use the later time; if you follow the Shafi'i school, use the earlier one. Either way, pray Asr before the sun turns low and yellow, and do not leave it until the last few minutes.
+
+Compared with Uthal, about 18.2 km to the east, the times in Lakhra differ by only a minute or two on most days, which is why the two pages can look almost the same. That small difference is still real, and it comes from the different positions of the two places under the same sun. When you are in Lakhra, use the Lakhra page; when you are in Uthal, use theirs. Switching pages at the town boundary is a small habit, and it keeps Fajr and Maghrib exact wherever you happen to be.

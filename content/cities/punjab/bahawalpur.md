@@ -1,0 +1,5 @@
+## Prayer times in Bahawalpur: prayer times for travellers
+
+The prayer times on this page are worked out for Bahawalpur itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. When you head towards Samasatta, around 13.8 km to the south-west, the prayer times stay almost the same as in Bahawalpur, and this page and that one together cover the whole trip. Asr is shown with the Hanafi time first, and the Shafi'i time beside it, so followers of either school can read the same page and each take the time they follow.
+
+When Asr approaches, remember that the Hanafi time comes later than the Shafi'i one, and the page shows both so nobody has to convert between them. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. Anyone in Bahawalpur can cross-check against Samasatta, roughly 13.8 km to the south-west, whenever a journey in that direction is planned.

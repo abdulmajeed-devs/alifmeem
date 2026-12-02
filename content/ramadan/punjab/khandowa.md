@@ -1,0 +1,5 @@
+## Khandowa Ramadan: travelling at sunset during Ramadan
+
+For anyone in Khandowa preparing for Ramadan 2027, this page is the local timetable: Sehri and Iftar for every day, the Jafria column alongside the Hanafi one, and the fast length for each roza. Fasting while travelling has its own rulings, so anyone on a long journey from Khandowa during Ramadan should check the guidance on the namaz guide rather than improvising. The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations.
+
+A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. The first Ashra covers the opening ten days, the second the middle ten, and the third the last ten, and the table marks them so the month's shape is visible at a glance. Once the first fast is done, the table does the remembering, and each morning in Khandowa begins with the same small check.

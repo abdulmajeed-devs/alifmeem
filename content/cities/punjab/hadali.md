@@ -1,0 +1,5 @@
+## Prayer times in Hadali: Tahajjud, Ishraq and Chasht
+
+For anyone in Hadali, in central Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. Travelling from Hadali towards Jauharabad means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop.
+
+Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Hadali may follow either one. For Hadali, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

@@ -1,0 +1,5 @@
+## Prayer times in Basti Dosa: Qibla, Ishraq and the nafl windows
+
+The prayer times on this page are worked out for Basti Dosa itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. The closest other city page is Pakki Shagwanwali, about 0.4 km to the north-east, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. Set your Sehri alarm from the Fajr entry, not from the time the mosque loudspeaker usually sounds, because the fast must end before Fajr begins, and the Fajr time here is the one that counts.
+
+Isha stretches late into the night, which makes it the easiest prayer to fit around family time, provided it is not left until the last minutes. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. From Basti Dosa, the closest comparison is Pakki Shagwanwali, about 0.4 km to the north-east, and its times sit within a minute or two of the ones here.

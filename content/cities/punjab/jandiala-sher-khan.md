@@ -1,0 +1,5 @@
+## Prayer times in Jandiala Sher Khan: planning around the Jumu'ah break
+
+Jandiala Sher Khan lies about 14 km from Sheikhupura, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Jandiala Sher Khan rather than copying Sheikhupura's. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset.
+
+Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Jandiala Sher Khan may follow either one. For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. For Jandiala Sher Khan, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

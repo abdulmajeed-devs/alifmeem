@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Eighty-five A Nine Left: reading the 30-day table
+
+If you live in Chak One Hundred Eighty-five A Nine Left, this page is the one to check before Fajr, because its times are calculated for this exact place in central Punjab and not for the nearest big city. Travellers can use Chak One Hundred Forty-two Nine Left, the nearest city page about 2.3 km to the south-east, as a cross-check, since its times sit very close to the ones for Chak One Hundred Eighty-five A Nine Left. Three short windows are best avoided for prayer: just after sunrise, around midday before Dhuhr, and just before sunset, and the timetable makes each of them easy to spot.
+
+Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. From Chak One Hundred Eighty-five A Nine Left, the closest comparison is Chak One Hundred Forty-two Nine Left, about 2.3 km to the south-east, and its times sit within a minute or two of the ones here.

@@ -1,0 +1,5 @@
+## Prayer times in Dina: what the timetable means for your day
+
+Start with the table at the top of this page: it lists Fajr through Isha for Dina today, worked out by the Karachi method, and it changes every day, so a time memorised last week will already be a minute or two out. Fajr matters most before dawn, because Sehri ends when it begins, while Maghrib marks both Iftar and the evening prayer. The nearest city page is Khukha, about 5.7 km to the south-west; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so.
+
+Asr is shown both ways here: the Hanafi time first, with the Shafi'i time alongside it, so follow whichever your household or mosque uses. The Qibla from Dina is about 257 degrees, roughly west, and the short forbidden windows fall just after Fajr until shortly after sunrise, briefly before Dhuhr, and in the last minutes before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

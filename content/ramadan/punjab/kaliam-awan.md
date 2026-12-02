@@ -1,0 +1,5 @@
+## Kaliam Awan Ramadan: travelling at sunset during Ramadan
+
+The Ramadan timetable for Kaliam Awan gives a Sehri and Iftar entry for every fast, with Hanafi times and a separate Jafria column, so each household can use the row it follows. A shared family timetable, one copy on the fridge and one on the phone, keeps everyone in Kaliam Awan on the same Sehri and Iftar, even when work and school split the day. The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day.
+
+For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

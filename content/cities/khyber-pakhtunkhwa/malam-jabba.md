@@ -1,0 +1,5 @@
+## Prayer times in Malam Jabba: the Fajr alarm and the neighbour's clock
+
+This page gives **Malam Jabba** its own prayer times, worked out by the Karachi method, so the Fajr and Maghrib you see here belong to this place and not to a larger town nearby. Travellers sometimes use the nearest big town as a shortcut, but Aloch, about 12.3 km to the south-east, still has its own Fajr and Maghrib. Set the Fajr alarm from this page the night before, and give yourself a small margin, because Fajr moves earlier or later through the year and yesterday's time is already out of date.
+
+The forbidden windows around sunrise, at midday before Dhuhr, and before sunset are marked on this page, and they are the short stretches when voluntary prayer is paused, not the times of the obligatory prayers themselves. The site caches each day's page until midnight Pakistan time, so the times you see in the morning are the same ones you will see in the evening, and they roll over automatically overnight. For Malam Jabba, the nearest comparison is Aloch, about 12.3 km to the south-east.

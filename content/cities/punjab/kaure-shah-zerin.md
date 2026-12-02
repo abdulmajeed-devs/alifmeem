@@ -1,0 +1,5 @@
+## Prayer times in Kaure Shah Zerin: planning around the Jumu'ah break
+
+For anyone in Kaure Shah Zerin, in central Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr.
+
+The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. That is the whole point of a city page like this one: the right times for Kaure Shah Zerin, without borrowing them from somewhere else.

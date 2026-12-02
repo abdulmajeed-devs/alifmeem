@@ -1,0 +1,5 @@
+## Prayer times in Ghorghushti: a calm daily routine around the five prayers
+
+The prayer times for Ghorghushti on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset.
+
+Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Ghorghushti may follow either one. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

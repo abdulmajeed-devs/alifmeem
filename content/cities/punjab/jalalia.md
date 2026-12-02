@@ -1,0 +1,5 @@
+## Prayer times in Jalalia: keeping Fajr in winter
+
+For anyone in Jalalia, in northern Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. New visitors sometimes use a neighbouring town's times out of habit, but Jalalia has its own page for a reason, and the nearest alternative, Shinka, is 1.6 km away. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry. That is the whole point of a city page like this one: the right times for Jalalia, without borrowing them from somewhere else.

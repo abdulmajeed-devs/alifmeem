@@ -1,0 +1,5 @@
+## Kot Shah Muhammad Ramadan: Iftar plans when family is in Chak Five Hundred Seventy-five
+
+For Kot Shah Muhammad, in central Punjab, Ramadan 2027 falls in February, which makes the fasts among the shorter ones of the year, with Sehri in the early morning and Iftar in the early evening. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. The Sehri and Iftar duas are linked from this page, and reading them at the table is a small habit that marks the start and the end of each fast.
+
+The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid. With the timetable in hand, Ramadan in Kot Shah Muhammad is a matter of reading the day's row each morning and letting the rest of the day follow.

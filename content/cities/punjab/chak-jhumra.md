@@ -1,0 +1,5 @@
+## Prayer times in Chak Jhumra: the Hanafi and Shafi'i Asr times
+
+Checking Chak Jhumra prayer times here means you are looking at times for this town, in north-central Punjab, instead of guessing from a timetable printed for somewhere else. A short trip to Khurarianwala, about 11.1 km to the south-east, needs no new timetable: the times for Chak Jhumra and for Khurarianwala are close enough that one glance at either page is enough. Isha is the last of the five daily prayers, and Witr follows it, so an evening routine that starts with the Isha entry on this page covers both.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. Anyone in Chak Jhumra can cross-check against Khurarianwala, roughly 11.1 km to the south-east, whenever a journey in that direction is planned.

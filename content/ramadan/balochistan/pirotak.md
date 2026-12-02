@@ -1,0 +1,5 @@
+## Pirotak Ramadan: Taraweeh after Isha
+
+After Iftar in Pirotak, Taraweeh begins after the Isha prayer, and the Isha time in the timetable is the point from which the evening's prayers run. Eating a light Iftar makes it easier to stand for Taraweeh, while a heavy meal makes the same prayers feel long, so the timetable and the meal are worth planning together. The mosque sets its own Taraweeh start, usually a little after Isha, so check the local announcement as well as the time on this page. A short rest between Iftar and Isha helps most people.
+
+When Ramadan ends in Pirotak, the timetable's job is not quite finished, because the six fasts of Shawwal follow, and the same Sehri and Iftar pattern applies to them. Those fasts can be kept on any six days of Shawwal, together or apart, and Mondays and Thursdays are a natural choice for many people. Use the Pirotak prayer-times page for the Sehri and Iftar times in Shawwal, since the Ramadan timetable itself stops at Eid. Keeping a few voluntary fasts after Ramadan is a gentle way to hold on to the month's habits.

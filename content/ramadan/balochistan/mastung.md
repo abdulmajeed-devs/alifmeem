@@ -1,0 +1,5 @@
+## Mastung Ramadan: Laylat al-Qadr and the odd nights
+
+The odd nights of the last ten days of Ramadan are the nights to keep free in Mastung, because Laylat al-Qadr falls on one of them, and each night begins at Maghrib. The timetable marks the odd nights, so you can see them in advance and arrange work and sleep around them. Spend those nights in prayer and recitation rather than in ordinary evening plans, and rest during the day so the night itself can be used well. The exact night is not known, which is why all five odd nights are worth the effort.
+
+An Iftar shared with family in Mastung works best when the time is agreed in advance, because everyone arrives hungry and the moment itself is short. Cook and set the table before Maghrib, keep the dates and water ready, and open the fast together at the Iftar time in the timetable. If relatives are joining by phone from another town, remember their Iftar may fall a minute or two earlier or later, so let them eat at their own time and call once everyone has broken the fast.

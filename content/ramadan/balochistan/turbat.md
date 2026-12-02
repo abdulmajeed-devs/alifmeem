@@ -1,0 +1,5 @@
+## Turbat Ramadan: Jafria Sehri and Iftar
+
+The Ramadan timetable for Turbat carries a separate Jafria column, and followers of Fiqh Jafria should use that column for Sehri, Iftar and Maghrib throughout the month. Jafria Sehri ends at the same Fajr time, but Jafria Iftar comes a little after the Hanafi Iftar, once Maghrib has fully arrived, so the two Iftar times on the same row are not interchangeable. Families with both Hanafi and Jafria members can use the two columns side by side and open the fast at each person's own time, without confusion at the table.
+
+An Iftar shared with family in Turbat works best when the time is agreed in advance, because everyone arrives hungry and the moment itself is short. Cook and set the table before Maghrib, keep the dates and water ready, and open the fast together at the Iftar time in the timetable. If relatives are joining by phone from another town, remember their Iftar may fall a minute or two earlier or later, so let them eat at their own time and call once everyone has broken the fast. The evening after Iftar is then free for prayer and rest.

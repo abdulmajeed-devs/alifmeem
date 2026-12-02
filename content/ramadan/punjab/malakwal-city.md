@@ -1,0 +1,5 @@
+## Malakwal City Ramadan: Eid ul-Fitr after the month ends
+
+In Malakwal City, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid.
+
+The middle of the month is usually the hardest stretch, when the new routine stops feeling new, so keeping the same Sehri and Iftar times from the table removes one decision a day. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. Check the start date when the moon is sighted, then follow the table, and the month in Malakwal City will run on its own local times.

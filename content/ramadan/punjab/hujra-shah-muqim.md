@@ -1,0 +1,5 @@
+## Hujra Shah Muqim Ramadan: odd nights and Laylat al-Qadr
+
+For Hujra Shah Muqim, in central Punjab, Ramadan 2027 falls in February, which makes the fasts among the shorter ones of the year, with Sehri in the early morning and Iftar in the early evening. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement. The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations.
+
+Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

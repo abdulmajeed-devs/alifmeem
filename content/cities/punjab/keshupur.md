@@ -1,0 +1,5 @@
+## Prayer times in Keshupur: keeping Fajr in winter
+
+Keshupur sits in central Punjab, and its prayer times follow the same Karachi method used across the site, with Fajr and Isha calculated at 18 degrees below the horizon. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone.
+
+Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Keshupur may follow either one. That is the whole point of a city page like this one: the right times for Keshupur, without borrowing them from somewhere else.

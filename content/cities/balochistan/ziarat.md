@@ -1,0 +1,5 @@
+## Prayer times in Ziarat: Ishraq, Chasht and the forbidden windows
+
+Between sunrise and the start of Ishraq there is a short forbidden window in Ziarat, and the same applies just before sunset and around midday, so the times on this page are worth reading as windows, not just as single moments. Ishraq begins a little after sunrise, and Chasht runs from then until just before Dhuhr, which makes the late morning a good time for voluntary prayer. Do not pray during the forbidden minutes themselves. The page gives the sunrise and Dhuhr times you need to place those windows each day.
+
+Outside Ramadan, the Sehri and Iftar times for Ziarat are still useful for voluntary fasts, such as Mondays and Thursdays or the white days in the middle of the month. Sehri ends at Fajr, so the Fajr time on this page is the last moment to finish eating and drinking, and Iftar is at Maghrib. A fast kept on a hot day in northern Balochistan needs water and rest planned around the heat, so look at the Maghrib time in advance and keep the evening free. The same page serves for every fast of the year.

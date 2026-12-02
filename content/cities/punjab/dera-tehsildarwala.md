@@ -1,0 +1,5 @@
+## Prayer times in Dera Tehsildarwala: Qibla, Ishraq and the nafl windows
+
+This page gives Dera Tehsildarwala its own prayer times, calculated for this town in southern Punjab, so you do not have to adjust a neighbouring city's timetable by guesswork. A short trip to Hasilpur, about 4.6 km to the east, needs no new timetable: the times for Dera Tehsildarwala and for Hasilpur are close enough that one glance at either page is enough. Set your Sehri alarm from the Fajr entry, not from the time the mosque loudspeaker usually sounds, because the fast must end before Fajr begins, and the Fajr time here is the one that counts.
+
+When Asr approaches, remember that the Hanafi time comes later than the Shafi'i one, and the page shows both so nobody has to convert between them. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. From Dera Tehsildarwala, the closest comparison is Hasilpur, about 4.6 km to the east, and its times sit within a minute or two of the ones here.

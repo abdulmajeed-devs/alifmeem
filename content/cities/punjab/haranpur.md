@@ -1,0 +1,5 @@
+## Prayer times in Haranpur: Jafria times for Shia households
+
+In Haranpur, northern Punjab, the prayer windows move with the seasons, so a time that felt right in summer will be wrong by winter, and the 30-day table below is the simple way to stay current. The Qibla from Haranpur faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset.
+
+After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. Used daily, this page is simply the local answer for Haranpur: today's times first, the month below, and the method stated plainly.

@@ -1,0 +1,5 @@
+## Prayer times in Arif Wala: Tahajjud and the night prayer
+
+Tahajjud in Arif Wala is prayed in the last part of the night, before Fajr begins, and the Fajr time on this page tells you exactly when that window closes. Waking an hour before Fajr usually leaves enough time for a short Tahajjud and then Fajr itself, without cutting into the night too deeply. In the longer nights of winter the window is generous, while in summer it is shorter, so the same habit needs an earlier alarm. Set the alarm by the Fajr time shown here, and work backwards from it.
+
+Compared with Bela, about 11.0 km to the south, the times in Arif Wala differ by only a minute or two on most days, which is why the two pages can look almost the same. That small difference is still real, and it comes from the different positions of the two places under the same sun. When you are in Arif Wala, use the Arif Wala page; when you are in Bela, use theirs. Switching pages at the town boundary is a small habit, and it keeps Fajr and Maghrib exact wherever you happen to be.

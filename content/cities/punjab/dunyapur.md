@@ -1,0 +1,5 @@
+## Prayer times in Dunyapur: Fajr and Maghrib through the year
+
+Anyone searching for namaz time in Dunyapur usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. For Dunyapur, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

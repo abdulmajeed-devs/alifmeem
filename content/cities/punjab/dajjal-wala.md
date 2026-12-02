@@ -1,0 +1,5 @@
+## Prayer times in Dajjal wala: the short Maghrib window
+
+The prayer times on this page are worked out for Dajjal wala itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. A short trip to Taragar wala, about 1.4 km to the west, needs no new timetable: the times for Dajjal wala and for Taragar wala are close enough that one glance at either page is enough. The Qibla from Dajjal wala faces roughly west, and a compass or a phone app can confirm the direction from the exact spot where you stand to pray.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. The timetable for Taragar wala, about 1.4 km to the west of Dajjal wala, is the nearest second opinion if you ever doubt a time on this page.

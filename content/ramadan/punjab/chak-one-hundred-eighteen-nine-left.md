@@ -1,0 +1,5 @@
+## Chak One Hundred Eighteen Nine Left Ramadan: Iftar on time, every evening
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February 2027, with Monday 8 February as the possible earlier start once the moon sighting is announced. This timetable gives Chak One Hundred Eighteen Nine Left its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. If relatives fast in Chak One Hundred Seventeen Nine Left, about 3.2 km to the north-east, compare the two towns' Iftar entries before agreeing on a phone call, because each place opens its fast at its own Maghrib.
+
+Taraweeh follows Isha each night of Ramadan, so the Isha entry on the timetable also sets the start of the evening prayers at the mosque. A light Sehri with dates, bread and water is easier to manage before Fajr than a heavy meal eaten in a hurry. Households in Chak One Hundred Eighteen Nine Left can compare with Chak One Hundred Seventeen Nine Left, roughly 3.2 km to the north-east, before agreeing on a shared Iftar time with relatives there.

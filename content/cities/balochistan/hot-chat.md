@@ -1,0 +1,5 @@
+## Prayer times in Hot Chat: Hanafi and Shafi'i Asr
+
+This page shows two Asr times for Hot Chat because the Hanafi and Shafi'i calculations differ, and the gap between them is the practical point to understand. The Hanafi Asr comes later, when the shadow is twice the length of the object, while the Shafi'i Asr comes earlier, at one shadow length. If you follow the Hanafi school, use the later time; if you follow the Shafi'i school, use the earlier one. Either way, pray Asr before the sun turns low and yellow, and do not leave it until the last few minutes.
+
+Followers of Fiqh Jafria in Hot Chat will find their own Sehri, Iftar, Maghrib and Isha times on this page as well, calculated by the Jafari method, and they differ from the Hanafi times in a small but important way. Jafria Maghrib comes a little later, after the redness has left the eastern sky, and Jafria Iftar follows that Maghrib time rather than the sunset time. Check the Jafria column before breaking a fast or starting Maghrib, and do not mix the two columns in the same evening.

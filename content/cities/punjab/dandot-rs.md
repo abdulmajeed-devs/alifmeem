@@ -1,0 +1,5 @@
+## Prayer times in Dandot RS: reading the 30-day table
+
+The prayer times on this page are worked out for Dandot RS itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. If you are travelling, Dandot is the nearest city page, roughly 2.4 km to the north-west, and comparing its times with Dandot RS shows how little the clock shifts over that short distance. Three short windows are best avoided for prayer: just after sunrise, around midday before Dhuhr, and just before sunset, and the timetable makes each of them easy to spot.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. From Dandot RS, the closest comparison is Dandot, about 2.4 km to the north-west, and its times sit within a minute or two of the ones here.

@@ -1,0 +1,5 @@
+## Prayer times in Karor: Tahajjud, Ishraq and Chasht
+
+For anyone in Karor, in central Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect.
+
+The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset. Once the routine is set, the five prayers mark the day in Karor the same way they do everywhere else in Punjab, quietly and on time.

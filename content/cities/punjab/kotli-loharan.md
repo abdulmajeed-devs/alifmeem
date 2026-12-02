@@ -1,0 +1,5 @@
+## Prayer times in Kotli Loharan: a calm daily routine around the five prayers
+
+Kotli Loharan lies about 11 km from Sialkot, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Kotli Loharan rather than copying Sialkot's. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early.
+
+Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

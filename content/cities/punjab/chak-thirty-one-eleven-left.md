@@ -1,0 +1,5 @@
+## Prayer times in Chak Thirty-one -Eleven Left: planning the week ahead
+
+Checking Chak Thirty-one -Eleven Left prayer times here means you are looking at times for this town, in central Punjab, instead of guessing from a timetable printed for somewhere else. The nearest city page, Chichawatni, lies about 11.8 km to the north of Chak Thirty-one -Eleven Left, so a journey in that direction rarely changes the prayer times by more than a minute or two. Tahajjud is prayed in the last part of the night, before Fajr, so the Fajr and Isha entries together frame the window in which it can be offered.
+
+A useful habit is to set two alarms for Fajr, one a few minutes before the time shown, so there is room for wudu without rushing. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. The timetable for Chichawatni, about 11.8 km to the north of Chak Thirty-one -Eleven Left, is the nearest second opinion if you ever doubt a time on this page.

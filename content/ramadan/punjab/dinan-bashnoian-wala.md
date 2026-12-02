@@ -1,0 +1,5 @@
+## Dinan Bashnoian Wala Ramadan: a month planned from one page
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. The Ramadan table for Dinan Bashnoian Wala covers every fast of the month, with Sehri ending before Fajr and Iftar at Maghrib, both set to this town's own times. If relatives fast in Dunga Bunga, about 2.8 km to the south-west, compare the two towns' Iftar entries before agreeing on a phone call, because each place opens its fast at its own Maghrib.
+
+Taraweeh follows Isha each night of Ramadan, so the Isha entry on the timetable also sets the start of the evening prayers at the mosque. Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. If you fast in Dinan Bashnoian Wala but travel towards Dunga Bunga, about 2.8 km to the south-west, check that town's timetable as well before sunset.

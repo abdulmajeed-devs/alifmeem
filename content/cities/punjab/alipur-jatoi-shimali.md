@@ -1,0 +1,5 @@
+## Prayer times in Alipur: winter and summer prayer times
+
+If you live in Alipur, this page is the one to check before Fajr, because its times are calculated for this exact place in southern Punjab and not for the nearest big city. The nearest city page, Jatoi Shimali, lies about 16.4 km to the north-west of Alipur, so a journey in that direction rarely changes the prayer times by more than a minute or two. Through the year the times move with the seasons: in June the days are longest, so Fajr comes earliest and Maghrib latest, and in December the pattern turns around.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. The timetable for Jatoi Shimali, about 16.4 km to the north-west of Alipur, is the nearest second opinion if you ever doubt a time on this page.

@@ -1,0 +1,5 @@
+## Lala Musa Ramadan: the first fast and the last ten days
+
+Planning Ramadan in Lala Musa starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing.
+
+The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day. Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

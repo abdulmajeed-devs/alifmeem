@@ -1,0 +1,5 @@
+## Guliana Ramadan: Taraweeh after Isha
+
+Families in Guliana who coordinate Iftar with relatives in Bhagwal, about 2.3 km to the NNW, should compare the two towns' Iftar entries, because the time to open the fast belongs to each place. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes.
+
+Set the Sehri alarm from the table, not from yesterday's time, because the Sehri end moves a little each morning and a single minute matters at the close of the fast. The middle of the month is usually the hardest stretch, when the new routine stops feeling new, so keeping the same Sehri and Iftar times from the table removes one decision a day. Ramadan rewards a steady routine, and a printed timetable for Guliana is the simplest way to keep one.

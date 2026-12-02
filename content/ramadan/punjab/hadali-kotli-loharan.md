@@ -1,0 +1,5 @@
+## Hadali Ramadan: the shorter February fasts
+
+For Hadali, in northern Punjab, Ramadan 2027 falls in February, which makes the fasts among the shorter ones of the year, with Sehri in the early morning and Iftar in the early evening. Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Hadali. Laylat al-Qadr is sought in the odd nights of the last ten days, and each of those nights begins at Maghrib, so the Iftar entry doubles as the start of the night's worship.
+
+Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

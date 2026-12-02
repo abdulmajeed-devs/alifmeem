@@ -1,0 +1,5 @@
+## Prayer times in Dinga: using the timetable well
+
+For anyone in Dinga, the times above are the local answer: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha are all calculated for this town's position. The closest other city page is Amra Kalan, about 5.4 km to the north-west, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. Set your Sehri alarm from the Fajr entry, not from the time the mosque loudspeaker usually sounds, because the fast must end before Fajr begins, and the Fajr time here is the one that counts.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. From Dinga, the closest comparison is Amra Kalan, about 5.4 km to the north-west, and its times sit within a minute or two of the ones here.

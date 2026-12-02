@@ -1,0 +1,5 @@
+## Prayer times in Jahanian: Hanafi and Shafi'i Asr, side by side
+
+Anyone searching for namaz time in Jahanian usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins.
+
+Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset. That is the whole point of a city page like this one: the right times for Jahanian, without borrowing them from somewhere else.

@@ -1,0 +1,5 @@
+## Zhob Ramadan: how the fast length changes
+
+The fast in Zhob is shortest at the start of Ramadan 2027 and grows a little longer as February turns towards March, because the days are lengthening at that time of year. The timetable shows the fast length for every day, so you can see the change coming instead of feeling it as a surprise in the second week. Plan the heavier meals for Sehri and Iftar in the later days, when the gap between them is wider, and keep water nearby in the evening. The longest fasts of the month are still far shorter than a summer fast.
+
+An Iftar shared with family in Zhob works best when the time is agreed in advance, because everyone arrives hungry and the moment itself is short. Cook and set the table before Maghrib, keep the dates and water ready, and open the fast together at the Iftar time in the timetable. If relatives are joining by phone from another town, remember their Iftar may fall a minute or two earlier or later, so let them eat at their own time and call once everyone has broken the fast.

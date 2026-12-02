@@ -1,0 +1,5 @@
+## Prayer times in Basti Machi: Fajr first, everything after it
+
+If you live in Basti Machi, this page is the one to check before Fajr, because its times are calculated for this exact place in central Punjab and not for the nearest big city. The closest other city page is Taragar wala, about 0.6 km to the east, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. On Friday, Dhuhr is replaced by Jumu'ah, so check the Dhuhr entry as your starting point and then follow your local mosque, which sets its own congregation time.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. The timetable for Taragar wala, about 0.6 km to the east of Basti Machi, is the nearest second opinion if you ever doubt a time on this page.

@@ -1,0 +1,5 @@
+## Prayer times in Baddomalhi: planning the week ahead
+
+Checking Baddomalhi prayer times here means you are looking at times for this town, in north-central Punjab, instead of guessing from a timetable printed for somewhere else. The closest other city page is Narang Mandi, about 17.0 km to the south-west, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. The 30-day timetable below the main times lets you plan ahead, whether that means a Sehri alarm for next week or an Iftar plan for a family gathering.
+
+When Asr approaches, remember that the Hanafi time comes later than the Shafi'i one, and the page shows both so nobody has to convert between them. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. From Baddomalhi, the closest comparison is Narang Mandi, about 17.0 km to the south-west, and its times sit within a minute or two of the ones here.

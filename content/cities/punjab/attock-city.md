@@ -1,0 +1,5 @@
+## Prayer times in Attock City: a steady daily routine
+
+If you live in Attock City, this page is the one to check before Fajr, because its times are calculated for this exact place in northern Punjab and not for the nearest big city. When you head towards Sanjwal, around 6.8 km to the east, the prayer times stay almost the same as in Attock City, and this page and that one together cover the whole trip. Three short windows are best avoided for prayer: just after sunrise, around midday before Dhuhr, and just before sunset, and the timetable makes each of them easy to spot.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. From Attock City, the closest comparison is Sanjwal, about 6.8 km to the east, and its times sit within a minute or two of the ones here.

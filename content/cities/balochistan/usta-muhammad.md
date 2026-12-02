@@ -1,0 +1,5 @@
+## Prayer times in Usta Muhammad: travelling to Garhi Khairo
+
+If you are travelling between Usta Muhammad and Garhi Khairo, check the times for the place where you will actually pray, not the place you left. Garhi Khairo lies about 14.8 km to the south-west of Usta Muhammad, and the prayer times there are close but not identical. The difference is usually only a minute or two, yet it matters at Fajr and Maghrib, when the window is short. Keep both pages open on your phone before you set off, and use the one for your destination once you arrive.
+
+A steady prayer routine in Usta Muhammad is easier when the five times are treated as fixed points in the day rather than as interruptions to it. Fajr before the day starts, Dhuhr in the middle of work, Asr in the afternoon, Maghrib at sunset, and Isha before sleep gives the day a shape that holds even on busy days. The page gives you those five points, and the rest is simply keeping them. If one prayer slips, the next one is a fresh start, so return to the timetable and carry on from there.

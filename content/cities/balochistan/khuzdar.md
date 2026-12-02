@@ -1,0 +1,5 @@
+## Prayer times in Khuzdar: Jumu'ah and the Friday prayer
+
+On Friday the midday prayer in Khuzdar is Jumu'ah, so the Dhuhr time on this page is the earliest the prayer window opens, not the time of the congregation itself. The khutbah and congregation are set by each mosque, and they usually fall a little after the Dhuhr time shown here. Arrive early enough to hear the khutbah from the start, and plan the rest of the day around the congregation time your own mosque announces. The other four prayers follow the times on this page as usual.
+
+Outside Ramadan, the Sehri and Iftar times for Khuzdar are still useful for voluntary fasts, such as Mondays and Thursdays or the white days in the middle of the month. Sehri ends at Fajr, so the Fajr time on this page is the last moment to finish eating and drinking, and Iftar is at Maghrib. A fast kept on a hot day in central Balochistan needs water and rest planned around the heat, so look at the Maghrib time in advance and keep the evening free. The same page serves for every fast of the year.

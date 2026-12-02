@@ -1,0 +1,5 @@
+## Prayer times in Faruka: Jafria times for Shia households
+
+Anyone searching for namaz time in Faruka usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry.
+
+The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. Keep this page bookmarked, and the question of when to pray in Faruka is answered in a few seconds, every day of the year.

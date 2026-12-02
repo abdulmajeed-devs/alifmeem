@@ -1,0 +1,5 @@
+## Prayer times in Dipalpur: Sehri, Asr and the day's rhythm
+
+The prayer times on this page are worked out for Dipalpur itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. Travellers can use Hujra Shah Muqim, the nearest city page about 18.1 km to the north-east, as a cross-check, since its times sit very close to the ones for Dipalpur. Asr is shown with the Hanafi time first, and the Shafi'i time beside it, so followers of either school can read the same page and each take the time they follow.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. Anyone in Dipalpur can cross-check against Hujra Shah Muqim, roughly 18.1 km to the north-east, whenever a journey in that direction is planned.

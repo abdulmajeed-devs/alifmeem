@@ -1,0 +1,5 @@
+## Kalabagh Ramadan: the shorter February fasts
+
+For anyone in Kalabagh preparing for Ramadan 2027, this page is the local timetable: Sehri and Iftar for every day, the Jafria column alongside the Hanafi one, and the fast length for each roza. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes. Fasting while travelling has its own rulings, so anyone on a long journey from Kalabagh during Ramadan should check the guidance on the namaz guide rather than improvising.
+
+The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. The table stays useful all year round, since after Eid it rolls to the next Ramadan, and the countdown on this page always points to the coming month. Once the first fast is done, the table does the remembering, and each morning in Kalabagh begins with the same small check.

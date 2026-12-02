@@ -1,0 +1,5 @@
+## Prayer times in Khaplu: what the timetable means for your day
+
+Use the table above as today's reference for Khaplu: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, all calculated by the Karachi method with Fajr and Isha at 18 degrees. The day's first decision is the Fajr time, since Sehri ends with it, and the second is Maghrib, when the fast opens. Thagus is the nearest city page, about 13.1 km to the north-east, and it is the better reference once you leave Khaplu, since prayer times follow where you are standing.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Khaplu itself, not borrowed from a bigger city. The Qibla here is about 257 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

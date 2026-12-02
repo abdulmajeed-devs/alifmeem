@@ -1,0 +1,5 @@
+## Rojhan Kohna Ramadan: Jafria Sehri and Iftar
+
+The Ramadan timetable for Rojhan Kohna carries a separate Jafria column, and followers of Fiqh Jafria should use that column for Sehri, Iftar and Maghrib throughout the month. Jafria Sehri ends at the same Fajr time, but Jafria Iftar comes a little after the Hanafi Iftar, once Maghrib has fully arrived, so the two Iftar times on the same row are not interchangeable. Families with both Hanafi and Jafria members can use the two columns side by side and open the fast at each person's own time, without confusion at the table.
+
+Ramadan nights in Rojhan Kohna are for more than Taraweeh alone, and the timetable's Isha and Fajr times frame the whole night for prayer and recitation. After Taraweeh, a short rest and then a little Quran before sleep uses the night well, and the last part of the night before Sehri is the best time for Tahajjud. Reading a small portion each night, rather than a large one on a single night, is the habit that usually lasts the month. The Fajr time marks the end of the night's worship, so work backwards from it.

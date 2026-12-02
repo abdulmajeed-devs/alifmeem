@@ -1,0 +1,5 @@
+## Harappa Ramadan: odd nights and Laylat al-Qadr
+
+The Harappa Ramadan calendar is a full-month table, so once the month begins there is no need to search daily: find the roza number, read across to Sehri and Iftar, and the day is planned. Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer. Fasting while travelling has its own rulings, so anyone on a long journey from Harappa during Ramadan should check the guidance on the namaz guide rather than improvising.
+
+Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. The Jafria column gives a later Maghrib and a separate Isha for Shia households in Harappa, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it. Ramadan rewards a steady routine, and a printed timetable for Harappa is the simplest way to keep one.

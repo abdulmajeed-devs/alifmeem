@@ -1,0 +1,5 @@
+## Prayer times in Awaran: Tahajjud and the night prayer
+
+Tahajjud in Awaran is prayed in the last part of the night, before Fajr begins, and the Fajr time on this page tells you exactly when that window closes. Waking an hour before Fajr usually leaves enough time for a short Tahajjud and then Fajr itself, without cutting into the night too deeply. In the longer nights of winter the window is generous, while in summer it is shorter, so the same habit needs an earlier alarm. Set the alarm by the Fajr time shown here, and work backwards from it.
+
+Across the year in Awaran, Fajr is earliest around the longest days and latest around the shortest days, while Maghrib does the opposite, and the 12-month table on this page makes that pattern visible at a glance. That matters when a regular habit, such as Fajr before work or Maghrib with the family, slowly drifts against the clock. Instead of adjusting by guesswork, check the first of each month in the table and move the alarm or the evening plan by the amount shown. The change is slow, but it never stops.

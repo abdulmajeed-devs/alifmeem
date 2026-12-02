@@ -1,0 +1,5 @@
+## Prayer times in Chuhar Kana: the Hanafi and Shafi'i Asr times
+
+For anyone in Chuhar Kana, the times above are the local answer: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha are all calculated for this town's position. The closest other city page is Jandiala Sher Khan, about 13.7 km to the north-east, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. Isha is the last of the five daily prayers, and Witr follows it, so an evening routine that starts with the Isha entry on this page covers both.
+
+During the winter months the gap between Maghrib and Isha shortens, so an evening plan that works in summer may need to move earlier in December. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. Anyone in Chuhar Kana can cross-check against Jandiala Sher Khan, roughly 13.7 km to the north-east, whenever a journey in that direction is planned.

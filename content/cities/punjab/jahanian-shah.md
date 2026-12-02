@@ -1,0 +1,5 @@
+## Prayer times in Jahanian Shah: a calm daily routine around the five prayers
+
+Anyone searching for namaz time in Jahanian Shah usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift.
+
+Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. Travelling from Jahanian Shah towards Mangla means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop. For Jahanian Shah, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

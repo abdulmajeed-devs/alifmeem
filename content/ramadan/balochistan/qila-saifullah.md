@@ -1,0 +1,5 @@
+## Qila Saifullah Ramadan: keeping the timetable to hand
+
+Print the Ramadan timetable for Qila Saifullah or save it on your phone before the month begins, so Sehri and Iftar times are available even when the internet is not. A printed copy on the kitchen wall works for the whole household, and a saved copy on the phone works when you are away from home. The timetable runs from the first fast, expected on Tuesday 9 February 2027, through to Eid, with the Ashras marked and the odd nights highlighted. Check it each evening for the next day, rather than trying to remember a whole month of times.
+
+Compared with Loralai, about 43.2 km to the south-east of Qila Saifullah, Iftar falls at a slightly different minute, and that is the detail to watch when family in the two places arrange to break the fast together by phone. Agree on each place's own Iftar time first, then agree on a call time after both have eaten, rather than assuming one time serves both. The same applies to Sehri: a shared alarm only works if both households are using the same town's time.

@@ -1,0 +1,5 @@
+## Jauharabad Ramadan: keeping Sehri simple on workdays
+
+Planning Ramadan in Jauharabad starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement.
+
+Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. For Jauharabad, the plan is short: confirm the first fast, set the Sehri alarm from the table, and open each fast at the Iftar entry for that day.

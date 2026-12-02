@@ -1,0 +1,5 @@
+## Prayer times in Aliabad: reading the times for a town off the main road
+
+The table above gives today's Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha for Aliabad, calculated by the Karachi method with Fajr and Isha at 18 degrees below the horizon, and it rolls over at midnight Pakistan time. Set your Sehri alarm a little before Fajr ends, and treat Maghrib as the moment the fast opens. If you are on the road, the nearest city page is Karimabad, roughly 4.7 km north-east of here, and its Fajr and Maghrib will differ slightly, so use that page once you arrive.
+
+Asr is shown both ways here: the Hanafi time first, with the Shafi'i time alongside it, so follow whichever your household or mosque uses. The Qibla from Aliabad is about 253 degrees, roughly west, and the short forbidden windows fall just after Fajr until shortly after sunrise, briefly before Dhuhr, and in the last minutes before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

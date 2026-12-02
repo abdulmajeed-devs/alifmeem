@@ -1,0 +1,5 @@
+## Prayer times in Arangkel: when the day's prayers fall, and how to use them
+
+Use the table above as today's reference for Arangkel: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, all calculated by the Karachi method with Fajr and Isha at 18 degrees. The day's first decision is the Fajr time, since Sehri ends with it, and the second is Maghrib, when the fast opens. Taobat is the nearest city page, about 33.3 km to the east, and it is the better reference once you leave Arangkel, since prayer times follow where you are standing.
+
+This page shows Hanafi Asr first and Shafi'i Asr beside it, because the two can differ by up to an hour or more depending on the season. From Arangkel the Qibla is about 255 degrees, roughly west. Between the five prayers, the nafl windows are Tahajjud before Fajr, Ishraq after sunrise and Chasht in the late morning, with short forbidden periods after Fajr, around midday and before sunset. Jamaat times at your local mosque may differ by a few minutes, so confirm them there if you are praying in congregation.

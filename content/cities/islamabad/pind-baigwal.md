@@ -1,0 +1,5 @@
+## Prayer times in Pind Baigwal: reading the times for a town off the main road
+
+Use the table above as today's reference for Pind Baigwal: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, all calculated by the Karachi method with Fajr and Isha at 18 degrees. The day's first decision is the Fajr time, since Sehri ends with it, and the second is Maghrib, when the fast opens. The nearest city page is Alipur, about 9.4 km to the south-west; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so.
+
+Asr is shown both ways here: the Hanafi time first, with the Shafi'i time alongside it, so follow whichever your household or mosque uses. The Qibla from Pind Baigwal is about 256 degrees, roughly west, and the short forbidden windows fall just after Fajr until shortly after sunrise, briefly before Dhuhr, and in the last minutes before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

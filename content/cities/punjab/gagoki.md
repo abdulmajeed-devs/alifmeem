@@ -1,0 +1,5 @@
+## Prayer times in Gagoki: setting a reliable Sehri alarm
+
+Prayer times in Gagoki are calculated for this exact place, not borrowed from the nearest big city, so the Fajr and Maghrib entries here are the ones to trust for Gagoki itself. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry. For Gagoki, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

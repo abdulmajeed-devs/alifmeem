@@ -1,0 +1,5 @@
+## Jalalpur Bhattian Ramadan: Sehri and Iftar with the Jafria column
+
+For Jalalpur Bhattian, in central Punjab, Ramadan 2027 falls in February, which makes the fasts among the shorter ones of the year, with Sehri in the early morning and Iftar in the early evening. Set the Sehri alarm from the table, not from yesterday's time, because the Sehri end moves a little each morning and a single minute matters at the close of the fast. The Sehri and Iftar duas are linked from this page, and reading them at the table is a small habit that marks the start and the end of each fast.
+
+The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day. Once the first fast is done, the table does the remembering, and each morning in Jalalpur Bhattian begins with the same small check.

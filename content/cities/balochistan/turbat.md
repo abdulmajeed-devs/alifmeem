@@ -1,0 +1,5 @@
+## Prayer times in Turbat: travelling to Hot Chat
+
+If you are travelling between Turbat and Hot Chat, check the times for the place where you will actually pray, not the place you left. Hot Chat lies about 63.5 km to the west of Turbat, and the prayer times there are close but not identical. The difference is usually only a minute or two, yet it matters at Fajr and Maghrib, when the window is short. Keep both pages open on your phone before you set off, and use the one for your destination once you arrive.
+
+Followers of Fiqh Jafria in Turbat will find their own Sehri, Iftar, Maghrib and Isha times on this page as well, calculated by the Jafari method, and they differ from the Hanafi times in a small but important way. Jafria Maghrib comes a little later, after the redness has left the eastern sky, and Jafria Iftar follows that Maghrib time rather than the sunset time. Check the Jafria column before breaking a fast or starting Maghrib, and do not mix the two columns in the same evening.

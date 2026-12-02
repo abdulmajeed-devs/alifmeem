@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Forty-two Nine Left: Jumu'ah and the weekly pattern
+
+If you live in Chak One Hundred Forty-two Nine Left, this page is the one to check before Fajr, because its times are calculated for this exact place in central Punjab and not for the nearest big city. The closest other city page is Chak One Hundred Thirty-eight Nine Left, about 2.1 km to the north-east, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. Your local mosque may set its congregation a few minutes after the times shown here, so use this page for the prayer window and the mosque for the congregation.
+
+This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. Anyone in Chak One Hundred Forty-two Nine Left can cross-check against Chak One Hundred Thirty-eight Nine Left, roughly 2.1 km to the north-east, whenever a journey in that direction is planned.

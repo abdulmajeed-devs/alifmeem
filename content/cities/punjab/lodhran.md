@@ -1,0 +1,5 @@
+## Prayer times in Lodhran: a calm daily routine around the five prayers
+
+Anyone searching for namaz time in Lodhran usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect.
+
+If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. Once the routine is set, the five prayers mark the day in Lodhran the same way they do everywhere else in Punjab, quietly and on time.

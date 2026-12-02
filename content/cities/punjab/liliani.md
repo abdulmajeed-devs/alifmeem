@@ -1,0 +1,5 @@
+## Prayer times in Liliani: using the 30-day timetable
+
+Liliani lies about 29 km from Sargodha, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Liliani rather than copying Sargodha's. Shia households in Liliani can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily.
+
+The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. If anything on this page looks different from the mosque's board, the difference is usually the mosque's own margin, and the prayer window here is the underlying time.

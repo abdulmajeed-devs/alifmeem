@@ -1,0 +1,5 @@
+## Gwadar Ramadan: the first fast and Sehri
+
+Ramadan 2027 in Gwadar is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted, so the exact start depends on the Ruet-e-Hilal announcement. Treat the 9 February date as the plan and keep the evening of 8 February open, in case the announcement brings the fast forward by a day. The first Sehri ends at Fajr, so set the alarm from the Sehri entry for that morning, and check the timetable again once the start is confirmed.
+
+Compared with Shooli Bazar, about 52.9 km to the north of Gwadar, Iftar falls at a slightly different minute, and that is the detail to watch when family in the two places arrange to break the fast together by phone. Agree on each place's own Iftar time first, then agree on a call time after both have eaten, rather than assuming one time serves both. The same applies to Sehri: a shared alarm only works if both households are using the same town's time. Use the Gwadar timetable at home, and the Shooli Bazar timetable when you are there.

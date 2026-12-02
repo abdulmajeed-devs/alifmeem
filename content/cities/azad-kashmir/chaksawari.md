@@ -1,0 +1,5 @@
+## Prayer times in Chaksawari: planning Fajr and Maghrib around your routine
+
+Today's times for Chaksawari are on the table above, from Fajr to Isha, calculated by the Karachi method and refreshed daily at midnight Pakistan time. Because the times move a little every day, check the page on the day itself rather than relying on a timetable printed weeks ago. The nearest city page is Islamgarh, about 9.6 km to the south-east; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so.
+
+Asr is shown both ways here: the Hanafi time first, with the Shafi'i time alongside it, so follow whichever your household or mosque uses. The Qibla from Chaksawari is about 257 degrees, roughly west, and the short forbidden windows fall just after Fajr until shortly after sunrise, briefly before Dhuhr, and in the last minutes before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

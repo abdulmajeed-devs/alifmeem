@@ -1,0 +1,5 @@
+## Kharian Ramadan: planning Sehri and Iftar for 2027
+
+February fasts in Kharian are kinder than summer ones, since the days are short, but Sehri still needs an alarm, because Fajr comes early and the window to eat and drink closes with it. The Jafria column gives a later Maghrib and a separate Isha for Shia households in Kharian, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it. Laylat al-Qadr is sought in the odd nights of the last ten days, and each of those nights begins at Maghrib, so the Iftar entry doubles as the start of the night's worship.
+
+The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. Ramadan rewards a steady routine, and a printed timetable for Kharian is the simplest way to keep one.

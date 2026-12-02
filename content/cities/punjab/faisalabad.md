@@ -1,0 +1,5 @@
+## Prayer times in Faisalabad: travelling to Chak Jhumra without missing a prayer
+
+Faisalabad is a small place on most maps, but its prayer times are worked out just as carefully as a big city's, using the Karachi method and the town's own position. After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves.
+
+Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. New visitors sometimes use a neighbouring town's times out of habit, but Faisalabad has its own page for a reason, and the nearest alternative, Chak Jhumra, is 19.1 km away. Used daily, this page is simply the local answer for Faisalabad: today's times first, the month below, and the method stated plainly.

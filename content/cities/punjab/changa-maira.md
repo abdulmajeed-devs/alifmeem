@@ -1,0 +1,5 @@
+## Prayer times in Changa Maira: prayer times for travellers
+
+If you live in Changa Maira, this page is the one to check before Fajr, because its times are calculated for this exact place in northern Punjab and not for the nearest big city. Travellers can use Kuri Dulal, the nearest city page about 8.8 km to the north-west, as a cross-check, since its times sit very close to the ones for Changa Maira. The 30-day timetable below the main times lets you plan ahead, whether that means a Sehri alarm for next week or an Iftar plan for a family gathering.
+
+Isha stretches late into the night, which makes it the easiest prayer to fit around family time, provided it is not left until the last minutes. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. From Changa Maira, the closest comparison is Kuri Dulal, about 8.8 km to the north-west, and its times sit within a minute or two of the ones here.

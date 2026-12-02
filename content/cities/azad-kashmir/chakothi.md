@@ -1,0 +1,5 @@
+## Prayer times in Chakothi: what the timetable means for your day
+
+Today's times for Chakothi are on the table above, from Fajr to Isha, calculated by the Karachi method and refreshed daily at midnight Pakistan time. Because the times move a little every day, check the page on the day itself rather than relying on a timetable printed weeks ago. If you are on the road, the nearest city page is Hattian Bala, roughly 14.2 km north-west of here, and its Fajr and Maghrib will differ slightly, so use that page once you arrive. Chakothi sits in Azad Jammu and Kashmir at about 34.1 degrees north, so its winter days run shorter than the plains further south.
+
+Asr is shown both ways here: the Hanafi time first, with the Shafi'i time alongside it, so follow whichever your household or mosque uses. The Qibla from Chakothi is about 256 degrees, roughly west, and the short forbidden windows fall just after Fajr until shortly after sunrise, briefly before Dhuhr, and in the last minutes before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

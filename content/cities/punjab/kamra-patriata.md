@@ -1,0 +1,5 @@
+## Prayer times in Kamra: Jafria times for Shia households
+
+The nearest other city page to Kamra is Patriata, about 13.2 km to the NNW, yet Kamra has its own Fajr and Maghrib, and the difference between the two towns is worth checking before travelling. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Kamra may follow either one.
+
+Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset. For Kamra, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

@@ -1,0 +1,5 @@
+## Dera Allahyar Ramadan: Sehri and the Fajr alarm
+
+Sehri in Dera Allahyar ends at Fajr, and that is the hard edge to plan around, so the alarm needs to go off well before the Sehri time shown in the timetable. Eat and drink first, then leave a few minutes to finish before Fajr begins, rather than eating up to the last second. In the early days of Ramadan 2027 the fasts are in February, when the days are still short, so the Sehri alarm is not as early as it would be in summer. Check the first-day Sehri entry and set the alarm from it.
+
+Eid ul-Fitr follows the last fast in Dera Allahyar, and its date depends on the moon sighting at the end of Ramadan, so the timetable's final days are the ones to watch for the announcement. Plan the Eid prayer, the family meal and any travel only after the sighting is confirmed, and keep the last evening free in case the announcement comes late. Fitrana is given before the Eid prayer, and its amount is announced closer to the time, so check for that announcement rather than guessing.

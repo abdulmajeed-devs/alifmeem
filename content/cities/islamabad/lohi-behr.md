@@ -1,0 +1,5 @@
+## Prayer times in Lohi Behr: what the timetable means for your day
+
+Today's times for Lohi Behr are on the table above, from Fajr to Isha, calculated by the Karachi method and refreshed daily at midnight Pakistan time. Because the times move a little every day, check the page on the day itself rather than relying on a timetable printed weeks ago. The nearest city page is Alipur, about 7.6 km to the north; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so. Lohi Behr sits in Islamabad Capital Territory at about 33.6 degrees north, so its winter days run shorter than the plains further south.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Lohi Behr itself, not borrowed from a bigger city. The Qibla here is about 256 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

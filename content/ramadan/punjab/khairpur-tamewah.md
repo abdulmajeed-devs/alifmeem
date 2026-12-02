@@ -1,0 +1,5 @@
+## Khairpur Tamewah Ramadan: planning Sehri and Iftar for 2027
+
+Ramadan in Khairpur Tamewah follows the same expected dates as the rest of Pakistan, with the first fast expected on Tuesday 9 February 2027 and the possibility of Monday 8 February if the moon is sighted early. A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork.
+
+Fasting while travelling has its own rulings, so anyone on a long journey from Khairpur Tamewah during Ramadan should check the guidance on the namaz guide rather than improvising. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid. That is the whole use of this page: the local Sehri and Iftar for Khairpur Tamewah, day by day, without borrowing another town's times.

@@ -1,0 +1,5 @@
+## Prayer times in Kharan: Hanafi and Shafi'i Asr
+
+This page shows two Asr times for Kharan because the Hanafi and Shafi'i calculations differ, and the gap between them is the practical point to understand. The Hanafi Asr comes later, when the shadow is twice the length of the object, while the Shafi'i Asr comes earlier, at one shadow length. If you follow the Hanafi school, use the later time; if you follow the Shafi'i school, use the earlier one. Either way, pray Asr before the sun turns low and yellow, and do not leave it until the last few minutes.
+
+Across the year in Kharan, Fajr is earliest around the longest days and latest around the shortest days, while Maghrib does the opposite, and the 12-month table on this page makes that pattern visible at a glance. That matters when a regular habit, such as Fajr before work or Maghrib with the family, slowly drifts against the clock. Instead of adjusting by guesswork, check the first of each month in the table and move the alarm or the evening plan by the amount shown. The change is slow, but it never stops.

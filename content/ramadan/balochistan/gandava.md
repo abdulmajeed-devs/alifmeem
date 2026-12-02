@@ -1,0 +1,5 @@
+## Gandava Ramadan: Jafria Sehri and Iftar
+
+The Ramadan timetable for Gandava carries a separate Jafria column, and followers of Fiqh Jafria should use that column for Sehri, Iftar and Maghrib throughout the month. Jafria Sehri ends at the same Fajr time, but Jafria Iftar comes a little after the Hanafi Iftar, once Maghrib has fully arrived, so the two Iftar times on the same row are not interchangeable. Families with both Hanafi and Jafria members can use the two columns side by side and open the fast at each person's own time, without confusion at the table.
+
+Compared with Bhag, about 57.9 km to the north-east of Gandava, Iftar falls at a slightly different minute, and that is the detail to watch when family in the two places arrange to break the fast together by phone. Agree on each place's own Iftar time first, then agree on a call time after both have eaten, rather than assuming one time serves both. The same applies to Sehri: a shared alarm only works if both households are using the same town's time. Use the Gandava timetable at home, and the Bhag timetable when you are there.

@@ -1,0 +1,5 @@
+## Prayer times in Basirpur: Sehri, Asr and the day's rhythm
+
+The prayer times on this page are worked out for Basirpur itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. When you head towards Hujra Shah Muqim, around 18.3 km to the north, the prayer times stay almost the same as in Basirpur, and this page and that one together cover the whole trip. The 30-day timetable below the main times lets you plan ahead, whether that means a Sehri alarm for next week or an Iftar plan for a family gathering.
+
+A useful habit is to set two alarms for Fajr, one a few minutes before the time shown, so there is room for wudu without rushing. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. From Basirpur, the closest comparison is Hujra Shah Muqim, about 18.3 km to the north, and its times sit within a minute or two of the ones here.

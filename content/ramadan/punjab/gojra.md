@@ -1,0 +1,5 @@
+## Gojra Ramadan: Iftar plans when family is in Sammundri
+
+In Gojra, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer.
+
+Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement. If family in Sammundri is opening their fast at a different minute, agree the call time after both Iftars rather than during them, since Sammundri lies 25.7 km to the ESE and its sunset is not Gojra's. Ramadan rewards a steady routine, and a printed timetable for Gojra is the simplest way to keep one.

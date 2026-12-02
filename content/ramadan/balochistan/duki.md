@@ -1,0 +1,5 @@
+## Duki Ramadan: how the fast length changes
+
+The fast in Duki is shortest at the start of Ramadan 2027 and grows a little longer as February turns towards March, because the days are lengthening at that time of year. The timetable shows the fast length for every day, so you can see the change coming instead of feeling it as a surprise in the second week. Plan the heavier meals for Sehri and Iftar in the later days, when the gap between them is wider, and keep water nearby in the evening. The longest fasts of the month are still far shorter than a summer fast.
+
+Not everyone in Duki fasts every day of Ramadan, and the timetable is still useful for those who do not, because it gives the Sehri and Iftar times for the household around them. Travellers, the sick, and those who are pregnant or breastfeeding are exempt, and they make up the fasts later or give fidya where that applies, following the guidance of a scholar they trust. Children who are learning to fast can try a half day and open it at Dhuhr.

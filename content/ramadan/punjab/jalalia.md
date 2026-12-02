@@ -1,0 +1,5 @@
+## Jalalia Ramadan: the three Ashras, week by week
+
+February fasts in Jalalia are kinder than summer ones, since the days are short, but Sehri still needs an alarm, because Fajr comes early and the window to eat and drink closes with it. Fasting while travelling has its own rulings, so anyone on a long journey from Jalalia during Ramadan should check the guidance on the namaz guide rather than improvising. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking.
+
+Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. For Jalalia, the plan is short: confirm the first fast, set the Sehri alarm from the table, and open each fast at the Iftar entry for that day.

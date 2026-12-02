@@ -1,0 +1,5 @@
+## Prayer times in Kalaswala: travelling to Pasrur without missing a prayer
+
+For anyone in Kalaswala, in central Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset. New visitors sometimes use a neighbouring town's times out of habit, but Kalaswala has its own page for a reason, and the nearest alternative, Pasrur, is 7 km away.
+
+The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Used daily, this page is simply the local answer for Kalaswala: today's times first, the month below, and the method stated plainly.

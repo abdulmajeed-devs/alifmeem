@@ -1,0 +1,5 @@
+## Prayer times in Lawa: planning around the Jumu'ah break
+
+The nearest other city page to Lawa is Danda Shah Bilawal, about 8.8 km to the NNE, yet Lawa has its own Fajr and Maghrib, and the difference between the two towns is worth checking before travelling. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves.
+
+Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

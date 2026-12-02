@@ -1,0 +1,5 @@
+## Prayer times in Muhammad Moryal Sahito Jo Goth: praying away from home
+
+Praying away from home in Muhammad Moryal Sahito Jo Goth is easier when you know two things before you set out: the time of the next prayer and the direction of the Qibla. This page gives the prayer times for Muhammad Moryal Sahito Jo Goth in northern Sindh, and the Qibla direction shown here settles the second question, so a traveller can pray in a new place without searching for both. The nearest other city page is Hingorja, about 4.9 km to the north.
+
+The same habit helps at work, at a market, or on a journey through Sindh: a quick look at the timetable tells you whether the next prayer falls before or after you reach your destination. If the prayer falls while you are travelling, plan the stop around the time on the page for the place you will be in, not the place you left. In Muhammad Moryal Sahito Jo Goth in northern Sindh, keep this page close, and remember Hingorja is the nearest other city page, roughly 4.9 km north.

@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Three Seven Right: the mosque and the timetable
+
+The times for Chak One Hundred Three Seven Right on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. A short trip to Chak One Hundred Four Seven Right, about 2.0 km to the west, needs no new timetable: the times for Chak One Hundred Three Seven Right and for Chak One Hundred Four Seven Right are close enough that one glance at either page is enough. Through the year the times move with the seasons: in June the days are longest, so Fajr comes earliest and Maghrib latest, and in December the pattern turns around.
+
+Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. The timetable for Chak One Hundred Four Seven Right, about 2.0 km to the west of Chak One Hundred Three Seven Right, is the nearest second opinion if you ever doubt a time on this page.

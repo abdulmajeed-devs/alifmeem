@@ -1,0 +1,5 @@
+## Prayer times in Fort Abbas: keeping Fajr in winter
+
+For anyone in Fort Abbas, in southern Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset.
+
+Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

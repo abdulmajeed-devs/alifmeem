@@ -1,0 +1,5 @@
+## Washuk Ramadan: Taraweeh after Isha
+
+After Iftar in Washuk, Taraweeh begins after the Isha prayer, and the Isha time in the timetable is the point from which the evening's prayers run. Eating a light Iftar makes it easier to stand for Taraweeh, while a heavy meal makes the same prayers feel long, so the timetable and the meal are worth planning together. The mosque sets its own Taraweeh start, usually a little after Isha, so check the local announcement as well as the time on this page. A short rest between Iftar and Isha helps most people.
+
+Children in Washuk who are keeping their first fasts will find February a kinder month to start in, because the days are short and the fast ends in the early evening. Let a child try a full fast on a day when the family is at home, and a half fast on a school day, opening it at midday and trying again the next day. Praise the effort rather than the length, and keep the Iftar meal ready at the timetable's time so the first fast ends on a happy note.

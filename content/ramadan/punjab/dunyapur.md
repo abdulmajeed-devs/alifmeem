@@ -1,0 +1,5 @@
+## Dunyapur Ramadan: the first fast and the last ten days
+
+In Dunyapur, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. The first Ashra covers the opening ten days, the second the middle ten, and the third the last ten, and the table marks them so the month's shape is visible at a glance. The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day.
+
+Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. The month will pass quickly, and the timetable for Dunyapur is there to make each fast a little easier to plan than the last.

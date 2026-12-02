@@ -1,0 +1,5 @@
+## Prayer times in Dinan Bashnoian Wala: a steady daily routine
+
+If you live in Dinan Bashnoian Wala, this page is the one to check before Fajr, because its times are calculated for this exact place in southern Punjab and not for the nearest big city. Travellers can use Dunga Bunga, the nearest city page about 2.8 km to the south-west, as a cross-check, since its times sit very close to the ones for Dinan Bashnoian Wala. The Qibla from Dinan Bashnoian Wala faces roughly west, and a compass or a phone app can confirm the direction from the exact spot where you stand to pray.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. The timetable for Dunga Bunga, about 2.8 km to the south-west of Dinan Bashnoian Wala, is the nearest second opinion if you ever doubt a time on this page.

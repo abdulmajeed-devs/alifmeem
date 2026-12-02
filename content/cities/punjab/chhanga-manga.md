@@ -1,0 +1,5 @@
+## Prayer times in Chhanga Manga: Tahajjud and the last part of the night
+
+The prayer times on this page are worked out for Chhanga Manga itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. Travellers can use Phool Nagar, the nearest city page about 12.8 km to the north, as a cross-check, since its times sit very close to the ones for Chhanga Manga. Asr is shown with the Hanafi time first, and the Shafi'i time beside it, so followers of either school can read the same page and each take the time they follow.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. Anyone in Chhanga Manga can cross-check against Phool Nagar, roughly 12.8 km to the north, whenever a journey in that direction is planned.

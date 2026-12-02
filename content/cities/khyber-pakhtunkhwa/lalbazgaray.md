@@ -1,0 +1,5 @@
+## Prayer times in Lalbazgaray: the Fajr alarm and the neighbour's clock
+
+This page gives **Lalbazgaray** its own prayer times, worked out by the Karachi method, so the Fajr and Maghrib you see here belong to this place and not to a larger town nearby. Hangu is the nearest city page, about 7.8 km to the south-west, so its Fajr and Maghrib sit close to Lalbazgaray's without matching it exactly. The Dhuhr window is wide, so a midday errand rarely costs a prayer, but Asr is easier to miss, and a glance at this page in the morning keeps the afternoon on track.
+
+The forbidden windows around sunrise, at midday before Dhuhr, and before sunset are marked on this page, and they are the short stretches when voluntary prayer is paused, not the times of the obligatory prayers themselves. The site caches each day's page until midnight Pakistan time, so the times you see in the morning are the same ones you will see in the evening, and they roll over automatically overnight. For Lalbazgaray, the nearest comparison is Hangu, about 7.8 km to the south-west.

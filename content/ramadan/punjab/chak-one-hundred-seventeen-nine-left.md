@@ -1,0 +1,5 @@
+## Chak One Hundred Seventeen Nine Left Ramadan: travelling during the fast
+
+For Ramadan 2027, plan on the first fast falling on Tuesday 9 February 2027, and keep Monday 8 February in mind as the alternative if the moon is sighted. Fasting in Chak One Hundred Seventeen Nine Left is easier to plan with a timetable made for the town itself, and this page carries the Sehri and Iftar entries for the whole month. Travelling to Chak One Hundred Eighteen Nine Left, roughly 3.2 km to the south-west, during Ramadan means checking that town's times too, since Sehri and Iftar shift slightly with the journey.
+
+Plan Iftar around the Maghrib entry, and keep the meal simple on the first few days, when the body is still adjusting to the new routine. Drink water steadily between Iftar and Sehri rather than all at once, since the February nights give a good stretch of hours to rehydrate. If you fast in Chak One Hundred Seventeen Nine Left but travel towards Chak One Hundred Eighteen Nine Left, about 3.2 km to the south-west, check that town's timetable as well before sunset.

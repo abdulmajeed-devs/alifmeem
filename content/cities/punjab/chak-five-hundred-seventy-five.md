@@ -1,0 +1,5 @@
+## Prayer times in Chak Five Hundred Seventy-five: Sehri, Asr and the day's rhythm
+
+If you live in Chak Five Hundred Seventy-five, this page is the one to check before Fajr, because its times are calculated for this exact place in north-central Punjab and not for the nearest big city. Travellers can use Kot Shah Muhammad, the nearest city page about 2.8 km to the west, as a cross-check, since its times sit very close to the ones for Chak Five Hundred Seventy-five. Tahajjud is prayed in the last part of the night, before Fajr, so the Fajr and Isha entries together frame the window in which it can be offered.
+
+Isha stretches late into the night, which makes it the easiest prayer to fit around family time, provided it is not left until the last minutes. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. The timetable for Kot Shah Muhammad, about 2.8 km to the west of Chak Five Hundred Seventy-five, is the nearest second opinion if you ever doubt a time on this page.

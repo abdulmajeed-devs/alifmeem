@@ -1,0 +1,5 @@
+## Prayer times in Khanpur: travelling to Kot Samaba without missing a prayer
+
+Khanpur is a small place on most maps, but its prayer times are worked out just as carefully as a big city's, using the Karachi method and the town's own position. For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. New visitors sometimes use a neighbouring town's times out of habit, but Khanpur has its own page for a reason, and the nearest alternative, Kot Samaba, is 21.2 km away.
+
+After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Keep this page bookmarked, and the question of when to pray in Khanpur is answered in a few seconds, every day of the year.

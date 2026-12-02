@@ -1,0 +1,5 @@
+## Prayer times in Chichawatni: a steady daily routine
+
+The prayer times on this page are worked out for Chichawatni itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. When you head towards Chak Thirty-one -Eleven Left, around 11.8 km to the south, the prayer times stay almost the same as in Chichawatni, and this page and that one together cover the whole trip. Three short windows are best avoided for prayer: just after sunrise, around midday before Dhuhr, and just before sunset, and the timetable makes each of them easy to spot.
+
+Isha stretches late into the night, which makes it the easiest prayer to fit around family time, provided it is not left until the last minutes. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. From Chichawatni, the closest comparison is Chak Thirty-one -Eleven Left, about 11.8 km to the south, and its times sit within a minute or two of the ones here.

@@ -1,0 +1,5 @@
+## Chak Sixty-five A Gugera Distributary Ramadan: the odd nights and Laylat al-Qadr
+
+Ramadan 2027 is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted a day earlier in Pakistan. Fasting in Chak Sixty-five A Gugera Distributary is easier to plan with a timetable made for the town itself, and this page carries the Sehri and Iftar entries for the whole month. The nearest city page, Tibbi Jay Singh, about 6.5 km to the north, is a useful second check for anyone driving that way at sunset during Ramadan.
+
+The fasts fall in February and March, when the days are still short by summer standards, and they lengthen a little as the month moves towards spring. Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. Households in Chak Sixty-five A Gugera Distributary can compare with Tibbi Jay Singh, roughly 6.5 km to the north, before agreeing on a shared Iftar time with relatives there.

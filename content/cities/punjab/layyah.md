@@ -1,0 +1,5 @@
+## Prayer times in Layyah: planning around the Jumu'ah break
+
+Life in Layyah runs on the same five daily prayers as everywhere in Punjab, and this page gives the local times for Layyah in central Punjab so there is no need to guess from another town's timetable. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr.
+
+Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Layyah may follow either one. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

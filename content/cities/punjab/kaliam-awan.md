@@ -1,0 +1,5 @@
+## Prayer times in Kaliam Awan: Tahajjud, Ishraq and Chasht
+
+Anyone searching for namaz time in Kaliam Awan usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry.
+
+The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset. Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

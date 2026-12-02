@@ -1,0 +1,5 @@
+## Kot Rajkour Ramadan: a printed timetable for the kitchen wall
+
+In Kot Rajkour, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. The Jafria column gives a later Maghrib and a separate Isha for Shia households in Kot Rajkour, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement.
+
+The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes. Once the first fast is done, the table does the remembering, and each morning in Kot Rajkour begins with the same small check.

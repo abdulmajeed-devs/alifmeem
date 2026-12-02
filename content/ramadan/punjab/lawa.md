@@ -1,0 +1,5 @@
+## Lawa Ramadan: Iftar plans when family is in Danda Shah Bilawal
+
+Planning Ramadan in Lawa starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement. The Sehri and Iftar duas are linked from this page, and reading them at the table is a small habit that marks the start and the end of each fast.
+
+Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. The middle of the month is usually the hardest stretch, when the new routine stops feeling new, so keeping the same Sehri and Iftar times from the table removes one decision a day. Once the first fast is done, the table does the remembering, and each morning in Lawa begins with the same small check.

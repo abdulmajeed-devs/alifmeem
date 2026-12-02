@@ -1,0 +1,5 @@
+## Prayer times in Daira Din Panah: planning the week ahead
+
+If you live in Daira Din Panah, this page is the one to check before Fajr, because its times are calculated for this exact place in central Punjab and not for the nearest big city. The closest other city page is Kot Addu, about 11.6 km to the south, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. The 30-day timetable below the main times lets you plan ahead, whether that means a Sehri alarm for next week or an Iftar plan for a family gathering.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. From Daira Din Panah, the closest comparison is Kot Addu, about 11.6 km to the south, and its times sit within a minute or two of the ones here.

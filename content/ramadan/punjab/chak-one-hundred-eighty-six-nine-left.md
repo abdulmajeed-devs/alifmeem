@@ -1,0 +1,5 @@
+## Chak One Hundred Eighty-six Nine Left Ramadan: Taraweeh after Isha
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February 2027, with Monday 8 February as the possible earlier start once the moon sighting is announced. The Ramadan table for Chak One Hundred Eighty-six Nine Left covers every fast of the month, with Sehri ending before Fajr and Iftar at Maghrib, both set to this town's own times. Travelling to Chak One Hundred Eighty-seven Nine Left, roughly 2.1 km to the north, during Ramadan means checking that town's times too, since Sehri and Iftar shift slightly with the journey.
+
+Travellers, the ill, and others who cannot fast have exemptions in Islamic law, and anyone unsure should ask a local scholar rather than guessing from a timetable. Eid ul-Fitr follows the end of the month, so the last rows of this table lead straight into the Eid preparations for Chak One Hundred Eighty-six Nine Left. If you fast in Chak One Hundred Eighty-six Nine Left but travel towards Chak One Hundred Eighty-seven Nine Left, about 2.1 km to the north, check that town's timetable as well before sunset.

@@ -1,0 +1,5 @@
+## Prayer times in Mehrabpur: fitting the prayers around work and study
+
+For people in Mehrabpur who work or study through the day, the prayer timetable is also a work timetable. Dhuhr falls in the middle of the working day and Asr towards its end, so knowing both times in the morning lets you arrange breaks and meetings around them instead of discovering a clash. This page shows the full day for Mehrabpur in northern Sindh, from Fajr before work to Isha after it. Muhammad Moryal Sahito Jo Goth is the closest city with its own page, roughly 7.4 km north of here.
+
+A useful habit is to check the times once at the start of the week and again each morning, because the slow daily drift adds up over a month. Students can use the same check to plan study around Maghrib and Isha, and anyone on a shift can see at a glance which prayers fall inside working hours. That holds in Mehrabpur every day, and if you move on, Muhammad Moryal Sahito Jo Goth is around 7.4 km to the north with its own timetable.

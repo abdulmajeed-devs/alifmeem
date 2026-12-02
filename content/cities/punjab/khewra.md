@@ -1,0 +1,5 @@
+## Prayer times in Khewra: keeping Fajr in winter
+
+In Khewra, northern Punjab, the prayer windows move with the seasons, so a time that felt right in summer will be wrong by winter, and the 30-day table below is the simple way to stay current. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Khewra may follow either one. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset.
+
+The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. For Khewra, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

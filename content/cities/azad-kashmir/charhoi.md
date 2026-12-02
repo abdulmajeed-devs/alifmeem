@@ -1,0 +1,5 @@
+## Prayer times in Charhoi: reading the times for a town off the main road
+
+Today's times for Charhoi are on the table above, from Fajr to Isha, calculated by the Karachi method and refreshed daily at midnight Pakistan time. Because the times move a little every day, check the page on the day itself rather than relying on a timetable printed weeks ago. The nearest city page is Khuiratta, about 9.2 km to the north-east; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so.
+
+This page shows Hanafi Asr first and Shafi'i Asr beside it, because the two can differ by up to an hour or more depending on the season. From Charhoi the Qibla is about 257 degrees, roughly west. Between the five prayers, the nafl windows are Tahajjud before Fajr, Ishraq after sunrise and Chasht in the late morning, with short forbidden periods after Fajr, around midday and before sunset. Jamaat times at your local mosque may differ by a few minutes, so confirm them there if you are praying in congregation.

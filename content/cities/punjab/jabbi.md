@@ -1,0 +1,5 @@
+## Prayer times in Jabbi: Fajr and Maghrib through the year
+
+Jabbi sits in northern Punjab, and its prayer times follow the same Karachi method used across the site, with Fajr and Isha calculated at 18 degrees below the horizon. New visitors sometimes use a neighbouring town's times out of habit, but Jabbi has its own page for a reason, and the nearest alternative, Talagang, is 5.9 km away. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. Shia households in Jabbi can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

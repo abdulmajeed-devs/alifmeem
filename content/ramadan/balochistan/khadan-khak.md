@@ -1,0 +1,5 @@
+## Khadan Khak Ramadan: the first fast and Sehri
+
+Ramadan 2027 in Khadan Khak is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted, so the exact start depends on the Ruet-e-Hilal announcement. Treat the 9 February date as the plan and keep the evening of 8 February open, in case the announcement brings the fast forward by a day. The first Sehri ends at Fajr, so set the alarm from the Sehri entry for that morning, and check the timetable again once the start is confirmed.
+
+An Iftar shared with family in Khadan Khak works best when the time is agreed in advance, because everyone arrives hungry and the moment itself is short. Cook and set the table before Maghrib, keep the dates and water ready, and open the fast together at the Iftar time in the timetable. If relatives are joining by phone from another town, remember their Iftar may fall a minute or two earlier or later, so let them eat at their own time and call once everyone has broken the fast.

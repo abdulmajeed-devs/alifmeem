@@ -1,0 +1,5 @@
+## Prayer times in Kotla Arab Ali Khan: when the mosque timetable differs
+
+Anyone searching for namaz time in Kotla Arab Ali Khan usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself.
+
+Shia households in Kotla Arab Ali Khan can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. Used daily, this page is simply the local answer for Kotla Arab Ali Khan: today's times first, the month below, and the method stated plainly.

@@ -1,0 +1,5 @@
+## Prayer times in Kharmang: when the day's prayers fall, and how to use them
+
+Use the table above as today's reference for Kharmang: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha, all calculated by the Karachi method with Fajr and Isha at 18 degrees. The day's first decision is the Fajr time, since Sehri ends with it, and the second is Maghrib, when the fast opens. The nearest city page is Tolti, about 14.7 km to the north-west; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so.
+
+This page shows Hanafi Asr first and Shafi'i Asr beside it, because the two can differ by up to an hour or more depending on the season. From Kharmang the Qibla is about 257 degrees, roughly west. Between the five prayers, the nafl windows are Tahajjud before Fajr, Ishraq after sunrise and Chasht in the late morning, with short forbidden periods after Fajr, around midday and before sunset. Jamaat times at your local mosque may differ by a few minutes, so confirm them there if you are praying in congregation.

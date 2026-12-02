@@ -1,0 +1,5 @@
+## Chak One Hundred Four -Nine Left Ramadan: Jafria times on the same page
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. This timetable gives Chak One Hundred Four -Nine Left its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. A family split between Chak One Hundred Four -Nine Left and Chak One Hundred Thirty-two -Nine Left, around 3.4 km to the north-west, should use each town's own Iftar time rather than one shared time for both places.
+
+Taraweeh follows Isha each night of Ramadan, so the Isha entry on the timetable also sets the start of the evening prayers at the mosque. The duas for Sehri and Iftar are linked from the Ramadan pages, and reading them together as a family turns the timetable into a shared routine. If you fast in Chak One Hundred Four -Nine Left but travel towards Chak One Hundred Thirty-two -Nine Left, about 3.4 km to the north-west, check that town's timetable as well before sunset.

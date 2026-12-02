@@ -1,0 +1,5 @@
+## Prayer times in Chak Seventy-five - Five Right: Jumu'ah and the weekly pattern
+
+The prayer times on this page are worked out for Chak Seventy-five - Five Right itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. The closest other city page is Chak Sixty-eight-Four Right, about 5.4 km to the north-west, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. On Friday, Dhuhr is replaced by Jumu'ah, so check the Dhuhr entry as your starting point and then follow your local mosque, which sets its own congregation time.
+
+This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. The timetable for Chak Sixty-eight-Four Right, about 5.4 km to the north-west of Chak Seventy-five - Five Right, is the nearest second opinion if you ever doubt a time on this page.

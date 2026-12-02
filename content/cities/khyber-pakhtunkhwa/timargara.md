@@ -1,0 +1,5 @@
+## Prayer times in Timargara: the Fajr alarm and the neighbour's clock
+
+This page gives **Timargara** its own prayer times, worked out by the Karachi method, so the Fajr and Maghrib you see here belong to this place and not to a larger town nearby. Chakdarra is the nearest city page, about 25.1 km to the south-east, so its Fajr and Maghrib sit close to Timargara's without matching it exactly. If you pray at home, keep this page as the day's reference and check the congregation time at your own mosque separately, since jamaat times are set by each mosque and are not shown here.
+
+The forbidden windows around sunrise, at midday before Dhuhr, and before sunset are marked on this page, and they are the short stretches when voluntary prayer is paused, not the times of the obligatory prayers themselves. The site caches each day's page until midnight Pakistan time, so the times you see in the morning are the same ones you will see in the evening, and they roll over automatically overnight. For Timargara, the nearest comparison is Chakdarra, about 25.1 km to the south-east.

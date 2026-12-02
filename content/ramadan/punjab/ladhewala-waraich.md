@@ -1,0 +1,5 @@
+## Ladhewala Waraich Ramadan: Taraweeh after Isha
+
+The Ladhewala Waraich Ramadan calendar is a full-month table, so once the month begins there is no need to search daily: find the roza number, read across to Sehri and Iftar, and the day is planned. Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Ladhewala Waraich. The table stays useful all year round, since after Eid it rolls to the next Ramadan, and the countdown on this page always points to the coming month.
+
+Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. That is the whole use of this page: the local Sehri and Iftar for Ladhewala Waraich, day by day, without borrowing another town's times.

@@ -1,0 +1,5 @@
+## Prayer times in Hattian Bala: using today's table before you head out
+
+Start with the table at the top of this page: it lists Fajr through Isha for Hattian Bala today, worked out by the Karachi method, and it changes every day, so a time memorised last week will already be a minute or two out. Fajr matters most before dawn, because Sehri ends when it begins, while Maghrib marks both Iftar and the evening prayer. Hattian Bala is the nearest city page, about 0.9 km to the west, and it is the better reference once you leave Hattian Bala, since prayer times follow where you are standing.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Hattian Bala itself, not borrowed from a bigger city. The Qibla here is about 256 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

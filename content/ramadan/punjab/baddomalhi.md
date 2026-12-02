@@ -1,0 +1,5 @@
+## Baddomalhi Ramadan: a calm first week
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February 2027, with Monday 8 February as the possible earlier start once the moon sighting is announced. Fasting in Baddomalhi is easier to plan with a timetable made for the town itself, and this page carries the Sehri and Iftar entries for the whole month. If relatives fast in Narang Mandi, about 17.0 km to the south-west, compare the two towns' Iftar entries before agreeing on a phone call, because each place opens its fast at its own Maghrib.
+
+Fiqh Jafria times are shown alongside the Hanafi ones, with a later Maghrib and Iftar, so Shia households in Baddomalhi can follow the same page without a separate timetable. Drink water steadily between Iftar and Sehri rather than all at once, since the February nights give a good stretch of hours to rehydrate. In Baddomalhi, the Sehri and Iftar entries on this page are the local ones, with Narang Mandi, about 17.0 km to the south-west, as the nearest comparison.

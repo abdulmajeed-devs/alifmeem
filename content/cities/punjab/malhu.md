@@ -1,0 +1,5 @@
+## Prayer times in Malhu: setting a reliable Sehri alarm
+
+Malhu lies about 35 km from Wah Cantt, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Malhu rather than copying Wah Cantt's. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset. Shia households in Malhu can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries.
+
+Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Malhu may follow either one. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. For Malhu, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

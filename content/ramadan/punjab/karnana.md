@@ -1,0 +1,5 @@
+## Karnana Ramadan: keeping Sehri simple on workdays
+
+For anyone in Karnana preparing for Ramadan 2027, this page is the local timetable: Sehri and Iftar for every day, the Jafria column alongside the Hanafi one, and the fast length for each roza. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing.
+
+The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. That is the whole use of this page: the local Sehri and Iftar for Karnana, day by day, without borrowing another town's times.

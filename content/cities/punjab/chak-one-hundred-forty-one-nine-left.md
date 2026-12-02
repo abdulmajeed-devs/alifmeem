@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Forty-one Nine Left: using the timetable well
+
+Checking Chak One Hundred Forty-one Nine Left prayer times here means you are looking at times for this town, in central Punjab, instead of guessing from a timetable printed for somewhere else. When you head towards Chak One Hundred Forty-three Nine Left, around 2.8 km to the north-west, the prayer times stay almost the same as in Chak One Hundred Forty-one Nine Left, and this page and that one together cover the whole trip. Through the year the times move with the seasons: in June the days are longest, so Fajr comes earliest and Maghrib latest, and in December the pattern turns around.
+
+Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. The timetable for Chak One Hundred Forty-three Nine Left, about 2.8 km to the north-west of Chak One Hundred Forty-one Nine Left, is the nearest second opinion if you ever doubt a time on this page.

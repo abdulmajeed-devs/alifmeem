@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Eight -Nine Left: winter and summer prayer times
+
+The times for Chak One Hundred Eight -Nine Left on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. The closest other city page is Chak One Hundred -Nine Left, about 3.7 km to the north, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. Set your Sehri alarm from the Fajr entry, not from the time the mosque loudspeaker usually sounds, because the fast must end before Fajr begins, and the Fajr time here is the one that counts.
+
+Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. From Chak One Hundred Eight -Nine Left, the closest comparison is Chak One Hundred -Nine Left, about 3.7 km to the north, and its times sit within a minute or two of the ones here.

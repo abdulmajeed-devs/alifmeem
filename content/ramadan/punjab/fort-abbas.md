@@ -1,0 +1,5 @@
+## Fort Abbas Ramadan: Iftar plans when family is in Faqirwali
+
+In Fort Abbas, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. Iftar is the Maghrib entry for that day, so if you are on the road at sunset, plan the stop before Maghrib rather than hoping to reach home in time. If the moon is sighted a day early and Ramadan begins on Monday 8 February instead, the whole table shifts by one day, so confirm the start with the official announcement.
+
+Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Fort Abbas. The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

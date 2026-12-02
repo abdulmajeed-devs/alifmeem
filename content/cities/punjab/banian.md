@@ -1,0 +1,5 @@
+## Prayer times in Banian: Tahajjud and the last part of the night
+
+The times for Banian on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. If you are travelling, Amir Kalasa is the nearest city page, roughly 0.9 km to the south-west, and comparing its times with Banian shows how little the clock shifts over that short distance. Tahajjud is prayed in the last part of the night, before Fajr, so the Fajr and Isha entries together frame the window in which it can be offered.
+
+Isha stretches late into the night, which makes it the easiest prayer to fit around family time, provided it is not left until the last minutes. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. The timetable for Amir Kalasa, about 0.9 km to the south-west of Banian, is the nearest second opinion if you ever doubt a time on this page.

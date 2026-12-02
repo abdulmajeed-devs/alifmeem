@@ -1,0 +1,5 @@
+## Basti Aukharvand Ramadan: Jafria times on the same page
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. This timetable gives Basti Aukharvand its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. A family split between Basti Aukharvand and Basti Machi, around 1.2 km to the north-east, should use each town's own Iftar time rather than one shared time for both places.
+
+The month is traditionally divided into three Ashras of ten days each, and the timetable marks them so the household can follow the month's progress at a glance. Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. If you fast in Basti Aukharvand but travel towards Basti Machi, about 1.2 km to the north-east, check that town's timetable as well before sunset.

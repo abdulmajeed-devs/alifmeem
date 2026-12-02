@@ -1,0 +1,5 @@
+## Prayer times in Phalkot: using the day's own times
+
+The prayer times on this page are calculated for **Phalkot** itself, using the University of Islamic Sciences, Karachi method, with Hanafi Asr first and Shafi'i Asr beside it. Travellers sometimes use the nearest big town as a shortcut, but Miranjani, about 5.4 km to the south-east, still has its own Fajr and Maghrib. If you pray at home, keep this page as the day's reference and check the congregation time at your own mosque separately, since jamaat times are set by each mosque and are not shown here.
+
+Jumu'ah follows the Dhuhr time shown here, though the sermon and congregation start when your local mosque announces them, so arrive with the Dhuhr time in mind and confirm the gathering time there. Families sharing one timetable often find it helps to read the Sehri and Iftar rows together at the start of the week, so everyone in the house is working from the same Fajr and Maghrib. For Phalkot, the nearest comparison is Miranjani, about 5.4 km to the south-east.

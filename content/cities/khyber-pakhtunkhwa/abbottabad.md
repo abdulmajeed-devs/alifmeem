@@ -1,0 +1,5 @@
+## Prayer times in Abbottabad: planning around Jumu'ah
+
+On Fridays in Abbottabad, the Dhuhr window on this page is the starting point for Jumu'ah, because the congregational prayer is held in the early part of that window and the khutbah begins before the prayer itself. Because Abbottabad sits about 5.6 km to the north of Jhangian, its Dhuhr time is its own, and the Friday timing of a neighbouring town is not a safe substitute.
+
+A practical plan is to finish work and errands before Dhuhr, keep Friday afternoon light, and treat the Jumu'ah hour as fixed rather than flexible. The rest of the week's prayers follow the same page, so the Friday check can be combined with a glance at the coming days, especially when the timetable shifts noticeably from one week to the next. Anyone who cannot reach the congregation in time should still pray Dhuhr at home within its window, rather than letting the prayer slip until later in the afternoon. That is the routine that works best in Abbottabad, where the nearest city page is Jhangian.

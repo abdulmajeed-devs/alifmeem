@@ -1,0 +1,5 @@
+## Mirpur Ramadan: planning the fast day by day
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February, with Monday 8 February possible after moon sighting, and this page's table lists Sehri and Iftar for Mirpur day by day. The Sehri entry is the time by which eating must stop, because it is tied to Fajr, and Iftar falls at Maghrib; the Jafria column gives the times for Fiqh Jafria. The fast-length column shows each day's length for Mirpur; in February the days are still short up here, and they lengthen gradually.
+
+In northern Pakistan the February days are short, so the fasts at the start of Ramadan are gentler than the ones at the end, when the sun stays up a little longer each day. If you are travelling, Islamgarh is about 9.3 km to the north-east, and its Iftar will fall a minute or two away from Mirpur's, so open that city's Ramadan page for the evening you spend there. Keep the Sehri and Iftar duas close at hand, and remember that the Jumu'ah prayer in Ramadan follows the usual Dhuhr time.

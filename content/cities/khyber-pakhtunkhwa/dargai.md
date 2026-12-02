@@ -1,0 +1,5 @@
+## Prayer times in Dargai: building the day around the five prayers
+
+The simplest way to use this page in Dargai is to read the five times once in the morning and then plan the day around them, rather than checking back again and again. Work, school runs, shopping and visits all fit more easily when the prayer windows are known in advance, and the tightest one is usually the short gap between Maghrib and Isha in the evening. Dhuhr and Asr are the two prayers most often squeezed by the working day, so noting their start times before leaving home is the part of the routine that pays off most.
+
+A note on the fridge or a screenshot on the phone works as well as the page itself, as long as it is this week's timetable and not last month's. People who spend the day in Charsadda, about 13.9 km away, should use that city's page for the hours they are there, since the times shift slightly with the distance. When the day changes unexpectedly, a single fresh check of the page is enough, because the times themselves do not change during the day.

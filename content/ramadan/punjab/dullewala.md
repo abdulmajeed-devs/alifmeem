@@ -1,0 +1,5 @@
+## Dullewala Ramadan: odd nights and Laylat al-Qadr
+
+The Ramadan timetable for Dullewala gives a Sehri and Iftar entry for every fast, with Hanafi times and a separate Jafria column, so each household can use the row it follows. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes. The middle of the month is usually the hardest stretch, when the new routine stops feeling new, so keeping the same Sehri and Iftar times from the table removes one decision a day.
+
+The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. Set the Sehri alarm from the table, not from yesterday's time, because the Sehri end moves a little each morning and a single minute matters at the close of the fast. The month will pass quickly, and the timetable for Dullewala is there to make each fast a little easier to plan than the last.

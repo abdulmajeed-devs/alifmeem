@@ -1,0 +1,5 @@
+## Prayer times in Kalur Kot: travelling to Piplan without missing a prayer
+
+Prayer times in Kalur Kot are calculated for this exact place, not borrowed from the nearest big city, so the Fajr and Maghrib entries here are the ones to trust for Kalur Kot itself. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Kalur Kot may follow either one. Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset.
+
+When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. Keep this page bookmarked, and the question of when to pray in Kalur Kot is answered in a few seconds, every day of the year.

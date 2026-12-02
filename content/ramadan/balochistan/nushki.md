@@ -1,0 +1,5 @@
+## Nushki Ramadan: keeping the timetable to hand
+
+Print the Ramadan timetable for Nushki or save it on your phone before the month begins, so Sehri and Iftar times are available even when the internet is not. A printed copy on the kitchen wall works for the whole household, and a saved copy on the phone works when you are away from home. The timetable runs from the first fast, expected on Tuesday 9 February 2027, through to Eid, with the Ashras marked and the odd nights highlighted. Check it each evening for the next day, rather than trying to remember a whole month of times.
+
+An Iftar shared with family in Nushki works best when the time is agreed in advance, because everyone arrives hungry and the moment itself is short. Cook and set the table before Maghrib, keep the dates and water ready, and open the fast together at the Iftar time in the timetable. If relatives are joining by phone from another town, remember their Iftar may fall a minute or two earlier or later, so let them eat at their own time and call once everyone has broken the fast.

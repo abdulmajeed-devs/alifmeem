@@ -1,0 +1,5 @@
+## Dureji Ramadan: Taraweeh after Isha
+
+After Iftar in Dureji, Taraweeh begins after the Isha prayer, and the Isha time in the timetable is the point from which the evening's prayers run. Eating a light Iftar makes it easier to stand for Taraweeh, while a heavy meal makes the same prayers feel long, so the timetable and the meal are worth planning together. The mosque sets its own Taraweeh start, usually a little after Isha, so check the local announcement as well as the time on this page. A short rest between Iftar and Isha helps most people.
+
+An Iftar shared with family in Dureji works best when the time is agreed in advance, because everyone arrives hungry and the moment itself is short. Cook and set the table before Maghrib, keep the dates and water ready, and open the fast together at the Iftar time in the timetable. If relatives are joining by phone from another town, remember their Iftar may fall a minute or two earlier or later, so let them eat at their own time and call once everyone has broken the fast. The evening after Iftar is then free for prayer and rest.

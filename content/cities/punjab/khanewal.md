@@ -1,0 +1,5 @@
+## Prayer times in Khanewal: Tahajjud, Ishraq and Chasht
+
+Anyone searching for namaz time in Khanewal usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Khanewal may follow either one.
+
+For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset. Once the routine is set, the five prayers mark the day in Khanewal the same way they do everywhere else in Punjab, quietly and on time.

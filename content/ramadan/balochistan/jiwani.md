@@ -1,0 +1,5 @@
+## Jiwani Ramadan: Sehri and the Fajr alarm
+
+Sehri in Jiwani ends at Fajr, and that is the hard edge to plan around, so the alarm needs to go off well before the Sehri time shown in the timetable. Eat and drink first, then leave a few minutes to finish before Fajr begins, rather than eating up to the last second. In the early days of Ramadan 2027 the fasts are in February, when the days are still short, so the Sehri alarm is not as early as it would be in summer. Check the first-day Sehri entry and set the alarm from it.
+
+Sehri in Jiwani is not just a meal before dawn, it is the fuel for the whole fast, so it deserves more thought than a hurried snack at the last minute. Eat something slow and filling, drink water through the night rather than all at once, and finish eating a few minutes before Fajr so the fast begins calmly. In February the nights are cool, which makes the early rise easier, but the days still need the water and food taken at Sehri. The timetable's Sehri entry is the deadline, not the time to start eating.

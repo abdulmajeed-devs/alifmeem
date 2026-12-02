@@ -1,0 +1,5 @@
+## Mach Ramadan: Laylat al-Qadr and the odd nights
+
+The odd nights of the last ten days of Ramadan are the nights to keep free in Mach, because Laylat al-Qadr falls on one of them, and each night begins at Maghrib. The timetable marks the odd nights, so you can see them in advance and arrange work and sleep around them. Spend those nights in prayer and recitation rather than in ordinary evening plans, and rest during the day so the night itself can be used well. The exact night is not known, which is why all five odd nights are worth the effort.
+
+Eid ul-Fitr follows the last fast in Mach, and its date depends on the moon sighting at the end of Ramadan, so the timetable's final days are the ones to watch for the announcement. Plan the Eid prayer, the family meal and any travel only after the sighting is confirmed, and keep the last evening free in case the announcement comes late. Fitrana is given before the Eid prayer, and its amount is announced closer to the time, so check for that announcement rather than guessing.

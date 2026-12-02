@@ -1,0 +1,5 @@
+## Harnoli Ramadan: planning Sehri and Iftar for 2027
+
+The Harnoli Ramadan calendar is a full-month table, so once the month begins there is no need to search daily: find the roza number, read across to Sehri and Iftar, and the day is planned. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking.
+
+Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. That is the whole use of this page: the local Sehri and Iftar for Harnoli, day by day, without borrowing another town's times.

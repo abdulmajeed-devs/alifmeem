@@ -1,0 +1,5 @@
+## Prayer times in Fateh Khan: Iftar and Maghrib on a working day
+
+Fateh Khan lies about 120 km from Multan, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Fateh Khan rather than copying Multan's. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset.
+
+Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset. Keep this page bookmarked, and the question of when to pray in Fateh Khan is answered in a few seconds, every day of the year.

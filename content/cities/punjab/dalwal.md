@@ -1,0 +1,5 @@
+## Prayer times in Dalwal: winter and summer prayer times
+
+Checking Dalwal prayer times here means you are looking at times for this town, in north-central Punjab, instead of guessing from a timetable printed for somewhere else. The nearest city page, Dulmial, lies about 5.4 km to the north-east of Dalwal, so a journey in that direction rarely changes the prayer times by more than a minute or two. Set your Sehri alarm from the Fajr entry, not from the time the mosque loudspeaker usually sounds, because the fast must end before Fajr begins, and the Fajr time here is the one that counts.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. From Dalwal, the closest comparison is Dulmial, about 5.4 km to the north-east, and its times sit within a minute or two of the ones here.

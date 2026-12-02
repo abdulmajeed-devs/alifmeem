@@ -1,0 +1,5 @@
+## Prayer times in Harnoli: the forbidden windows, in plain words
+
+Prayer times in Harnoli are calculated for this exact place, not borrowed from the nearest big city, so the Fajr and Maghrib entries here are the ones to trust for Harnoli itself. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers.
+
+When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. Keep this page bookmarked, and the question of when to pray in Harnoli is answered in a few seconds, every day of the year.

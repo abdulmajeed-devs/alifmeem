@@ -1,0 +1,5 @@
+## Prayer times in Tando Jam: the forbidden windows around sunrise and sunset
+
+There are three short windows each day in Tando Jam when prayer is not offered: just after sunrise, around midday before Dhuhr, and just before sunset. This page shows the sunrise, Dhuhr and sunset times for Tando Jam in southern Sindh, and the forbidden windows sit around those points, so a glance at the timetable tells you when to wait. The midday window, known as Zawal, ends as Dhuhr begins, which makes the Dhuhr time the practical marker for the afternoon. Hatri is the closest city with its own page, roughly 13.5 km north-west of here.
+
+Outside those windows, the day is open for prayer, including the nafl prayers and any prayer you need to make up. If you arrive at the mosque early for Dhuhr, the few minutes before the time begins are the Zawal window, so wait for the Dhuhr time shown here. For Tando Jam, that is the point of this page, with Hatri about 13.5 km to the north-west as the nearest other timetable.

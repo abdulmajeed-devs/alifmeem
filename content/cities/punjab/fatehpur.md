@@ -1,0 +1,5 @@
+## Prayer times in Fatehpur: Iftar and Maghrib on a working day
+
+Fatehpur lies about 106 km from Jhang, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Fatehpur rather than copying Jhang's. Shia households in Fatehpur can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer.
+
+Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. Set the Sehri alarm from the Fajr entry, not from memory, because Fajr moves by a minute or two most days and the drift is easy to miss over a week. For Fatehpur, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

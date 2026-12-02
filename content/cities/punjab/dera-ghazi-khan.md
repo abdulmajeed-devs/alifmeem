@@ -1,0 +1,5 @@
+## Prayer times in Dera Ghazi Khan: the Hanafi and Shafi'i Asr times
+
+The prayer times on this page are worked out for Dera Ghazi Khan itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. The nearest city page, Kot Haibat, lies about 6.5 km to the north of Dera Ghazi Khan, so a journey in that direction rarely changes the prayer times by more than a minute or two. The Qibla from Dera Ghazi Khan faces roughly west, and a compass or a phone app can confirm the direction from the exact spot where you stand to pray.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. The timetable for Kot Haibat, about 6.5 km to the north of Dera Ghazi Khan, is the nearest second opinion if you ever doubt a time on this page.

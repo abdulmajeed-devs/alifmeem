@@ -1,0 +1,5 @@
+## Prayer times in Guliana: Jafria times for Shia households
+
+Guliana sits in northern Punjab, and its prayer times follow the same Karachi method used across the site, with Fajr and Isha calculated at 18 degrees below the horizon. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Guliana may follow either one.
+
+Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

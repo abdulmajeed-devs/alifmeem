@@ -1,0 +1,5 @@
+## Jaranwala Ramadan: the three Ashras, week by week
+
+For anyone in Jaranwala preparing for Ramadan 2027, this page is the local timetable: Sehri and Iftar for every day, the Jafria column alongside the Hanafi one, and the fast length for each roza. The table stays useful all year round, since after Eid it rolls to the next Ramadan, and the countdown on this page always points to the coming month. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid.
+
+Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. The middle of the month is usually the hardest stretch, when the new routine stops feeling new, so keeping the same Sehri and Iftar times from the table removes one decision a day. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

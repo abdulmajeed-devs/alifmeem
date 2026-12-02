@@ -1,0 +1,5 @@
+## Athmuqam Ramadan: planning the fast day by day
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February, with Monday 8 February possible after moon sighting, and this page's table lists Sehri and Iftar for Athmuqam day by day. The Sehri entry is the time by which eating must stop, because it is tied to Fajr, and Iftar falls at Maghrib; the Jafria column gives the times for Fiqh Jafria. The fast-length column shows each day's length for Athmuqam; in February the days are still short up here, and they lengthen gradually.
+
+February fasts are among the shorter ones of the year in northern Pakistan, and they lengthen a little as the month goes on, so the last days feel longer than the first. If you are travelling, Athhmuqam is about 2.4 km to the north-east, and its Iftar will fall a minute or two away from Athmuqam's, so open that city's Ramadan page for the evening you spend there. After Isha, Taraweeh follows in the mosque, and the odd nights of the last ten days carry Laylat al-Qadr, which begins at Maghrib.

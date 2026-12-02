@@ -1,0 +1,5 @@
+## Prayer times in Chak Azam Sahu: Tahajjud and the last part of the night
+
+For anyone in Chak Azam Sahu, the times above are the local answer: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha are all calculated for this town's position. The nearest city page, Muhammad Pur, lies about 4.8 km to the south of Chak Azam Sahu, so a journey in that direction rarely changes the prayer times by more than a minute or two. Asr is shown with the Hanafi time first, and the Shafi'i time beside it, so followers of either school can read the same page and each take the time they follow.
+
+A useful habit is to set two alarms for Fajr, one a few minutes before the time shown, so there is room for wudu without rushing. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. Anyone in Chak Azam Sahu can cross-check against Muhammad Pur, roughly 4.8 km to the south, whenever a journey in that direction is planned.

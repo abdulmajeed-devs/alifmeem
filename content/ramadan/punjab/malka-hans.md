@@ -1,0 +1,5 @@
+## Malka Hans Ramadan: planning Sehri and Iftar for 2027
+
+Planning Ramadan in Malka Hans starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. Fasting while travelling has its own rulings, so anyone on a long journey from Malka Hans during Ramadan should check the guidance on the namaz guide rather than improvising. Set the Sehri alarm from the table, not from yesterday's time, because the Sehri end moves a little each morning and a single minute matters at the close of the fast.
+
+The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. Check the start date when the moon is sighted, then follow the table, and the month in Malka Hans will run on its own local times.

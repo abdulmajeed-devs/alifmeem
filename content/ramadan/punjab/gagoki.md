@@ -1,0 +1,5 @@
+## Gagoki Ramadan: travelling at sunset during Ramadan
+
+Ramadan in Gagoki follows the same expected dates as the rest of Pakistan, with the first fast expected on Tuesday 9 February 2027 and the possibility of Monday 8 February if the moon is sighted early. The first Ashra covers the opening ten days, the second the middle ten, and the third the last ten, and the table marks them so the month's shape is visible at a glance. The Jafria column gives a later Maghrib and a separate Isha for Shia households in Gagoki, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it.
+
+The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Gagoki. Ramadan rewards a steady routine, and a printed timetable for Gagoki is the simplest way to keep one.

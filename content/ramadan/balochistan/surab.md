@@ -1,0 +1,5 @@
+## Surab Ramadan: the first fast and Sehri
+
+Ramadan 2027 in Surab is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted, so the exact start depends on the Ruet-e-Hilal announcement. Treat the 9 February date as the plan and keep the evening of 8 February open, in case the announcement brings the fast forward by a day. The first Sehri ends at Fajr, so set the alarm from the Sehri entry for that morning, and check the timetable again once the start is confirmed.
+
+Ramadan nights in Surab are for more than Taraweeh alone, and the timetable's Isha and Fajr times frame the whole night for prayer and recitation. After Taraweeh, a short rest and then a little Quran before sleep uses the night well, and the last part of the night before Sehri is the best time for Tahajjud. Reading a small portion each night, rather than a large one on a single night, is the habit that usually lasts the month. The Fajr time marks the end of the night's worship, so work backwards from it.

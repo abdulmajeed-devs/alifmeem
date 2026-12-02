@@ -1,0 +1,5 @@
+## Prayer times in Dambudas: Sehri, Jumu'ah and the evening windows
+
+The table above gives today's Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha for Dambudas, calculated by the Karachi method with Fajr and Isha at 18 degrees below the horizon, and it rolls over at midnight Pakistan time. Set your Sehri alarm a little before Fajr ends, and treat Maghrib as the moment the fast opens. Dusso is the nearest city page, about 30.0 km to the north-east, and it is the better reference once you leave Dambudas, since prayer times follow where you are standing. Dambudas sits in Gilgit-Baltistan at about 35.6 degrees north, so its winter days run shorter than the plains further south.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Dambudas itself, not borrowed from a bigger city. The Qibla here is about 255 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

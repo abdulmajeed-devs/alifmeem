@@ -1,0 +1,5 @@
+## Prayer times in Kot Sultan: Iftar and Maghrib on a working day
+
+Kot Sultan lies about 83 km from Multan, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Kot Sultan rather than copying Multan's. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early.
+
+Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. Keep this page bookmarked, and the question of when to pray in Kot Sultan is answered in a few seconds, every day of the year.

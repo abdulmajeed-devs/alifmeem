@@ -1,0 +1,5 @@
+## Chak 54/4 Ramadan: fasts that grow a little longer
+
+Ramadan 2027 is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted a day earlier in Pakistan. For Chak 54/4, the Ramadan timetable on this page lists Sehri and Iftar for each day of the month, calculated for this town in central Punjab rather than borrowed from a larger city. A family split between Chak 54/4 and Narwanwala, around 15.8 km to the north-west, should use each town's own Iftar time rather than one shared time for both places.
+
+The fasts fall in February and March, when the days are still short by summer standards, and they lengthen a little as the month moves towards spring. Eid ul-Fitr follows the end of the month, so the last rows of this table lead straight into the Eid preparations for Chak 54/4. In Chak 54/4, the Sehri and Iftar entries on this page are the local ones, with Narwanwala, about 15.8 km to the north-west, as the nearest comparison.

@@ -1,0 +1,5 @@
+## Prayer times in Jand Khanzada: a calm daily routine around the five prayers
+
+Anyone searching for namaz time in Jand Khanzada usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. Set the Sehri alarm from the Fajr entry, not from memory, because Fajr moves by a minute or two most days and the drift is easy to miss over a week.
+
+The Qibla from Jand Khanzada faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

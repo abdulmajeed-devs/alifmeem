@@ -1,0 +1,5 @@
+## Prayer times in Charala: Isha, Witr and the night
+
+The prayer times on this page are worked out for Charala itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. A short trip to Sahiwal, about 15.0 km to the south, needs no new timetable: the times for Charala and for Sahiwal are close enough that one glance at either page is enough. Your local mosque may set its congregation a few minutes after the times shown here, so use this page for the prayer window and the mosque for the congregation.
+
+When Asr approaches, remember that the Hanafi time comes later than the Shafi'i one, and the page shows both so nobody has to convert between them. This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. Anyone in Charala can cross-check against Sahiwal, roughly 15.0 km to the south, whenever a journey in that direction is planned.

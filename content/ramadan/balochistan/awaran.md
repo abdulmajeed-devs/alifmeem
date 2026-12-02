@@ -1,0 +1,5 @@
+## Awaran Ramadan: how the fast length changes
+
+The fast in Awaran is shortest at the start of Ramadan 2027 and grows a little longer as February turns towards March, because the days are lengthening at that time of year. The timetable shows the fast length for every day, so you can see the change coming instead of feeling it as a surprise in the second week. Plan the heavier meals for Sehri and Iftar in the later days, when the gap between them is wider, and keep water nearby in the evening. The longest fasts of the month are still far shorter than a summer fast.
+
+Sehri in Awaran is not just a meal before dawn, it is the fuel for the whole fast, so it deserves more thought than a hurried snack at the last minute. Eat something slow and filling, drink water through the night rather than all at once, and finish eating a few minutes before Fajr so the fast begins calmly. In February the nights are cool, which makes the early rise easier, but the days still need the water and food taken at Sehri.

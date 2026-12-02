@@ -1,0 +1,5 @@
+## Abdul Hakim Ramadan: Sehri and Iftar for the whole month
+
+Ramadan 2027 is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted a day earlier in Pakistan. Fasting in Abdul Hakim is easier to plan with a timetable made for the town itself, and this page carries the Sehri and Iftar entries for the whole month. Travelling to Haveli Mehr Ghulam Qadir Hiraj, roughly 11.1 km to the north-east, during Ramadan means checking that town's times too, since Sehri and Iftar shift slightly with the journey.
+
+The fasts fall in February and March, when the days are still short by summer standards, and they lengthen a little as the month moves towards spring. Eid ul-Fitr follows the end of the month, so the last rows of this table lead straight into the Eid preparations for Abdul Hakim. In Abdul Hakim, the Sehri and Iftar entries on this page are the local ones, with Haveli Mehr Ghulam Qadir Hiraj, about 11.1 km to the north-east, as the nearest comparison.

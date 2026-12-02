@@ -1,0 +1,5 @@
+## Prayer times in Gulmit: Sehri, Jumu'ah and the evening windows
+
+The table above gives today's Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha for Gulmit, calculated by the Karachi method with Fajr and Isha at 18 degrees below the horizon, and it rolls over at midnight Pakistan time. Set your Sehri alarm a little before Fajr ends, and treat Maghrib as the moment the fast opens. Passu is the nearest city page, about 9.1 km to the north, and it is the better reference once you leave Gulmit, since prayer times follow where you are standing.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Gulmit itself, not borrowed from a bigger city. The Qibla here is about 254 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

@@ -1,0 +1,5 @@
+## Prayer times in Jaglot: when the day's prayers fall, and how to use them
+
+The table above gives today's Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha for Jaglot, calculated by the Karachi method with Fajr and Isha at 18 degrees below the horizon, and it rolls over at midnight Pakistan time. Set your Sehri alarm a little before Fajr ends, and treat Maghrib as the moment the fast opens. The nearest city page is Bunji, about 4.6 km to the south; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so.
+
+Asr is shown both ways here: the Hanafi time first, with the Shafi'i time alongside it, so follow whichever your household or mosque uses. The Qibla from Jaglot is about 254 degrees, roughly west, and the short forbidden windows fall just after Fajr until shortly after sunrise, briefly before Dhuhr, and in the last minutes before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

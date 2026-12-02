@@ -1,0 +1,5 @@
+## Malakwal Ramadan: Iftar plans when family is in Malakwal City
+
+In Malakwal, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. The table stays useful all year round, since after Eid it rolls to the next Ramadan, and the countdown on this page always points to the coming month. Fasting while travelling has its own rulings, so anyone on a long journey from Malakwal during Ramadan should check the guidance on the namaz guide rather than improvising.
+
+Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes. Once the first fast is done, the table does the remembering, and each morning in Malakwal begins with the same small check.

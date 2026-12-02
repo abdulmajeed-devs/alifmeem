@@ -1,0 +1,5 @@
+## Prayer times in Kot Shah Muhammad: Iftar and Maghrib on a working day
+
+Kot Shah Muhammad lies about 26 km from Sheikhupura, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Kot Shah Muhammad rather than copying Sheikhupura's. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone.
+
+When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. Keep this page bookmarked, and the question of when to pray in Kot Shah Muhammad is answered in a few seconds, every day of the year.

@@ -1,0 +1,5 @@
+## Prayer times in Abdul Hakim: using the timetable well
+
+If you live in Abdul Hakim, this page is the one to check before Fajr, because its times are calculated for this exact place in central Punjab and not for the nearest big city. Travellers can use Haveli Mehr Ghulam Qadir Hiraj, the nearest city page about 11.1 km to the north-east, as a cross-check, since its times sit very close to the ones for Abdul Hakim. Set your Sehri alarm from the Fajr entry, not from the time the mosque loudspeaker usually sounds, because the fast must end before Fajr begins, and the Fajr time here is the one that counts.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. From Abdul Hakim, the closest comparison is Haveli Mehr Ghulam Qadir Hiraj, about 11.1 km to the north-east, and its times sit within a minute or two of the ones here.

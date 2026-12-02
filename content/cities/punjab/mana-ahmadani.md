@@ -1,0 +1,5 @@
+## Prayer times in Mana Ahmadani: travelling to Jampur without missing a prayer
+
+Prayer times in Mana Ahmadani are calculated for this exact place, not borrowed from the nearest big city, so the Fajr and Maghrib entries here are the ones to trust for Mana Ahmadani itself. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. Shia households in Mana Ahmadani can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries.
+
+Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. The Qibla from Mana Ahmadani faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. Used daily, this page is simply the local answer for Mana Ahmadani: today's times first, the month below, and the method stated plainly.

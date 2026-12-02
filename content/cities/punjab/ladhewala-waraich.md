@@ -1,0 +1,5 @@
+## Prayer times in Ladhewala Waraich: Jafria times for Shia households
+
+Life in Ladhewala Waraich runs on the same five daily prayers as everywhere in Punjab, and this page gives the local times for Ladhewala Waraich in central Punjab so there is no need to guess from another town's timetable. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone.
+
+If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. That is the whole point of a city page like this one: the right times for Ladhewala Waraich, without borrowing them from somewhere else.

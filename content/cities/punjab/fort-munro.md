@@ -1,0 +1,5 @@
+## Prayer times in Fort Munro: when the mosque timetable differs
+
+Fort Munro is a small place on most maps, but its prayer times are worked out just as carefully as a big city's, using the Karachi method and the town's own position. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. The Qibla from Fort Munro faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate.
+
+The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

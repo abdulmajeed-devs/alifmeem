@@ -1,0 +1,5 @@
+## Prayer times in Jatli: the forbidden windows, in plain words
+
+Jatli sits in northern Punjab, and its prayer times follow the same Karachi method used across the site, with Fajr and Isha calculated at 18 degrees below the horizon. Travelling from Jatli towards Daultala means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry.
+
+In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Shia households in Jatli can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. Once the routine is set, the five prayers mark the day in Jatli the same way they do everywhere else in Punjab, quietly and on time.

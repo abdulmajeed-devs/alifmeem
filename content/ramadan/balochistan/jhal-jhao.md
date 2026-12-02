@@ -1,0 +1,5 @@
+## Jhal Jhao Ramadan: keeping the timetable to hand
+
+Print the Ramadan timetable for Jhal Jhao or save it on your phone before the month begins, so Sehri and Iftar times are available even when the internet is not. A printed copy on the kitchen wall works for the whole household, and a saved copy on the phone works when you are away from home. The timetable runs from the first fast, expected on Tuesday 9 February 2027, through to Eid, with the Ashras marked and the odd nights highlighted. Check it each evening for the next day, rather than trying to remember a whole month of times.
+
+When Ramadan ends in Jhal Jhao, the timetable's job is not quite finished, because the six fasts of Shawwal follow, and the same Sehri and Iftar pattern applies to them. Those fasts can be kept on any six days of Shawwal, together or apart, and Mondays and Thursdays are a natural choice for many people. Use the Jhal Jhao prayer-times page for the Sehri and Iftar times in Shawwal, since the Ramadan timetable itself stops at Eid.

@@ -1,0 +1,5 @@
+## Khushab Ramadan: the three Ashras, week by week
+
+In Khushab, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. Laylat al-Qadr is sought in the odd nights of the last ten days, and each of those nights begins at Maghrib, so the Iftar entry doubles as the start of the night's worship.
+
+The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. The table stays useful all year round, since after Eid it rolls to the next Ramadan, and the countdown on this page always points to the coming month. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

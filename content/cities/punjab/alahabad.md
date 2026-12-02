@@ -1,0 +1,5 @@
+## Prayer times in Alahabad: planning the week ahead
+
+The prayer times on this page are worked out for Alahabad itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. If you are travelling, Talwandi is the nearest city page, roughly 8.6 km to the east, and comparing its times with Alahabad shows how little the clock shifts over that short distance. Tahajjud is prayed in the last part of the night, before Fajr, so the Fajr and Isha entries together frame the window in which it can be offered.
+
+During the winter months the gap between Maghrib and Isha shortens, so an evening plan that works in summer may need to move earlier in December. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. The timetable for Talwandi, about 8.6 km to the east of Alahabad, is the nearest second opinion if you ever doubt a time on this page.

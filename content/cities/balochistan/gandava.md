@@ -1,0 +1,5 @@
+## Prayer times in Gandava: travelling to Bhag
+
+If you are travelling between Gandava and Bhag, check the times for the place where you will actually pray, not the place you left. Bhag lies about 57.9 km to the north-east of Gandava, and the prayer times there are close but not identical. The difference is usually only a minute or two, yet it matters at Fajr and Maghrib, when the window is short. Keep both pages open on your phone before you set off, and use the one for your destination once you arrive.
+
+Outside Ramadan, the Sehri and Iftar times for Gandava are still useful for voluntary fasts, such as Mondays and Thursdays or the white days in the middle of the month. Sehri ends at Fajr, so the Fajr time on this page is the last moment to finish eating and drinking, and Iftar is at Maghrib. A fast kept on a hot day in central Balochistan needs water and rest planned around the heat, so look at the Maghrib time in advance and keep the evening free. The same page serves for every fast of the year.

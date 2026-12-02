@@ -1,0 +1,5 @@
+## Prayer times in Mamu Kanjan: setting a reliable Sehri alarm
+
+Mamu Kanjan is a small place on most maps, but its prayer times are worked out just as carefully as a big city's, using the Karachi method and the town's own position. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset.
+
+A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Mamu Kanjan may follow either one. That is the whole point of a city page like this one: the right times for Mamu Kanjan, without borrowing them from somewhere else.

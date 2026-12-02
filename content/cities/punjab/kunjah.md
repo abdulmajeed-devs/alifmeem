@@ -1,0 +1,5 @@
+## Prayer times in Kunjah: Iftar and Maghrib on a working day
+
+Anyone searching for namaz time in Kunjah usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. New visitors sometimes use a neighbouring town's times out of habit, but Kunjah has its own page for a reason, and the nearest alternative, Chak Pindi, is 7.4 km away. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily.
+
+The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. If anything on this page looks different from the mosque's board, the difference is usually the mosque's own margin, and the prayer window here is the underlying time.

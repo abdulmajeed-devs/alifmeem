@@ -1,0 +1,5 @@
+## Bela Ramadan: Taraweeh after Isha
+
+After Iftar in Bela, Taraweeh begins after the Isha prayer, and the Isha time in the timetable is the point from which the evening's prayers run. Eating a light Iftar makes it easier to stand for Taraweeh, while a heavy meal makes the same prayers feel long, so the timetable and the meal are worth planning together. The mosque sets its own Taraweeh start, usually a little after Isha, so check the local announcement as well as the time on this page. A short rest between Iftar and Isha helps most people.
+
+Not everyone in Bela fasts every day of Ramadan, and the timetable is still useful for those who do not, because it gives the Sehri and Iftar times for the household around them. Travellers, the sick, and those who are pregnant or breastfeeding are exempt, and they make up the fasts later or give fidya where that applies, following the guidance of a scholar they trust. Children who are learning to fast can try a half day and open it at Dhuhr. The rest of the household can still use the same timetable for its own fasts.

@@ -1,0 +1,5 @@
+## Prayer times in Fazilpur: Jafria times for Shia households
+
+Fazilpur is a small place on most maps, but its prayer times are worked out just as carefully as a big city's, using the Karachi method and the town's own position. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Fazilpur may follow either one.
+
+Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. That is the whole point of a city page like this one: the right times for Fazilpur, without borrowing them from somewhere else.

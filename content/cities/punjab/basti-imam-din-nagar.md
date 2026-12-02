@@ -1,0 +1,5 @@
+## Prayer times in Basti Imam Din Nagar: planning the week ahead
+
+The times for Basti Imam Din Nagar on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. When you head towards Kabirwala, around 12.7 km to the west, the prayer times stay almost the same as in Basti Imam Din Nagar, and this page and that one together cover the whole trip. Asr is shown with the Hanafi time first, and the Shafi'i time beside it, so followers of either school can read the same page and each take the time they follow.
+
+A useful habit is to set two alarms for Fajr, one a few minutes before the time shown, so there is room for wudu without rushing. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. Anyone in Basti Imam Din Nagar can cross-check against Kabirwala, roughly 12.7 km to the west, whenever a journey in that direction is planned.

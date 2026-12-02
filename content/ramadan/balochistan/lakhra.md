@@ -1,0 +1,5 @@
+## Lakhra Ramadan: Iftar at sunset
+
+Iftar in Lakhra is at Maghrib, when the sun has set, and the Iftar entry in the timetable is the time to open the fast, whether you are at home or on the road. If you expect to be travelling at sunset, look up the town where you plan to stop and use its Iftar time, because the sunset time shifts as you move across southern Balochistan. Keep dates and water within reach before Maghrib, so the fast can be opened at the right minute without having to search for them.
+
+Compared with Uthal, about 18.2 km to the east of Lakhra, Iftar falls at a slightly different minute, and that is the detail to watch when family in the two places arrange to break the fast together by phone. Agree on each place's own Iftar time first, then agree on a call time after both have eaten, rather than assuming one time serves both. The same applies to Sehri: a shared alarm only works if both households are using the same town's time. Use the Lakhra timetable at home, and the Uthal timetable when you are there.

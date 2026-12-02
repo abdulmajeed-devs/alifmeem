@@ -1,0 +1,5 @@
+## Lodhran Ramadan: Sehri and Iftar with the Jafria column
+
+February fasts in Lodhran are kinder than summer ones, since the days are short, but Sehri still needs an alarm, because Fajr comes early and the window to eat and drink closes with it. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement. The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations.
+
+The Jafria column gives a later Maghrib and a separate Isha for Shia households in Lodhran, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. Ramadan rewards a steady routine, and a printed timetable for Lodhran is the simplest way to keep one.

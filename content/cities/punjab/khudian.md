@@ -1,0 +1,5 @@
+## Prayer times in Khudian: Qibla and the prayer windows
+
+For anyone in Khudian, in central Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Khudian may follow either one.
+
+In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Travelling from Khudian towards Talwandi means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop. Used daily, this page is simply the local answer for Khudian: today's times first, the month below, and the method stated plainly.

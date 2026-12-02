@@ -1,0 +1,5 @@
+## Prayer times in Malakwal City: keeping Fajr in winter
+
+Malakwal City is a small place on most maps, but its prayer times are worked out just as carefully as a big city's, using the Karachi method and the town's own position. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone.
+
+Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Malakwal City may follow either one. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. Keep this page bookmarked, and the question of when to pray in Malakwal City is answered in a few seconds, every day of the year.

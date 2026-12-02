@@ -1,0 +1,5 @@
+## Thorar Ramadan: fasting days, Jafria times and the road
+
+For Thorar, the Ramadan 2027 timetable above runs from the expected first fast on Tuesday 9 February — Monday 8 February if the moon is sighted earlier — through the whole month, with Sehri and Iftar for each day. Sehri closes at Fajr and Iftar opens at Maghrib, and the table carries both Hanafi and Jafria times. The fast-length column shows each day's length for Thorar; in February the days are still short up here, and they lengthen gradually.
+
+In northern Pakistan the February days are short, so the fasts at the start of Ramadan are gentler than the ones at the end, when the sun stays up a little longer each day. On a journey, use the Ramadan page of the town where you will be at sunset; Rawalakot is roughly 11.2 km east of here, and its Maghrib opens your fast that evening. Keep the Sehri and Iftar duas close at hand, and remember that the Jumu'ah prayer in Ramadan follows the usual Dhuhr time. Eid ul-Fitr comes after the Shawwal moon is sighted, about a month after the first fast.

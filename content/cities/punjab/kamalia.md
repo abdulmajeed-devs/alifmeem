@@ -1,0 +1,5 @@
+## Prayer times in Kamalia: the forbidden windows, in plain words
+
+The prayer times for Kamalia on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. Set the Sehri alarm from the Fajr entry, not from memory, because Fajr moves by a minute or two most days and the drift is easy to miss over a week. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily.
+
+Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. If anything on this page looks different from the mosque's board, the difference is usually the mosque's own margin, and the prayer window here is the underlying time.

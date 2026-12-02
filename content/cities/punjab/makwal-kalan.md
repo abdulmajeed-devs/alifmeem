@@ -1,0 +1,5 @@
+## Prayer times in Makwal Kalan: Fajr and Maghrib through the year
+
+For anyone in Makwal Kalan, in central Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone.
+
+The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. If anything on this page looks different from the mosque's board, the difference is usually the mosque's own margin, and the prayer window here is the underlying time.

@@ -1,0 +1,5 @@
+## Bagh Ramadan: using the timetable through the month
+
+For Bagh, the Ramadan 2027 timetable above runs from the expected first fast on Tuesday 9 February — Monday 8 February if the moon is sighted earlier — through the whole month, with Sehri and Iftar for each day. Sehri closes at Fajr and Iftar opens at Maghrib, and the table carries both Hanafi and Jafria times. Check the fast-length column as the month goes on: the days lengthen a little each day, so the final fasts run longer than the first ones.
+
+Because Ramadan falls in February, the days here are still short, and each day adds a minute or two to the fast as the month advances. On a journey, use the Ramadan page of the town where you will be at sunset; Rawalakot is roughly 13.8 km south of here, and its Maghrib opens your fast that evening. The last ten nights are the ones to guard most carefully, with Laylat al-Qadr among the odd nights, each night beginning at Maghrib, and Eid ul-Fitr is announced after the Shawwal moon is sighted, roughly a month after the first fast.

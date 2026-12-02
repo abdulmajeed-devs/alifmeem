@@ -1,0 +1,5 @@
+## Fort Munro Ramadan: Iftar plans when family is in Sakhi Sarwar
+
+For Fort Munro, in southern Punjab, Ramadan 2027 falls in February, which makes the fasts among the shorter ones of the year, with Sehri in the early morning and Iftar in the early evening. Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Fort Munro. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork.
+
+Fasting while travelling has its own rulings, so anyone on a long journey from Fort Munro during Ramadan should check the guidance on the namaz guide rather than improvising. If the moon is sighted a day early and Ramadan begins on Monday 8 February instead, the whole table shifts by one day, so confirm the start with the official announcement. Ramadan rewards a steady routine, and a printed timetable for Fort Munro is the simplest way to keep one.

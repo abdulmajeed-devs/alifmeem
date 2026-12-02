@@ -1,0 +1,5 @@
+## Prayer times in Daultala: using the timetable well
+
+The times for Daultala on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. The nearest city page, Jatli, lies about 3.3 km to the north-west of Daultala, so a journey in that direction rarely changes the prayer times by more than a minute or two. Through the year the times move with the seasons: in June the days are longest, so Fajr comes earliest and Maghrib latest, and in December the pattern turns around.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. The timetable for Jatli, about 3.3 km to the north-west of Daultala, is the nearest second opinion if you ever doubt a time on this page.

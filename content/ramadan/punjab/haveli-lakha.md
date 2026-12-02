@@ -1,0 +1,5 @@
+## Haveli Lakha Ramadan: keeping Sehri simple on workdays
+
+Planning Ramadan in Haveli Lakha starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer.
+
+Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. The middle of the month is usually the hardest stretch, when the new routine stops feeling new, so keeping the same Sehri and Iftar times from the table removes one decision a day. Ramadan rewards a steady routine, and a printed timetable for Haveli Lakha is the simplest way to keep one.

@@ -1,0 +1,5 @@
+## Mandi Bahauddin Ramadan: the three Ashras, week by week
+
+Planning Ramadan in Mandi Bahauddin starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day. Set the Sehri alarm from the table, not from yesterday's time, because the Sehri end moves a little each morning and a single minute matters at the close of the fast.
+
+Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

@@ -1,0 +1,5 @@
+## Chak Fifty-six -Four Right Ramadan: Sehri and Iftar for the whole month
+
+Ramadan 2027 is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted a day earlier in Pakistan. This timetable gives Chak Fifty-six -Four Right its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. A family split between Chak Fifty-six -Four Right and Chak Eighty-eight -Six Right, around 2.7 km to the south-west, should use each town's own Iftar time rather than one shared time for both places.
+
+Laylat al-Qadr is sought on the odd nights of the last ten days, and each of those nights begins at Maghrib, so the Iftar entry marks its start. Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. Households in Chak Fifty-six -Four Right can compare with Chak Eighty-eight -Six Right, roughly 2.7 km to the south-west, before agreeing on a shared Iftar time with relatives there.

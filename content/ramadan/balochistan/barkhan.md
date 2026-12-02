@@ -1,0 +1,5 @@
+## Barkhan Ramadan: Sehri and the Fajr alarm
+
+Sehri in Barkhan ends at Fajr, and that is the hard edge to plan around, so the alarm needs to go off well before the Sehri time shown in the timetable. Eat and drink first, then leave a few minutes to finish before Fajr begins, rather than eating up to the last second. In the early days of Ramadan 2027 the fasts are in February, when the days are still short, so the Sehri alarm is not as early as it would be in summer. Check the first-day Sehri entry and set the alarm from it.
+
+When Ramadan ends in Barkhan, the timetable's job is not quite finished, because the six fasts of Shawwal follow, and the same Sehri and Iftar pattern applies to them. Those fasts can be kept on any six days of Shawwal, together or apart, and Mondays and Thursdays are a natural choice for many people. Use the Barkhan prayer-times page for the Sehri and Iftar times in Shawwal, since the Ramadan timetable itself stops at Eid. Keeping a few voluntary fasts after Ramadan is a gentle way to hold on to the month's habits.

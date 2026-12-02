@@ -1,0 +1,5 @@
+## Prayer times in Dandot: Isha, Witr and the night
+
+The prayer times on this page are worked out for Dandot itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. The closest other city page is Dandot RS, about 2.4 km to the south-east, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. On Friday, Dhuhr is replaced by Jumu'ah, so check the Dhuhr entry as your starting point and then follow your local mosque, which sets its own congregation time.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. The timetable for Dandot RS, about 2.4 km to the south-east of Dandot, is the nearest second opinion if you ever doubt a time on this page.

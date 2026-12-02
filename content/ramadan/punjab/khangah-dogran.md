@@ -1,0 +1,5 @@
+## Khangah Dogran Ramadan: travelling at sunset during Ramadan
+
+The Khangah Dogran Ramadan calendar is a full-month table, so once the month begins there is no need to search daily: find the roza number, read across to Sehri and Iftar, and the day is planned. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid.
+
+If the moon is sighted a day early and Ramadan begins on Monday 8 February instead, the whole table shifts by one day, so confirm the start with the official announcement. Laylat al-Qadr is sought in the odd nights of the last ten days, and each of those nights begins at Maghrib, so the Iftar entry doubles as the start of the night's worship. Ramadan rewards a steady routine, and a printed timetable for Khangah Dogran is the simplest way to keep one.

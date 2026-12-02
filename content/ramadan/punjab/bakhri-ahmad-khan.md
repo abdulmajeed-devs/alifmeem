@@ -1,0 +1,5 @@
+## Bakhri Ahmad Khan Ramadan: printing the timetable
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. The Ramadan table for Bakhri Ahmad Khan covers every fast of the month, with Sehri ending before Fajr and Iftar at Maghrib, both set to this town's own times. The nearest city page, Basti Aukharvand, about 4.6 km to the north-east, is a useful second check for anyone driving that way at sunset during Ramadan.
+
+Travellers, the ill, and others who cannot fast have exemptions in Islamic law, and anyone unsure should ask a local scholar rather than guessing from a timetable. Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. In Bakhri Ahmad Khan, the Sehri and Iftar entries on this page are the local ones, with Basti Aukharvand, about 4.6 km to the north-east, as the nearest comparison.

@@ -1,0 +1,5 @@
+## Chak Ninety-eight -Nine Left Ramadan: the odd nights and Laylat al-Qadr
+
+Ramadan 2027 is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted a day earlier in Pakistan. The Ramadan table for Chak Ninety-eight -Nine Left covers every fast of the month, with Sehri ending before Fajr and Iftar at Maghrib, both set to this town's own times. A family split between Chak Ninety-eight -Nine Left and Chak One Hundred -Nine Left, around 2.2 km to the west, should use each town's own Iftar time rather than one shared time for both places.
+
+The print button gives a clean copy of the timetable for the kitchen wall, which is easier to check at Sehri than a phone screen in the dark. If you are fasting while travelling, use the times of the town where you will be at sunset, not the town you left in the morning. If you fast in Chak Ninety-eight -Nine Left but travel towards Chak One Hundred -Nine Left, about 2.2 km to the west, check that town's timetable as well before sunset.

@@ -1,0 +1,5 @@
+## Prayer times in Kalat: Jumu'ah and the Friday prayer
+
+On Friday the midday prayer in Kalat is Jumu'ah, so the Dhuhr time on this page is the earliest the prayer window opens, not the time of the congregation itself. The khutbah and congregation are set by each mosque, and they usually fall a little after the Dhuhr time shown here. Arrive early enough to hear the khutbah from the start, and plan the rest of the day around the congregation time your own mosque announces. The other four prayers follow the times on this page as usual.
+
+The times here use the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and they are calculated for Kalat itself, in central Balochistan. Your local mosque may still show a slightly different time, because mosques often add a few minutes as a precaution, or follow their own printed timetable. That is normal, and it does not mean either time is wrong. For prayer at home, use the time on this page; for congregation, follow the mosque's announced time.

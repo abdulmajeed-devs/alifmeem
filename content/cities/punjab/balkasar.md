@@ -1,0 +1,5 @@
+## Prayer times in Balkasar: the mosque and the timetable
+
+The times for Balkasar on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. The closest other city page is Bharpur, about 11.4 km to the south-west, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. After sunrise, Ishraq begins a little later and Chasht follows in the late morning, giving two short nafl windows that fit easily into a working day.
+
+Isha stretches late into the night, which makes it the easiest prayer to fit around family time, provided it is not left until the last minutes. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. Anyone in Balkasar can cross-check against Bharpur, roughly 11.4 km to the south-west, whenever a journey in that direction is planned.

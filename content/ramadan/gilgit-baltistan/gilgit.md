@@ -1,0 +1,5 @@
+## Gilgit Ramadan: using the timetable through the month
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February, with Monday 8 February possible after moon sighting, and this page's table lists Sehri and Iftar for Gilgit day by day. The Sehri entry is the time by which eating must stop, because it is tied to Fajr, and Iftar falls at Maghrib; the Jafria column gives the times for Fiqh Jafria. Check the fast-length column as the month goes on: the days lengthen a little each day, so the final fasts run longer than the first ones.
+
+February fasts are among the shorter ones of the year in the far north, and they lengthen a little as the month goes on, so the last days feel longer than the first. On a journey, use the Ramadan page of the town where you will be at sunset; Jaglot is roughly 38.0 km south-east of here, and its Maghrib opens your fast that evening. After Isha, Taraweeh follows in the mosque, and the odd nights of the last ten days carry Laylat al-Qadr, which begins at Maghrib.

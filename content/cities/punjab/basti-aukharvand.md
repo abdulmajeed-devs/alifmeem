@@ -1,0 +1,5 @@
+## Prayer times in Basti Aukharvand: the Hanafi and Shafi'i Asr times
+
+The times for Basti Aukharvand on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. If you are travelling, Basti Machi is the nearest city page, roughly 1.2 km to the north-east, and comparing its times with Basti Aukharvand shows how little the clock shifts over that short distance. The Qibla from Basti Aukharvand faces roughly west, and a compass or a phone app can confirm the direction from the exact spot where you stand to pray.
+
+Isha stretches late into the night, which makes it the easiest prayer to fit around family time, provided it is not left until the last minutes. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. The timetable for Basti Machi, about 1.2 km to the north-east of Basti Aukharvand, is the nearest second opinion if you ever doubt a time on this page.

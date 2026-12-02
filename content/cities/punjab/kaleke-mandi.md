@@ -1,0 +1,5 @@
+## Prayer times in Kaleke Mandi: when the mosque timetable differs
+
+Kaleke Mandi sits in central Punjab, and its prayer times follow the same Karachi method used across the site, with Fajr and Isha calculated at 18 degrees below the horizon. For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr.
+
+New visitors sometimes use a neighbouring town's times out of habit, but Kaleke Mandi has its own page for a reason, and the nearest alternative, Hafizabad, is 13.4 km away. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. If anything on this page looks different from the mosque's board, the difference is usually the mosque's own margin, and the prayer window here is the underlying time.

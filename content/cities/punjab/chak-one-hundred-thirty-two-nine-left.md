@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Thirty-two -Nine Left: reading the 30-day table
+
+The times for Chak One Hundred Thirty-two -Nine Left on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. Travellers can use Chak Ninety-nine -Six Right, the nearest city page about 1.8 km to the north-west, as a cross-check, since its times sit very close to the ones for Chak One Hundred Thirty-two -Nine Left. Isha is the last of the five daily prayers, and Witr follows it, so an evening routine that starts with the Isha entry on this page covers both.
+
+A useful habit is to set two alarms for Fajr, one a few minutes before the time shown, so there is room for wudu without rushing. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. Anyone in Chak One Hundred Thirty-two -Nine Left can cross-check against Chak Ninety-nine -Six Right, roughly 1.8 km to the north-west, whenever a journey in that direction is planned.

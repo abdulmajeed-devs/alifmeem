@@ -1,0 +1,5 @@
+## Prayer times in Amra Kalan: the mosque and the timetable
+
+The times for Amra Kalan on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. A short trip to Dinga, about 5.4 km to the south-east, needs no new timetable: the times for Amra Kalan and for Dinga are close enough that one glance at either page is enough. Set your Sehri alarm from the Fajr entry, not from the time the mosque loudspeaker usually sounds, because the fast must end before Fajr begins, and the Fajr time here is the one that counts.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. From Amra Kalan, the closest comparison is Dinga, about 5.4 km to the south-east, and its times sit within a minute or two of the ones here.

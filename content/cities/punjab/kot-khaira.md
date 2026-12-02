@@ -1,0 +1,5 @@
+## Prayer times in Kot Khaira: Tahajjud, Ishraq and Chasht
+
+Kot Khaira lies about 11 km from Jhang, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Kot Khaira rather than copying Jhang's. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift.
+
+Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. That is the whole point of a city page like this one: the right times for Kot Khaira, without borrowing them from somewhere else.

@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Eighty-eight Nine A Left: Isha, Witr and the night
+
+For anyone in Chak One Hundred Eighty-eight Nine A Left, the times above are the local answer: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha are all calculated for this town's position. The nearest city page, Chak One Hundred Eighty-seven Nine Left, lies about 1.9 km to the south of Chak One Hundred Eighty-eight Nine A Left, so a journey in that direction rarely changes the prayer times by more than a minute or two. On Friday, Dhuhr is replaced by Jumu'ah, so check the Dhuhr entry as your starting point and then follow your local mosque, which sets its own congregation time.
+
+This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. The timetable for Chak One Hundred Eighty-seven Nine Left, about 1.9 km to the south of Chak One Hundred Eighty-eight Nine A Left, is the nearest second opinion if you ever doubt a time on this page.

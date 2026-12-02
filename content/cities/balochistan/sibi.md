@@ -1,0 +1,5 @@
+## Prayer times in Sibi: planning the month ahead
+
+The 30-day timetable for Sibi is there to be used, not just glanced at, especially when a journey or a run of early starts is coming up. Fajr and Maghrib shift a little each day, and over a month the shift adds up to a noticeable change, so a time memorised at the start of the month will be wrong by the end of it. Check the table at the start of each week, note the Fajr and Maghrib times for the days ahead, and set alarms from the table rather than from memory.
+
+Followers of Fiqh Jafria in Sibi will find their own Sehri, Iftar, Maghrib and Isha times on this page as well, calculated by the Jafari method, and they differ from the Hanafi times in a small but important way. Jafria Maghrib comes a little later, after the redness has left the eastern sky, and Jafria Iftar follows that Maghrib time rather than the sunset time. Check the Jafria column before breaking a fast or starting Maghrib, and do not mix the two columns in the same evening.

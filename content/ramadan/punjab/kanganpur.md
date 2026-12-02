@@ -1,0 +1,5 @@
+## Kanganpur Ramadan: odd nights and Laylat al-Qadr
+
+The Ramadan timetable for Kanganpur gives a Sehri and Iftar entry for every fast, with Hanafi times and a separate Jafria column, so each household can use the row it follows. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork. If the moon is sighted a day early and Ramadan begins on Monday 8 February instead, the whole table shifts by one day, so confirm the start with the official announcement.
+
+Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer. The table stays useful all year round, since after Eid it rolls to the next Ramadan, and the countdown on this page always points to the coming month. For Kanganpur, the plan is short: confirm the first fast, set the Sehri alarm from the table, and open each fast at the Iftar entry for that day.

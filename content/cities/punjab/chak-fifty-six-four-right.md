@@ -1,0 +1,5 @@
+## Prayer times in Chak Fifty-six -Four Right: using the timetable well
+
+This page gives Chak Fifty-six -Four Right its own prayer times, calculated for this town in central Punjab, so you do not have to adjust a neighbouring city's timetable by guesswork. The nearest city page, Chak Eighty-eight -Six Right, lies about 2.7 km to the south-west of Chak Fifty-six -Four Right, so a journey in that direction rarely changes the prayer times by more than a minute or two. After sunrise, Ishraq begins a little later and Chasht follows in the late morning, giving two short nafl windows that fit easily into a working day.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. Anyone in Chak Fifty-six -Four Right can cross-check against Chak Eighty-eight -Six Right, roughly 2.7 km to the south-west, whenever a journey in that direction is planned.

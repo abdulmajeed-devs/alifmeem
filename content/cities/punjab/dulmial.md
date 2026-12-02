@@ -1,0 +1,5 @@
+## Prayer times in Dulmial: keeping Fajr in winter
+
+The prayer times for Dulmial on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. Travelling from Dulmial towards Dalwal means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page.
+
+The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Dulmial may follow either one. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

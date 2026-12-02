@@ -1,0 +1,5 @@
+## Amir Kalasa Ramadan: printing the timetable
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. Fasting in Amir Kalasa is easier to plan with a timetable made for the town itself, and this page carries the Sehri and Iftar entries for the whole month. Travelling to Banian, roughly 0.9 km to the north-east, during Ramadan means checking that town's times too, since Sehri and Iftar shift slightly with the journey.
+
+Fiqh Jafria times are shown alongside the Hanafi ones, with a later Maghrib and Iftar, so Shia households in Amir Kalasa can follow the same page without a separate timetable. The duas for Sehri and Iftar are linked from the Ramadan pages, and reading them together as a family turns the timetable into a shared routine. If you fast in Amir Kalasa but travel towards Banian, about 0.9 km to the north-east, check that town's timetable as well before sunset.

@@ -1,0 +1,5 @@
+## Prayer times in Jhelum: Hanafi and Shafi'i Asr, side by side
+
+Jhelum is a small place on most maps, but its prayer times are worked out just as carefully as a big city's, using the Karachi method and the town's own position. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. The Qibla from Jhelum faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate.
+
+After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect. Shia households in Jhelum can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. If anything on this page looks different from the mosque's board, the difference is usually the mosque's own margin, and the prayer window here is the underlying time.

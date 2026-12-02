@@ -1,0 +1,5 @@
+## Prayer times in Guliana: Qibla and the prayer windows
+
+In Guliana, northern Punjab, the prayer windows move with the seasons, so a time that felt right in summer will be wrong by winter, and the 30-day table below is the simple way to stay current. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early.
+
+Travelling from Guliana towards Mankiala means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop. When the phone shows another time zone after travel, check that it is back on Pakistan time before trusting any prayer alarm, because a wrong zone shifts every entry. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

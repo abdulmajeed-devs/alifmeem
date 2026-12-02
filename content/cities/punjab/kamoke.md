@@ -1,0 +1,5 @@
+## Prayer times in Kamoke: Fajr and Maghrib through the year
+
+Kamoke is a small place on most maps, but its prayer times are worked out just as carefully as a big city's, using the Karachi method and the town's own position. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. Keep this page bookmarked, and the question of when to pray in Kamoke is answered in a few seconds, every day of the year.

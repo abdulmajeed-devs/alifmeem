@@ -1,0 +1,5 @@
+## Bhag Ramadan: Iftar at sunset
+
+Iftar in Bhag is at Maghrib, when the sun has set, and the Iftar entry in the timetable is the time to open the fast, whether you are at home or on the road. If you expect to be travelling at sunset, look up the town where you plan to stop and use its Iftar time, because the sunset time shifts as you move across central Balochistan. Keep dates and water within reach before Maghrib, so the fast can be opened at the right minute without having to search for them.
+
+When Ramadan ends in Bhag, the timetable's job is not quite finished, because the six fasts of Shawwal follow, and the same Sehri and Iftar pattern applies to them. Those fasts can be kept on any six days of Shawwal, together or apart, and Mondays and Thursdays are a natural choice for many people. Use the Bhag prayer-times page for the Sehri and Iftar times in Shawwal, since the Ramadan timetable itself stops at Eid. Keeping a few voluntary fasts after Ramadan is a gentle way to hold on to the month's habits.

@@ -1,0 +1,5 @@
+## Prayer times in Malakwal: when the mosque timetable differs
+
+Prayer times in Malakwal are calculated for this exact place, not borrowed from the nearest big city, so the Fajr and Maghrib entries here are the ones to trust for Malakwal itself. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins.
+
+Shia households in Malakwal can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

@@ -1,0 +1,5 @@
+## Prayer times in Kabirwala: Jafria times for Shia households
+
+In Kabirwala, southern Punjab, the prayer windows move with the seasons, so a time that felt right in summer will be wrong by winter, and the 30-day table below is the simple way to stay current. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. Shia households in Kabirwala can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries.
+
+If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. That is the whole point of a city page like this one: the right times for Kabirwala, without borrowing them from somewhere else.

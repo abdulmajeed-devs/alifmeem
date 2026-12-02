@@ -1,0 +1,5 @@
+## Prayer times in Kalaya: the Fajr alarm and the neighbour's clock
+
+This page gives **Kalaya** its own prayer times, worked out by the Karachi method, so the Fajr and Maghrib you see here belong to this place and not to a larger town nearby. Ain Posh is the nearest city page, about 2.4 km to the north-east, so its Fajr and Maghrib sit close to Kalaya's without matching it exactly. Set the Fajr alarm from this page the night before, and give yourself a small margin, because Fajr moves earlier or later through the year and yesterday's time is already out of date.
+
+The forbidden windows around sunrise, at midday before Dhuhr, and before sunset are marked on this page, and they are the short stretches when voluntary prayer is paused, not the times of the obligatory prayers themselves. The site caches each day's page until midnight Pakistan time, so the times you see in the morning are the same ones you will see in the evening, and they roll over automatically overnight. For Kalaya, the nearest comparison is Ain Posh, about 2.4 km to the north-east.

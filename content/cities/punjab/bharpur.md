@@ -1,0 +1,5 @@
+## Prayer times in Bharpur: using the timetable well
+
+Checking Bharpur prayer times here means you are looking at times for this town, in north-central Punjab, instead of guessing from a timetable printed for somewhere else. A short trip to Dhok Awan, about 4.4 km to the west, needs no new timetable: the times for Bharpur and for Dhok Awan are close enough that one glance at either page is enough. Set your Sehri alarm from the Fajr entry, not from the time the mosque loudspeaker usually sounds, because the fast must end before Fajr begins, and the Fajr time here is the one that counts.
+
+During the winter months the gap between Maghrib and Isha shortens, so an evening plan that works in summer may need to move earlier in December. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. From Bharpur, the closest comparison is Dhok Awan, about 4.4 km to the west, and its times sit within a minute or two of the ones here.

@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Thirty-eight Nine Left: prayer times for travellers
+
+If you live in Chak One Hundred Thirty-eight Nine Left, this page is the one to check before Fajr, because its times are calculated for this exact place in central Punjab and not for the nearest big city. A short trip to Chak One Hundred Forty-two Nine Left, about 2.1 km to the south-west, needs no new timetable: the times for Chak One Hundred Thirty-eight Nine Left and for Chak One Hundred Forty-two Nine Left are close enough that one glance at either page is enough. Tahajjud is prayed in the last part of the night, before Fajr, so the Fajr and Isha entries together frame the window in which it can be offered.
+
+The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. The timetable for Chak One Hundred Forty-two Nine Left, about 2.1 km to the south-west of Chak One Hundred Thirty-eight Nine Left, is the nearest second opinion if you ever doubt a time on this page.

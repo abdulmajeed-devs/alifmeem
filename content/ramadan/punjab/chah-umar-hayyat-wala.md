@@ -1,0 +1,5 @@
+## Chah Umar Hayyat Wala Ramadan: printing the timetable
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. Fasting in Chah Umar Hayyat Wala is easier to plan with a timetable made for the town itself, and this page carries the Sehri and Iftar entries for the whole month. If relatives fast in Shujaabad, about 19.8 km to the north-west, compare the two towns' Iftar entries before agreeing on a phone call, because each place opens its fast at its own Maghrib.
+
+Reading down the table shows the fasts growing slightly longer day by day, which helps the household prepare for the last ten days. Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. If you fast in Chah Umar Hayyat Wala but travel towards Shujaabad, about 19.8 km to the north-west, check that town's timetable as well before sunset.

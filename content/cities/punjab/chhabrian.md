@@ -1,0 +1,5 @@
+## Prayer times in Chhabrian: the mosque and the timetable
+
+If you live in Chhabrian, this page is the one to check before Fajr, because its times are calculated for this exact place in northern Punjab and not for the nearest big city. When you head towards Dhari Rai Ditta, around 20.4 km to the west, the prayer times stay almost the same as in Chhabrian, and this page and that one together cover the whole trip. Set your Sehri alarm from the Fajr entry, not from the time the mosque loudspeaker usually sounds, because the fast must end before Fajr begins, and the Fajr time here is the one that counts.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. From Chhabrian, the closest comparison is Dhari Rai Ditta, about 20.4 km to the west, and its times sit within a minute or two of the ones here.

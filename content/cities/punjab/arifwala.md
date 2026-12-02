@@ -1,0 +1,5 @@
+## Prayer times in Arifwala: Tahajjud and the last part of the night
+
+For anyone in Arifwala, the times above are the local answer: Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha are all calculated for this town's position. The closest other city page is Qabula, about 12.5 km to the south, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. Asr is shown with the Hanafi time first, and the Shafi'i time beside it, so followers of either school can read the same page and each take the time they follow.
+
+When Asr approaches, remember that the Hanafi time comes later than the Shafi'i one, and the page shows both so nobody has to convert between them. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. Anyone in Arifwala can cross-check against Qabula, roughly 12.5 km to the south, whenever a journey in that direction is planned.

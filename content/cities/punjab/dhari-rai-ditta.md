@@ -1,0 +1,5 @@
+## Prayer times in Dhari Rai Ditta: Fajr first, everything after it
+
+If you live in Dhari Rai Ditta, this page is the one to check before Fajr, because its times are calculated for this exact place in northern Punjab and not for the nearest big city. The nearest city page, Fatehjang, lies about 18.5 km to the north-west of Dhari Rai Ditta, so a journey in that direction rarely changes the prayer times by more than a minute or two. On Friday, Dhuhr is replaced by Jumu'ah, so check the Dhuhr entry as your starting point and then follow your local mosque, which sets its own congregation time.
+
+A useful habit is to set two alarms for Fajr, one a few minutes before the time shown, so there is room for wudu without rushing. This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. The timetable for Fatehjang, about 18.5 km to the north-west of Dhari Rai Ditta, is the nearest second opinion if you ever doubt a time on this page.

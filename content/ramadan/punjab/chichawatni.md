@@ -1,0 +1,5 @@
+## Chichawatni Ramadan: a month planned from one page
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. This timetable gives Chichawatni its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. The nearest city page, Chak Thirty-one -Eleven Left, about 11.8 km to the south, is a useful second check for anyone driving that way at sunset during Ramadan.
+
+Fiqh Jafria times are shown alongside the Hanafi ones, with a later Maghrib and Iftar, so Shia households in Chichawatni can follow the same page without a separate timetable. Eid ul-Fitr follows the end of the month, so the last rows of this table lead straight into the Eid preparations for Chichawatni. In Chichawatni, the Sehri and Iftar entries on this page are the local ones, with Chak Thirty-one -Eleven Left, about 11.8 km to the south, as the nearest comparison.

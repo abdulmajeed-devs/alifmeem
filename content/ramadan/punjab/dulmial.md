@@ -1,0 +1,5 @@
+## Dulmial Ramadan: a printed timetable for the kitchen wall
+
+In Dulmial, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes. The Jafria column gives a later Maghrib and a separate Isha for Shia households in Dulmial, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it.
+
+If the moon is sighted a day early and Ramadan begins on Monday 8 February instead, the whole table shifts by one day, so confirm the start with the official announcement. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. With the timetable in hand, Ramadan in Dulmial is a matter of reading the day's row each morning and letting the rest of the day follow.

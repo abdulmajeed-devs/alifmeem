@@ -1,0 +1,5 @@
+## Prayer times in Attock: Asr in both schools
+
+The prayer times on this page are worked out for Attock itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. The nearest city page, Mansar, lies about 0.5 km to the south-east of Attock, so a journey in that direction rarely changes the prayer times by more than a minute or two. On Friday, Dhuhr is replaced by Jumu'ah, so check the Dhuhr entry as your starting point and then follow your local mosque, which sets its own congregation time.
+
+During the winter months the gap between Maghrib and Isha shortens, so an evening plan that works in summer may need to move earlier in December. This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. The timetable for Mansar, about 0.5 km to the south-east of Attock, is the nearest second opinion if you ever doubt a time on this page.

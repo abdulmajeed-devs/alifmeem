@@ -1,0 +1,5 @@
+## Kot Malik Barkhurdar Ramadan: Sehri and the Fajr alarm
+
+Sehri in Kot Malik Barkhurdar ends at Fajr, and that is the hard edge to plan around, so the alarm needs to go off well before the Sehri time shown in the timetable. Eat and drink first, then leave a few minutes to finish before Fajr begins, rather than eating up to the last second. In the early days of Ramadan 2027 the fasts are in February, when the days are still short, so the Sehri alarm is not as early as it would be in summer. Check the first-day Sehri entry and set the alarm from it.
+
+An Iftar shared with family in Kot Malik Barkhurdar works best when the time is agreed in advance, because everyone arrives hungry and the moment itself is short. Cook and set the table before Maghrib, keep the dates and water ready, and open the fast together at the Iftar time in the timetable. If relatives are joining by phone from another town, remember their Iftar may fall a minute or two earlier or later, so let them eat at their own time and call once everyone has broken the fast.

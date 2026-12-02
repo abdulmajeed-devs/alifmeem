@@ -1,0 +1,5 @@
+## Kharan Ramadan: Iftar at sunset
+
+Iftar in Kharan is at Maghrib, when the sun has set, and the Iftar entry in the timetable is the time to open the fast, whether you are at home or on the road. If you expect to be travelling at sunset, look up the town where you plan to stop and use its Iftar time, because the sunset time shifts as you move across central Balochistan. Keep dates and water within reach before Maghrib, so the fast can be opened at the right minute without having to search for them.
+
+Not everyone in Kharan fasts every day of Ramadan, and the timetable is still useful for those who do not, because it gives the Sehri and Iftar times for the household around them. Travellers, the sick, and those who are pregnant or breastfeeding are exempt, and they make up the fasts later or give fidya where that applies, following the guidance of a scholar they trust. Children who are learning to fast can try a half day and open it at Dhuhr. The rest of the household can still use the same timetable for its own fasts.

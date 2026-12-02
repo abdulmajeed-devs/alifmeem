@@ -1,0 +1,5 @@
+## Prayer times in Kot Samaba: Iftar and Maghrib on a working day
+
+The prayer times for Kot Samaba on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins.
+
+The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. The Qibla from Kot Samaba faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. Used daily, this page is simply the local answer for Kot Samaba: today's times first, the month below, and the method stated plainly.

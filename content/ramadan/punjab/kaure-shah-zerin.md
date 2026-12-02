@@ -1,0 +1,5 @@
+## Kaure Shah Zerin Ramadan: Eid ul-Fitr after the month ends
+
+February fasts in Kaure Shah Zerin are kinder than summer ones, since the days are short, but Sehri still needs an alarm, because Fajr comes early and the window to eat and drink closes with it. The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid.
+
+Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer. Fasting while travelling has its own rulings, so anyone on a long journey from Kaure Shah Zerin during Ramadan should check the guidance on the namaz guide rather than improvising. Ramadan rewards a steady routine, and a printed timetable for Kaure Shah Zerin is the simplest way to keep one.

@@ -1,0 +1,5 @@
+## Raishian Ramadan: fasting days, Jafria times and the road
+
+For Raishian, the Ramadan 2027 timetable above runs from the expected first fast on Tuesday 9 February — Monday 8 February if the moon is sighted earlier — through the whole month, with Sehri and Iftar for each day. Sehri closes at Fajr and Iftar opens at Maghrib, and the table carries both Hanafi and Jafria times. In northern Pakistan the February days are short, so the fasts here are shorter than in high summer, and the fast-length column shows how they grow day by day.
+
+In northern Pakistan the February days are short, so the fasts at the start of Ramadan are gentler than the ones at the end, when the sun stays up a little longer each day. If you are travelling, Hattian Bala is about 12.2 km to the south-west, and its Iftar will fall a minute or two away from Raishian's, so open that city's Ramadan page for the evening you spend there. Keep the Sehri and Iftar duas close at hand, and remember that the Jumu'ah prayer in Ramadan follows the usual Dhuhr time.

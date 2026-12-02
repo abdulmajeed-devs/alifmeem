@@ -1,0 +1,5 @@
+## Khakhi Ramadan: travelling at sunset during Ramadan
+
+February fasts in Khakhi are kinder than summer ones, since the days are short, but Sehri still needs an alarm, because Fajr comes early and the window to eat and drink closes with it. The Jafria column gives a later Maghrib and a separate Isha for Shia households in Khakhi, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it. Fasting while travelling has its own rulings, so anyone on a long journey from Khakhi during Ramadan should check the guidance on the namaz guide rather than improvising.
+
+Iftar is the Maghrib entry for that day, so if you are on the road at sunset, plan the stop before Maghrib rather than hoping to reach home in time. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid. With the timetable in hand, Ramadan in Khakhi is a matter of reading the day's row each morning and letting the rest of the day follow.

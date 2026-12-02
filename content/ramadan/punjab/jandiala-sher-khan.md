@@ -1,0 +1,5 @@
+## Jandiala Sher Khan Ramadan: keeping Sehri simple on workdays
+
+Planning Ramadan in Jandiala Sher Khan starts with two entries, the Sehri end and the Iftar opening, and the table on this page carries both for the whole month, day by day. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes. If the moon is sighted a day early and Ramadan begins on Monday 8 February instead, the whole table shifts by one day, so confirm the start with the official announcement.
+
+For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid. The Jafria column gives a later Maghrib and a separate Isha for Shia households in Jandiala Sher Khan, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it. Ramadan rewards a steady routine, and a printed timetable for Jandiala Sher Khan is the simplest way to keep one.

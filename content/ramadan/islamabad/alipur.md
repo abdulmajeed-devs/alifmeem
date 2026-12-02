@@ -1,0 +1,5 @@
+## Alipur Ramadan: fasting days, Jafria times and the road
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February, with Monday 8 February possible after moon sighting, and this page's table lists Sehri and Iftar for Alipur day by day. The Sehri entry is the time by which eating must stop, because it is tied to Fajr, and Iftar falls at Maghrib; the Jafria column gives the times for Fiqh Jafria. The fast-length column shows each day's length for Alipur; in February the days are still short up here, and they lengthen gradually.
+
+In northern Pakistan the February days are short, so the fasts at the start of Ramadan are gentler than the ones at the end, when the sun stays up a little longer each day. If you are travelling, Lohi Behr is about 7.6 km to the south, and its Iftar will fall a minute or two away from Alipur's, so open that city's Ramadan page for the evening you spend there. Keep the Sehri and Iftar duas close at hand, and remember that the Jumu'ah prayer in Ramadan follows the usual Dhuhr time.

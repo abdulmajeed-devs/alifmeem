@@ -1,0 +1,5 @@
+## Prayer times in Dadhar: finding the Qibla in Dadhar
+
+The Qibla from Dadhar is about 259 degrees, roughly to the west, and that single figure is the most useful one to keep when you are praying somewhere new. A compass app on your phone will point the same way, but check it away from metal doors and car bodies, which can pull the needle off. In a room, pick one fixed reference, such as a window or a wall, and use it each time so you do not have to measure again. When in doubt, the direction used by the nearest mosque is a good check.
+
+Make a habit of checking the Dadhar page once a day, ideally in the evening, because the times roll over at midnight Pakistan time and tomorrow's Fajr is already different. A bookmark on the phone's home screen makes that check take seconds, and it removes the commonest mistake, which is praying by yesterday's time. If you are up late, remember that the page after midnight is already showing the new day, so the Fajr time you see is for the morning that is only hours away.

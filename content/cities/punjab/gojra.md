@@ -1,0 +1,5 @@
+## Prayer times in Gojra: the forbidden windows, in plain words
+
+The nearest other city page to Gojra is Sammundri, about 25.7 km to the ESE, yet Gojra has its own Fajr and Maghrib, and the difference between the two towns is worth checking before travelling. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset.
+
+The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. Once the routine is set, the five prayers mark the day in Gojra the same way they do everywhere else in Punjab, quietly and on time.

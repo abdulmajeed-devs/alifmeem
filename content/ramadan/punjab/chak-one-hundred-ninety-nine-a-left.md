@@ -1,0 +1,5 @@
+## Chak One Hundred Ninety Nine A Left Ramadan: a calm first week
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February 2027, with Monday 8 February as the possible earlier start once the moon sighting is announced. Fasting in Chak One Hundred Ninety Nine A Left is easier to plan with a timetable made for the town itself, and this page carries the Sehri and Iftar entries for the whole month. A family split between Chak One Hundred Ninety Nine A Left and Chak Hundred One, around 2.1 km to the north, should use each town's own Iftar time rather than one shared time for both places.
+
+The month is traditionally divided into three Ashras of ten days each, and the timetable marks them so the household can follow the month's progress at a glance. If you are fasting while travelling, use the times of the town where you will be at sunset, not the town you left in the morning. Households in Chak One Hundred Ninety Nine A Left can compare with Chak Hundred One, roughly 2.1 km to the north, before agreeing on a shared Iftar time with relatives there.

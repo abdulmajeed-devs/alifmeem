@@ -1,0 +1,5 @@
+## Prayer times in Kallar Kahar: a calm daily routine around the five prayers
+
+Anyone searching for namaz time in Kallar Kahar usually wants one thing first, today's times, and the table at the top of this page is the quickest way to get them. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone.
+
+If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins. Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

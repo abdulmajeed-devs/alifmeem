@@ -1,0 +1,5 @@
+## Khangarh Ramadan: keeping Sehri simple on workdays
+
+For anyone in Khangarh preparing for Ramadan 2027, this page is the local timetable: Sehri and Iftar for every day, the Jafria column alongside the Hanafi one, and the fast length for each roza. Laylat al-Qadr is sought in the odd nights of the last ten days, and each of those nights begins at Maghrib, so the Iftar entry doubles as the start of the night's worship. A shared family timetable, one copy on the fridge and one on the phone, keeps everyone in Khangarh on the same Sehri and Iftar, even when work and school split the day.
+
+For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. Once the first fast is done, the table does the remembering, and each morning in Khangarh begins with the same small check.

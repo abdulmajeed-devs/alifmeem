@@ -1,0 +1,5 @@
+## Prayer times in Dher Ummed Ali Shah: prayer times for travellers
+
+The times for Dher Ummed Ali Shah on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. Travellers can use Daud Khel, the nearest city page about 4.8 km to the north, as a cross-check, since its times sit very close to the ones for Dher Ummed Ali Shah. Tahajjud is prayed in the last part of the night, before Fajr, so the Fajr and Isha entries together frame the window in which it can be offered.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. The timetable for Daud Khel, about 4.8 km to the north of Dher Ummed Ali Shah, is the nearest second opinion if you ever doubt a time on this page.

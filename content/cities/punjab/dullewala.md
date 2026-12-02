@@ -1,0 +1,5 @@
+## Prayer times in Dullewala: when the mosque timetable differs
+
+Prayer times in Dullewala are calculated for this exact place, not borrowed from the nearest big city, so the Fajr and Maghrib entries here are the ones to trust for Dullewala itself. New visitors sometimes use a neighbouring town's times out of habit, but Dullewala has its own page for a reason, and the nearest alternative, Darya Khan, is 32.1 km away. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. Used daily, this page is simply the local answer for Dullewala: today's times first, the month below, and the method stated plainly.

@@ -1,0 +1,5 @@
+## Mana Ahmadani Ramadan: odd nights and Laylat al-Qadr
+
+For Mana Ahmadani, in southern Punjab, Ramadan 2027 falls in February, which makes the fasts among the shorter ones of the year, with Sehri in the early morning and Iftar in the early evening. Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. The first Ashra covers the opening ten days, the second the middle ten, and the third the last ten, and the table marks them so the month's shape is visible at a glance.
+
+The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. Check the start date when the moon is sighted, then follow the table, and the month in Mana Ahmadani will run on its own local times.

@@ -1,0 +1,5 @@
+## Prayer times in Amirabad: setting a reliable Fajr alarm
+
+For anyone in Amirabad who needs to be up before dawn, the Fajr time on this page is the one to set the alarm by, with a few minutes to spare for wudu and a short prayer before the congregation. Amirabad lies in central Khyber Pakhtunkhwa, about 6.2 km to the north-west of Khalabat, so its dawn comes a little earlier or later than in the towns around it, and a timetable borrowed from another place can easily be off by several minutes.
+
+A useful routine is to check the Fajr entry the night before, set two alarms a few minutes apart, and keep the phone where it cannot be slept through. People travelling out of Amirabad in the morning should check the Fajr time for the place they are going to as well, since the nearest city page, Khalabat, may already show a slightly different dawn. If the alarm goes off and the sky still looks dark, that is normal in winter, when Fajr falls well before sunrise, so the clock on this page is a better guide than the light outside.

@@ -1,0 +1,5 @@
+## Prayer times in Chah Umar Hayyat Wala: reading the 30-day table
+
+The times for Chah Umar Hayyat Wala on this page belong to this town alone, which matters most at Fajr and Maghrib, when a few minutes decide whether a fast or a prayer is on time. If you are travelling, Shujaabad is the nearest city page, roughly 19.8 km to the north-west, and comparing its times with Chah Umar Hayyat Wala shows how little the clock shifts over that short distance. The Qibla from Chah Umar Hayyat Wala faces roughly west, and a compass or a phone app can confirm the direction from the exact spot where you stand to pray.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. The timetable for Shujaabad, about 19.8 km to the north-west of Chah Umar Hayyat Wala, is the nearest second opinion if you ever doubt a time on this page.

@@ -1,0 +1,5 @@
+## Prayer times in Jalalpur Bhattian: Fajr and Maghrib through the year
+
+The prayer times for Jalalpur Bhattian on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Jalalpur Bhattian may follow either one. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins.
+
+Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

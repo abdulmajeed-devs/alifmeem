@@ -1,0 +1,5 @@
+## Prayer times in Jauharabad: the forbidden windows, in plain words
+
+Prayer times in Jauharabad are calculated for this exact place, not borrowed from the nearest big city, so the Fajr and Maghrib entries here are the ones to trust for Jauharabad itself. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page.
+
+Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. Once the routine is set, the five prayers mark the day in Jauharabad the same way they do everywhere else in Punjab, quietly and on time.

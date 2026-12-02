@@ -1,0 +1,5 @@
+## Prayer times in Rupal: reading the times for a town off the main road
+
+Start with the table at the top of this page: it lists Fajr through Isha for Rupal today, worked out by the Karachi method, and it changes every day, so a time memorised last week will already be a minute or two out. Fajr matters most before dawn, because Sehri ends when it begins, while Maghrib marks both Iftar and the evening prayer. Eidghah is the nearest city page, about 20.0 km to the north-east, and it is the better reference once you leave Rupal, since prayer times follow where you are standing.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Rupal itself, not borrowed from a bigger city. The Qibla here is about 255 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

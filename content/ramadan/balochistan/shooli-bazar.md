@@ -1,0 +1,5 @@
+## Shooli Bazar Ramadan: Laylat al-Qadr and the odd nights
+
+The odd nights of the last ten days of Ramadan are the nights to keep free in Shooli Bazar, because Laylat al-Qadr falls on one of them, and each night begins at Maghrib. The timetable marks the odd nights, so you can see them in advance and arrange work and sleep around them. Spend those nights in prayer and recitation rather than in ordinary evening plans, and rest during the day so the night itself can be used well. The exact night is not known, which is why all five odd nights are worth the effort.
+
+Ramadan nights in Shooli Bazar are for more than Taraweeh alone, and the timetable's Isha and Fajr times frame the whole night for prayer and recitation. After Taraweeh, a short rest and then a little Quran before sleep uses the night well, and the last part of the night before Sehri is the best time for Tahajjud. Reading a small portion each night, rather than a large one on a single night, is the habit that usually lasts the month.

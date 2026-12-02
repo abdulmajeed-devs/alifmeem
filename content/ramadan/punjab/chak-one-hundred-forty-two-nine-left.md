@@ -1,0 +1,5 @@
+## Chak One Hundred Forty-two Nine Left Ramadan: fasting with the family
+
+For Ramadan 2027, plan on the first fast falling on Tuesday 9 February 2027, and keep Monday 8 February in mind as the alternative if the moon is sighted. This timetable gives Chak One Hundred Forty-two Nine Left its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. If relatives fast in Chak One Hundred Thirty-eight Nine Left, about 2.1 km to the north-east, compare the two towns' Iftar entries before agreeing on a phone call, because each place opens its fast at its own Maghrib.
+
+Set the Sehri alarm from the Sehri entry itself, and finish eating a few minutes before it, because the fast begins when Fajr starts, not when the alarm rings. A light Sehri with dates, bread and water is easier to manage before Fajr than a heavy meal eaten in a hurry. Households in Chak One Hundred Forty-two Nine Left can compare with Chak One Hundred Thirty-eight Nine Left, roughly 2.1 km to the north-east, before agreeing on a shared Iftar time with relatives there.

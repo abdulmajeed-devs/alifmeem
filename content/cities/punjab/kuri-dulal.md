@@ -1,0 +1,5 @@
+## Prayer times in Kuri Dulal: setting a reliable Sehri alarm
+
+Life in Kuri Dulal runs on the same five daily prayers as everywhere in Punjab, and this page gives the local times for Kuri Dulal in northern Punjab so there is no need to guess from another town's timetable. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily.
+
+Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. Set the Sehri alarm from the Fajr entry, not from memory, because Fajr moves by a minute or two most days and the drift is easy to miss over a week. That is the whole point of a city page like this one: the right times for Kuri Dulal, without borrowing them from somewhere else.

@@ -1,0 +1,5 @@
+## Prayer times in Haveli Mehr Ghulam Qadir Hiraj: keeping Fajr in winter
+
+Haveli Mehr Ghulam Qadir Hiraj is a small place on most maps, but its prayer times are worked out just as carefully as a big city's, using the Karachi method and the town's own position. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr.
+
+The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. Once the routine is set, the five prayers mark the day in Haveli Mehr Ghulam Qadir Hiraj the same way they do everywhere else in Punjab, quietly and on time.

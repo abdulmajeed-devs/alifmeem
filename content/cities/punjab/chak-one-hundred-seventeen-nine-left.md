@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Seventeen Nine Left: Fajr first, everything after it
+
+This page gives Chak One Hundred Seventeen Nine Left its own prayer times, calculated for this town in central Punjab, so you do not have to adjust a neighbouring city's timetable by guesswork. When you head towards Chak One Hundred Eighteen Nine Left, around 3.2 km to the south-west, the prayer times stay almost the same as in Chak One Hundred Seventeen Nine Left, and this page and that one together cover the whole trip. On Friday, Dhuhr is replaced by Jumu'ah, so check the Dhuhr entry as your starting point and then follow your local mosque, which sets its own congregation time.
+
+This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. The timetable for Chak One Hundred Eighteen Nine Left, about 3.2 km to the south-west of Chak One Hundred Seventeen Nine Left, is the nearest second opinion if you ever doubt a time on this page.

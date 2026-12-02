@@ -1,0 +1,5 @@
+## Khunda Ramadan: Sehri and Iftar with the Jafria column
+
+For anyone in Khunda preparing for Ramadan 2027, this page is the local timetable: Sehri and Iftar for every day, the Jafria column alongside the Hanafi one, and the fast length for each roza. A shared family timetable, one copy on the fridge and one on the phone, keeps everyone in Khunda on the same Sehri and Iftar, even when work and school split the day. Fitrana is announced by the relevant authorities before Eid, so this page does not fix an amount in advance, and the announcement is what to follow when it comes.
+
+Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer. A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. That is the whole use of this page: the local Sehri and Iftar for Khunda, day by day, without borrowing another town's times.

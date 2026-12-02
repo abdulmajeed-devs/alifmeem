@@ -1,0 +1,5 @@
+## Prayer times in Jatoi Shimali: travelling to Alipur without missing a prayer
+
+In Jatoi Shimali, southern Punjab, the prayer windows move with the seasons, so a time that felt right in summer will be wrong by winter, and the 30-day table below is the simple way to stay current. For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer.
+
+Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. Once the routine is set, the five prayers mark the day in Jatoi Shimali the same way they do everywhere else in Punjab, quietly and on time.

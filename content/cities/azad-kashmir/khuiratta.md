@@ -1,0 +1,5 @@
+## Prayer times in Khuiratta: reading the times for a town off the main road
+
+Today's times for Khuiratta are on the table above, from Fajr to Isha, calculated by the Karachi method and refreshed daily at midnight Pakistan time. Because the times move a little every day, check the page on the day itself rather than relying on a timetable printed weeks ago. The nearest city page is Marhota, about 5.1 km to the south-east; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so. Khuiratta sits in Azad Jammu and Kashmir at about 33.4 degrees north, so its winter days run shorter than the plains further south.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Khuiratta itself, not borrowed from a bigger city. The Qibla here is about 257 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

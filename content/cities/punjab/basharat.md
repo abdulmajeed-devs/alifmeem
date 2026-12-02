@@ -1,0 +1,5 @@
+## Prayer times in Basharat: using the timetable well
+
+The prayer times on this page are worked out for Basharat itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. If you are travelling, Choa Saidan Shah is the nearest city page, roughly 12.1 km to the south-west, and comparing its times with Basharat shows how little the clock shifts over that short distance. Through the year the times move with the seasons: in June the days are longest, so Fajr comes earliest and Maghrib latest, and in December the pattern turns around.
+
+Maghrib has the shortest window of the day, so it helps to be ready a few minutes before the time shown rather than starting preparations at sunset. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. The timetable for Choa Saidan Shah, about 12.1 km to the south-west of Basharat, is the nearest second opinion if you ever doubt a time on this page.

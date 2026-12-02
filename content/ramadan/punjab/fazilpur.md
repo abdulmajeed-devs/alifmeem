@@ -1,0 +1,5 @@
+## Fazilpur Ramadan: Sehri and Iftar with the Jafria column
+
+Ramadan in Fazilpur follows the same expected dates as the rest of Pakistan, with the first fast expected on Tuesday 9 February 2027 and the possibility of Monday 8 February if the moon is sighted early. A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork.
+
+Iftar is the Maghrib entry for that day, so if you are on the road at sunset, plan the stop before Maghrib rather than hoping to reach home in time. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

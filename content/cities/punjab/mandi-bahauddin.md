@@ -1,0 +1,5 @@
+## Prayer times in Mandi Bahauddin: keeping Fajr in winter
+
+The prayer times for Mandi Bahauddin on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect.
+
+Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. The Qibla from Mandi Bahauddin faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. For Mandi Bahauddin, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

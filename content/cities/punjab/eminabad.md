@@ -1,0 +1,5 @@
+## Prayer times in Eminabad: travelling to Kamoke without missing a prayer
+
+Eminabad lies about 14 km from Gujranwala, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Eminabad rather than copying Gujranwala's. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer.
+
+The Qibla from Eminabad faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

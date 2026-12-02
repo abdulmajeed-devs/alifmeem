@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Forty-three Nine Left: Sehri, Asr and the day's rhythm
+
+The prayer times on this page are worked out for Chak One Hundred Forty-three Nine Left itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. The closest other city page is Chak One Hundred Forty-two Nine Left, about 2.6 km to the north, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. The 30-day timetable below the main times lets you plan ahead, whether that means a Sehri alarm for next week or an Iftar plan for a family gathering.
+
+The calculation follows the Karachi method used across Pakistan, with Fajr and Isha at 18 degrees, and the Hanafi Asr time listed before the Shafi'i one. From Chak One Hundred Forty-three Nine Left, the closest comparison is Chak One Hundred Forty-two Nine Left, about 2.6 km to the north, and its times sit within a minute or two of the ones here.

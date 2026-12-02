@@ -1,0 +1,5 @@
+## Hasilpur Ramadan: a printed timetable for the kitchen wall
+
+The Ramadan timetable for Hasilpur gives a Sehri and Iftar entry for every fast, with Hanafi times and a separate Jafria column, so each household can use the row it follows. The Sehri and Iftar duas are linked from this page, and reading them at the table is a small habit that marks the start and the end of each fast. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork.
+
+Fasting while travelling has its own rulings, so anyone on a long journey from Hasilpur during Ramadan should check the guidance on the namaz guide rather than improvising. A shared family timetable, one copy on the fridge and one on the phone, keeps everyone in Hasilpur on the same Sehri and Iftar, even when work and school split the day. The month will pass quickly, and the timetable for Hasilpur is there to make each fast a little easier to plan than the last.

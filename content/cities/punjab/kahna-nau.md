@@ -1,0 +1,5 @@
+## Prayer times in Kahna Nau: the forbidden windows, in plain words
+
+Kahna Nau lies about 21 km from Lahore, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Kahna Nau rather than copying Lahore's. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Kahna Nau may follow either one.
+
+A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

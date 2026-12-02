@@ -1,0 +1,5 @@
+## Prayer times in Khurarianwala: the forbidden windows, in plain words
+
+The nearest other city page to Khurarianwala is Chak Jhumra, about 11.1 km to the NW, yet Khurarianwala has its own Fajr and Maghrib, and the difference between the two towns is worth checking before travelling. Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves.
+
+Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Khurarianwala may follow either one. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. If anything on this page looks different from the mosque's board, the difference is usually the mosque's own margin, and the prayer window here is the underlying time.

@@ -1,0 +1,5 @@
+## Chak One Hundred Twenty-one Nine Left Ramadan: Sehri and Iftar for the whole month
+
+Ramadan 2027 is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted a day earlier in Pakistan. This timetable gives Chak One Hundred Twenty-one Nine Left its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. A family split between Chak One Hundred Twenty-one Nine Left and Chak One Hundred Fifty-three -Nine Left, around 2.3 km to the north-west, should use each town's own Iftar time rather than one shared time for both places.
+
+The duas for Sehri and Iftar are linked from the Ramadan pages, and reading them together as a family turns the timetable into a shared routine. In Chak One Hundred Twenty-one Nine Left, the Sehri and Iftar entries on this page are the local ones, with Chak One Hundred Fifty-three -Nine Left, about 2.3 km to the north-west, as the nearest comparison.

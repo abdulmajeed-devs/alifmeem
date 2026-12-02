@@ -1,0 +1,5 @@
+## Prayer times in Khangah Dogran: a calm daily routine around the five prayers
+
+Khangah Dogran lies about 37 km from Sheikhupura, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Khangah Dogran rather than copying Sheikhupura's. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset.
+
+The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins. Keep this page bookmarked, and the question of when to pray in Khangah Dogran is answered in a few seconds, every day of the year.

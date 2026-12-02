@@ -1,0 +1,5 @@
+## Chak Seventy-five - Five Right Ramadan: fasting with the family
+
+For Ramadan 2027, plan on the first fast falling on Tuesday 9 February 2027, and keep Monday 8 February in mind as the alternative if the moon is sighted. This timetable gives Chak Seventy-five - Five Right its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. Travelling to Chak Sixty-eight-Four Right, roughly 5.4 km to the north-west, during Ramadan means checking that town's times too, since Sehri and Iftar shift slightly with the journey.
+
+The print button gives a clean copy of the timetable for the kitchen wall, which is easier to check at Sehri than a phone screen in the dark. Drink water steadily between Iftar and Sehri rather than all at once, since the February nights give a good stretch of hours to rehydrate. If you fast in Chak Seventy-five - Five Right but travel towards Chak Sixty-eight-Four Right, about 5.4 km to the north-west, check that town's timetable as well before sunset.

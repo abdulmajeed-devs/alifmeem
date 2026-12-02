@@ -1,0 +1,5 @@
+## Sohbatpur Ramadan: how the fast length changes
+
+The fast in Sohbatpur is shortest at the start of Ramadan 2027 and grows a little longer as February turns towards March, because the days are lengthening at that time of year. The timetable shows the fast length for every day, so you can see the change coming instead of feeling it as a surprise in the second week. Plan the heavier meals for Sehri and Iftar in the later days, when the gap between them is wider, and keep water nearby in the evening. The longest fasts of the month are still far shorter than a summer fast.
+
+When Ramadan ends in Sohbatpur, the timetable's job is not quite finished, because the six fasts of Shawwal follow, and the same Sehri and Iftar pattern applies to them. Those fasts can be kept on any six days of Shawwal, together or apart, and Mondays and Thursdays are a natural choice for many people. Use the Sohbatpur prayer-times page for the Sehri and Iftar times in Shawwal, since the Ramadan timetable itself stops at Eid. Keeping a few voluntary fasts after Ramadan is a gentle way to hold on to the month's habits.

@@ -1,0 +1,5 @@
+## Prayer times in Kundian: travelling to Alluwali without missing a prayer
+
+For anyone in Kundian, in northern Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. Shia households in Kundian can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries. Travelling from Kundian towards Alluwali means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop.
+
+The Qibla from Kundian faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

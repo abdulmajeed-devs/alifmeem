@@ -1,0 +1,5 @@
+## Prayer times in Ahmadpur East: Jumu'ah and the weekly pattern
+
+The prayer times on this page are worked out for Ahmadpur East itself, so the Fajr and Maghrib entries already match the sky above the town rather than a timetable borrowed from a faraway city. Travellers can use Kotla Musa Khan, the nearest city page about 15.0 km to the north, as a cross-check, since its times sit very close to the ones for Ahmadpur East. On Friday, Dhuhr is replaced by Jumu'ah, so check the Dhuhr entry as your starting point and then follow your local mosque, which sets its own congregation time.
+
+During the winter months the gap between Maghrib and Isha shortens, so an evening plan that works in summer may need to move earlier in December. This site uses the Karachi method for its times, Fajr and Isha at 18 degrees below the horizon, and it lists Hanafi Asr first with Shafi'i Asr alongside. The timetable for Kotla Musa Khan, about 15.0 km to the north of Ahmadpur East, is the nearest second opinion if you ever doubt a time on this page.

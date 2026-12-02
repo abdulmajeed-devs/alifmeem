@@ -1,0 +1,5 @@
+## Chak Three Ten Left Ramadan: travelling during the fast
+
+For Ramadan 2027, plan on the first fast falling on Tuesday 9 February 2027, and keep Monday 8 February in mind as the alternative if the moon is sighted. The Ramadan table for Chak Three Ten Left covers every fast of the month, with Sehri ending before Fajr and Iftar at Maghrib, both set to this town's own times. A family split between Chak Three Ten Left and Chak One Hundred Eighty-five A Nine Left, around 5.0 km to the south-east, should use each town's own Iftar time rather than one shared time for both places.
+
+Set the Sehri alarm from the Sehri entry itself, and finish eating a few minutes before it, because the fast begins when Fajr starts, not when the alarm rings. Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. In Chak Three Ten Left, the Sehri and Iftar entries on this page are the local ones, with Chak One Hundred Eighty-five A Nine Left, about 5.0 km to the south-east, as the nearest comparison.

@@ -1,0 +1,5 @@
+## Gaggo Ramadan: keeping Sehri simple on workdays
+
+In Gaggo, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer.
+
+The middle of the month is usually the hardest stretch, when the new routine stops feeling new, so keeping the same Sehri and Iftar times from the table removes one decision a day. A shared family timetable, one copy on the fridge and one on the phone, keeps everyone in Gaggo on the same Sehri and Iftar, even when work and school split the day. Once the first fast is done, the table does the remembering, and each morning in Gaggo begins with the same small check.

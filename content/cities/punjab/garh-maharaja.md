@@ -1,0 +1,5 @@
+## Prayer times in Garh Maharaja: Tahajjud, Ishraq and Chasht
+
+Garh Maharaja is a small place on most maps, but its prayer times are worked out just as carefully as a big city's, using the Karachi method and the town's own position. New visitors sometimes use a neighbouring town's times out of habit, but Garh Maharaja has its own page for a reason, and the nearest alternative, Shorkot, is 16.3 km away. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Garh Maharaja may follow either one. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. That is the whole point of a city page like this one: the right times for Garh Maharaja, without borrowing them from somewhere else.

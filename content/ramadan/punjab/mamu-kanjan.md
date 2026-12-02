@@ -1,0 +1,5 @@
+## Mamu Kanjan Ramadan: planning Sehri and Iftar for 2027
+
+In Mamu Kanjan, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. Set the Sehri alarm from the table, not from yesterday's time, because the Sehri end moves a little each morning and a single minute matters at the close of the fast. The table stays useful all year round, since after Eid it rolls to the next Ramadan, and the countdown on this page always points to the coming month.
+
+Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Mamu Kanjan. Check the start date when the moon is sighted, then follow the table, and the month in Mamu Kanjan will run on its own local times.

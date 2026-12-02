@@ -1,0 +1,5 @@
+## Prayer times in Karnana: a calm daily routine around the five prayers
+
+Prayer times in Karnana are calculated for this exact place, not borrowed from the nearest big city, so the Fajr and Maghrib entries here are the ones to trust for Karnana itself. Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr.
+
+The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect. Keep this page bookmarked, and the question of when to pray in Karnana is answered in a few seconds, every day of the year.

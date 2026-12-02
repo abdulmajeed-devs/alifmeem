@@ -1,0 +1,5 @@
+## Prayer times in Chak One Hundred Eighty-seven Nine Left: the mosque and the timetable
+
+This page gives Chak One Hundred Eighty-seven Nine Left its own prayer times, calculated for this town in central Punjab, so you do not have to adjust a neighbouring city's timetable by guesswork. The nearest city page, Chak One Hundred Eighty-eight Nine A Left, lies about 1.9 km to the north of Chak One Hundred Eighty-seven Nine Left, so a journey in that direction rarely changes the prayer times by more than a minute or two. After sunrise, Ishraq begins a little later and Chasht follows in the late morning, giving two short nafl windows that fit easily into a working day.
+
+A useful habit is to set two alarms for Fajr, one a few minutes before the time shown, so there is room for wudu without rushing. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. Anyone in Chak One Hundred Eighty-seven Nine Left can cross-check against Chak One Hundred Eighty-eight Nine A Left, roughly 1.9 km to the north, whenever a journey in that direction is planned.

@@ -1,0 +1,5 @@
+## Prayer times in Khadan Khak: Ishraq, Chasht and the forbidden windows
+
+Between sunrise and the start of Ishraq there is a short forbidden window in Khadan Khak, and the same applies just before sunset and around midday, so the times on this page are worth reading as windows, not just as single moments. Ishraq begins a little after sunrise, and Chasht runs from then until just before Dhuhr, which makes the late morning a good time for voluntary prayer. Do not pray during the forbidden minutes themselves. The page gives the sunrise and Dhuhr times you need to place those windows each day.
+
+The times here use the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and they are calculated for Khadan Khak itself, in the north of Balochistan. Your local mosque may still show a slightly different time, because mosques often add a few minutes as a precaution, or follow their own printed timetable. That is normal, and it does not mean either time is wrong. For prayer at home, use the time on this page; for congregation, follow the mosque's announced time.

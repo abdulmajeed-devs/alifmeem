@@ -1,0 +1,5 @@
+## Prayer times in Duki: Tahajjud and the night prayer
+
+Tahajjud in Duki is prayed in the last part of the night, before Fajr begins, and the Fajr time on this page tells you exactly when that window closes. Waking an hour before Fajr usually leaves enough time for a short Tahajjud and then Fajr itself, without cutting into the night too deeply. In the longer nights of winter the window is generous, while in summer it is shorter, so the same habit needs an earlier alarm. Set the alarm by the Fajr time shown here, and work backwards from it.
+
+Compared with Loralai, about 24.3 km to the north, the times in Duki differ by only a minute or two on most days, which is why the two pages can look almost the same. That small difference is still real, and it comes from the different positions of the two places under the same sun. When you are in Duki, use the Duki page; when you are in Loralai, use theirs. Switching pages at the town boundary is a small habit, and it keeps Fajr and Maghrib exact wherever you happen to be.

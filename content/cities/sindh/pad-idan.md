@@ -1,0 +1,5 @@
+## Prayer times in Pad Idan: praying away from home
+
+Praying away from home in Pad Idan is easier when you know two things before you set out: the time of the next prayer and the direction of the Qibla. This page gives the prayer times for Pad Idan in central Sindh, and the Qibla direction shown here settles the second question, so a traveller can pray in a new place without searching for both. Check the next prayer before you leave, and you will know how long you have before you need to stop. The nearest other city page is Darya Khan Marri, about 10.9 km to the south.
+
+The same habit helps at work, at a market, or on a journey through Sindh: a quick look at the timetable tells you whether the next prayer falls before or after you reach your destination. If the prayer falls while you are travelling, plan the stop around the time on the page for the place you will be in, not the place you left. In Pad Idan in central Sindh, keep this page close, and remember Darya Khan Marri is the nearest other city page, roughly 10.9 km south.

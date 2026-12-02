@@ -1,0 +1,5 @@
+## Lalian Ramadan: the first fast and the last ten days
+
+In Lalian, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Lalian. Fasting while travelling has its own rulings, so anyone on a long journey from Lalian during Ramadan should check the guidance on the namaz guide rather than improvising.
+
+Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. The fast length changes slowly across February, so the early fasts and the late fasts differ by only a small amount, and the table shows the length for each day. For Lalian, the plan is short: confirm the first fast, set the Sehri alarm from the table, and open each fast at the Iftar entry for that day.

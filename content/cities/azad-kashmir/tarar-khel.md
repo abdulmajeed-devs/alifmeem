@@ -1,0 +1,5 @@
+## Prayer times in Tarar Khel: using today's table before you head out
+
+Start with the table at the top of this page: it lists Fajr through Isha for Tarar Khel today, worked out by the Karachi method, and it changes every day, so a time memorised last week will already be a minute or two out. Fajr matters most before dawn, because Sehri ends when it begins, while Maghrib marks both Iftar and the evening prayer. Hajira is the nearest city page, about 10.0 km to the east, and it is the better reference once you leave Tarar Khel, since prayer times follow where you are standing.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Tarar Khel itself, not borrowed from a bigger city. The Qibla here is about 256 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

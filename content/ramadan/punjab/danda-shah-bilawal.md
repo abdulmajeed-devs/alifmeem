@@ -1,0 +1,5 @@
+## Danda Shah Bilawal Ramadan: Iftar on time, every evening
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February 2027, with Monday 8 February as the possible earlier start once the moon sighting is announced. This timetable gives Danda Shah Bilawal its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. Travelling to Lawa, roughly 8.8 km to the south, during Ramadan means checking that town's times too, since Sehri and Iftar shift slightly with the journey.
+
+Fiqh Jafria times are shown alongside the Hanafi ones, with a later Maghrib and Iftar, so Shia households in Danda Shah Bilawal can follow the same page without a separate timetable. If you are fasting while travelling, use the times of the town where you will be at sunset, not the town you left in the morning. Households in Danda Shah Bilawal can compare with Lawa, roughly 8.8 km to the south, before agreeing on a shared Iftar time with relatives there.

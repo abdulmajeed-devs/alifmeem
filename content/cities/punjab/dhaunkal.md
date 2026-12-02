@@ -1,0 +1,5 @@
+## Prayer times in Dhaunkal: winter and summer prayer times
+
+Checking Dhaunkal prayer times here means you are looking at times for this town, in north-central Punjab, instead of guessing from a timetable printed for somewhere else. If you are travelling, Wazirabad is the nearest city page, roughly 4.4 km to the north, and comparing its times with Dhaunkal shows how little the clock shifts over that short distance. After sunrise, Ishraq begins a little later and Chasht follows in the late morning, giving two short nafl windows that fit easily into a working day.
+
+For Dhuhr, the midday entry is the start of the window rather than a deadline, so a prayer offered a little later in the afternoon is still within its time. Times here follow the University of Islamic Sciences, Karachi method, with Fajr and Isha at 18 degrees below the horizon, and Hanafi Asr shown first. Anyone in Dhaunkal can cross-check against Wazirabad, roughly 4.4 km to the north, whenever a journey in that direction is planned.

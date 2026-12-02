@@ -1,0 +1,5 @@
+## Kotla Arab Ali Khan Ramadan: Eid ul-Fitr after the month ends
+
+The Ramadan timetable for Kotla Arab Ali Khan gives a Sehri and Iftar entry for every fast, with Hanafi times and a separate Jafria column, so each household can use the row it follows. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid. Taraweeh follows Isha, so the Isha entry on the day's row tells you when the night prayer begins, and the mosque's own start time may add a few minutes.
+
+Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Kotla Arab Ali Khan. If the moon is sighted a day early and Ramadan begins on Monday 8 February instead, the whole table shifts by one day, so confirm the start with the official announcement. Keep the page bookmarked through the month, and the two questions that matter each day, when Sehri ends and when Iftar opens, are answered in seconds.

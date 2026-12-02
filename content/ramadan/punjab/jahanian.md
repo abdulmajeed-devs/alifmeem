@@ -1,0 +1,5 @@
+## Jahanian Ramadan: a printed timetable for the kitchen wall
+
+For Jahanian, in southern Punjab, Ramadan 2027 falls in February, which makes the fasts among the shorter ones of the year, with Sehri in the early morning and Iftar in the early evening. Fasting while travelling has its own rulings, so anyone on a long journey from Jahanian during Ramadan should check the guidance on the namaz guide rather than improvising. Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Jahanian.
+
+The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. The middle of the month is usually the hardest stretch, when the new routine stops feeling new, so keeping the same Sehri and Iftar times from the table removes one decision a day. That is the whole use of this page: the local Sehri and Iftar for Jahanian, day by day, without borrowing another town's times.

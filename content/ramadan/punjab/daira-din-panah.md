@@ -1,0 +1,5 @@
+## Daira Din Panah Ramadan: a calm first week
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February 2027, with Monday 8 February as the possible earlier start once the moon sighting is announced. This timetable gives Daira Din Panah its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. If relatives fast in Kot Addu, about 11.6 km to the south, compare the two towns' Iftar entries before agreeing on a phone call, because each place opens its fast at its own Maghrib.
+
+Travellers, the ill, and others who cannot fast have exemptions in Islamic law, and anyone unsure should ask a local scholar rather than guessing from a timetable. Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. In Daira Din Panah, the Sehri and Iftar entries on this page are the local ones, with Kot Addu, about 11.6 km to the south, as the nearest comparison.

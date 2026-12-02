@@ -1,0 +1,5 @@
+## Prayer times in Kot Rajkour: planning around the Jumu'ah break
+
+For anyone in Kot Rajkour, in northern Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily.
+
+The forbidden windows matter most at sunrise and sunset, so avoid starting a prayer in the few minutes after sunrise, in the short zawal window before Dhuhr, and in the minutes before sunset. The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. That is the whole point of a city page like this one: the right times for Kot Rajkour, without borrowing them from somewhere else.

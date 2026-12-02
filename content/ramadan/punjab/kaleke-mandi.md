@@ -1,0 +1,5 @@
+## Kaleke Mandi Ramadan: planning Sehri and Iftar for 2027
+
+In Kaleke Mandi, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement.
+
+Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. A shared family timetable, one copy on the fridge and one on the phone, keeps everyone in Kaleke Mandi on the same Sehri and Iftar, even when work and school split the day. Check the start date when the moon is sighted, then follow the table, and the month in Kaleke Mandi will run on its own local times.

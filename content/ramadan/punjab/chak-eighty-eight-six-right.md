@@ -1,0 +1,5 @@
+## Chak Eighty-eight -Six Right Ramadan: a month planned from one page
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. The Ramadan table for Chak Eighty-eight -Six Right covers every fast of the month, with Sehri ending before Fajr and Iftar at Maghrib, both set to this town's own times. A family split between Chak Eighty-eight -Six Right and Chak Fifty-six -Four Right, around 2.7 km to the north-east, should use each town's own Iftar time rather than one shared time for both places.
+
+Taraweeh follows Isha each night of Ramadan, so the Isha entry on the timetable also sets the start of the evening prayers at the mosque. Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. In Chak Eighty-eight -Six Right, the Sehri and Iftar entries on this page are the local ones, with Chak Fifty-six -Four Right, about 2.7 km to the north-east, as the nearest comparison.

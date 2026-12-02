@@ -1,0 +1,5 @@
+## Harnai Ramadan: keeping the timetable to hand
+
+Print the Ramadan timetable for Harnai or save it on your phone before the month begins, so Sehri and Iftar times are available even when the internet is not. A printed copy on the kitchen wall works for the whole household, and a saved copy on the phone works when you are away from home. The timetable runs from the first fast, expected on Tuesday 9 February 2027, through to Eid, with the Ashras marked and the odd nights highlighted. Check it each evening for the next day, rather than trying to remember a whole month of times.
+
+Children in Harnai who are keeping their first fasts will find February a kinder month to start in, because the days are short and the fast ends in the early evening. Let a child try a full fast on a day when the family is at home, and a half fast on a school day, opening it at midday and trying again the next day. Praise the effort rather than the length, and keep the Iftar meal ready at the timetable's time so the first fast ends on a happy note.

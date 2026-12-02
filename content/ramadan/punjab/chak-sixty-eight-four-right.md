@@ -1,0 +1,5 @@
+## Chak Sixty-eight-Four Right Ramadan: Jafria times on the same page
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. This timetable gives Chak Sixty-eight-Four Right its own Sehri and Iftar times for every fast, so the household can plan the pre-dawn meal and the evening opening from one page. A family split between Chak Sixty-eight-Four Right and Chak Seventy-five - Five Right, around 5.4 km to the south-east, should use each town's own Iftar time rather than one shared time for both places.
+
+Reading down the table shows the fasts growing slightly longer day by day, which helps the household prepare for the last ten days. Children fasting for the first time can start with a half fast, and the timetable still tells them exactly when the family will open together. In Chak Sixty-eight-Four Right, the Sehri and Iftar entries on this page are the local ones, with Chak Seventy-five - Five Right, about 5.4 km to the south-east, as the nearest comparison.

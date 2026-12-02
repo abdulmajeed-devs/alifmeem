@@ -1,0 +1,5 @@
+## Kot Mumin Ramadan: the shorter February fasts
+
+Families in Kot Mumin who coordinate Iftar with relatives in Liliani, about 7.6 km to the WNW, should compare the two towns' Iftar entries, because the time to open the fast belongs to each place. Fasting while travelling has its own rulings, so anyone on a long journey from Kot Mumin during Ramadan should check the guidance on the namaz guide rather than improvising. The Jafria Sehri end is shown in its own column, and households that follow it should read that column rather than adjusting the Hanafi entry by guesswork.
+
+Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Kot Mumin. Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. Once the first fast is done, the table does the remembering, and each morning in Kot Mumin begins with the same small check.

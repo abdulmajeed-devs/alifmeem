@@ -1,0 +1,5 @@
+## Prayer times in Hattian Bala: reading the times for a town off the main road
+
+Today's times for Hattian Bala are on the table above, from Fajr to Isha, calculated by the Karachi method and refreshed daily at midnight Pakistan time. Because the times move a little every day, check the page on the day itself rather than relying on a timetable printed weeks ago. Hattian Bala is the nearest city page, about 0.9 km to the east, and it is the better reference once you leave Hattian Bala, since prayer times follow where you are standing.
+
+This page shows Hanafi Asr first and Shafi'i Asr beside it, because the two can differ by up to an hour or more depending on the season. From Hattian Bala the Qibla is about 256 degrees, roughly west. Between the five prayers, the nafl windows are Tahajjud before Fajr, Ishraq after sunrise and Chasht in the late morning, with short forbidden periods after Fajr, around midday and before sunset. Jamaat times at your local mosque may differ by a few minutes, so confirm them there if you are praying in congregation.

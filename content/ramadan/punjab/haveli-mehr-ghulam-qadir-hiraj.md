@@ -1,0 +1,5 @@
+## Haveli Mehr Ghulam Qadir Hiraj Ramadan: the shorter February fasts
+
+For anyone in Haveli Mehr Ghulam Qadir Hiraj preparing for Ramadan 2027, this page is the local timetable: Sehri and Iftar for every day, the Jafria column alongside the Hanafi one, and the fast length for each roza. Iftar is the Maghrib entry for that day, so if you are on the road at sunset, plan the stop before Maghrib rather than hoping to reach home in time. Workday Sehris are easier when the meal is prepared the night before, since the eating window is short and the Fajr alarm leaves little room for cooking.
+
+A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. For the last ten nights, the odd nights matter most, and the table's Hijri dates help identify them without counting back from Eid. The month will pass quickly, and the timetable for Haveli Mehr Ghulam Qadir Hiraj is there to make each fast a little easier to plan than the last.

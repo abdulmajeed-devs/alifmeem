@@ -1,0 +1,5 @@
+## Prayer times in Eidghah: reading the times for a town off the main road
+
+The table above gives today's Fajr, Sunrise, Dhuhr, Asr, Maghrib and Isha for Eidghah, calculated by the Karachi method with Fajr and Isha at 18 degrees below the horizon, and it rolls over at midnight Pakistan time. Set your Sehri alarm a little before Fajr ends, and treat Maghrib as the moment the fast opens. The nearest city page is Rupal, about 20.0 km to the south-west; open its own page if you are travelling there, because even a short distance shifts Fajr and Maghrib by a minute or so.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Eidghah itself, not borrowed from a bigger city. The Qibla here is about 255 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

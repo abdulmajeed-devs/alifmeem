@@ -1,0 +1,5 @@
+## Prayer times in Rawalakot: Sehri, Jumu'ah and the evening windows
+
+Start with the table at the top of this page: it lists Fajr through Isha for Rawalakot today, worked out by the Karachi method, and it changes every day, so a time memorised last week will already be a minute or two out. Fajr matters most before dawn, because Sehri ends when it begins, while Maghrib marks both Iftar and the evening prayer. Khai Gala is the nearest city page, about 6.3 km to the east, and it is the better reference once you leave Rawalakot, since prayer times follow where you are standing.
+
+If your mosque follows the Shafi'i Asr, use that column rather than the Hanafi one shown first; both are calculated for Rawalakot itself, not borrowed from a bigger city. The Qibla here is about 256 degrees, roughly west, and the day also carries short forbidden windows after Fajr, just before Dhuhr and just before sunset. The gaps between prayers still hold Tahajjud before Fajr, Ishraq after sunrise and Chasht before midday.

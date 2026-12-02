@@ -1,0 +1,5 @@
+## Prayer times in Gujranwala: when the mosque timetable differs
+
+Life in Gujranwala runs on the same five daily prayers as everywhere in Punjab, and this page gives the local times for Gujranwala in central Punjab so there is no need to guess from another town's timetable. After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect. Shia households in Gujranwala can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries.
+
+Winter mornings make Fajr the hardest prayer to keep, so a second alarm and a wudu routine laid out the night before help more than willpower alone. The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. That is the whole point of a city page like this one: the right times for Gujranwala, without borrowing them from somewhere else.

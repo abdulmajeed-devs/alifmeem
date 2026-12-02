@@ -1,0 +1,5 @@
+## Prayer times in Jhal Jhao: Jumu'ah and the Friday prayer
+
+On Friday the midday prayer in Jhal Jhao is Jumu'ah, so the Dhuhr time on this page is the earliest the prayer window opens, not the time of the congregation itself. The khutbah and congregation are set by each mosque, and they usually fall a little after the Dhuhr time shown here. Arrive early enough to hear the khutbah from the start, and plan the rest of the day around the congregation time your own mosque announces. The other four prayers follow the times on this page as usual.
+
+Each prayer in Jhal Jhao has a window, not just a starting minute, and knowing the end of the window is as useful as knowing the start. Fajr runs until sunrise, Dhuhr until Asr, Asr until sunset, Maghrib until Isha, and Isha until midnight and then Fajr. The times on this page mark the start of each window, so a prayer delayed by work or travel is still in time if it falls inside the window. Aim for the start, but do not panic if the start has passed, and do not delay until the window is nearly closed.

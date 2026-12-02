@@ -1,0 +1,5 @@
+## Prayer times in Gujar Khan: the forbidden windows, in plain words
+
+Gujar Khan lies about 45 km from Rawalpindi, and that distance is enough for the sun's times to differ slightly, which is why this page calculates them for Gujar Khan rather than copying Rawalpindi's. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Gujar Khan may follow either one. Dhuhr is the midday anchor, and on Fridays the Jumu'ah prayer takes its place, so check the Dhuhr window if you are planning a lunch break around the congregation.
+
+Maghrib arrives quickly after sunset, so if you are out in the evening, keep the Maghrib entry in mind before setting off on a trip that crosses sunset. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page. Check the table each morning, and the prayers will fit around the day instead of the day fitting around guesswork.

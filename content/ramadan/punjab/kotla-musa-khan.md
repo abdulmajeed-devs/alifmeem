@@ -1,0 +1,5 @@
+## Kotla Musa Khan Ramadan: Eid ul-Fitr after the month ends
+
+In Kotla Musa Khan, Ramadan 2027 is expected to open on Tuesday 9 February, with Monday 8 February possible after moon sighting, and the timetable below is built around that expected start. A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. Eid ul-Fitr follows the month, and its date also depends on moon sighting, so the timetable's last rows are the guide for the final fasts, not a fixed Eid announcement.
+
+Travelling during Ramadan needs a plan for the sunset hour: know the Iftar time of the town where you will be, not only the time back home in Kotla Musa Khan. The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations. With the timetable in hand, Ramadan in Kotla Musa Khan is a matter of reading the day's row each morning and letting the rest of the day follow.

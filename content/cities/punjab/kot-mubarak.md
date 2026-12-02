@@ -1,0 +1,5 @@
+## Prayer times in Kot Mubarak: keeping Fajr in winter
+
+For anyone in Kot Mubarak, in central Punjab, the day is best planned from the timetable on this page, because the times shift a little every day and the shift adds up over a month. In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. Shia households in Kot Mubarak can use the Jafria times on this page, where Maghrib and Isha follow the Jafari calculation and are labelled separately from the Hanafi entries.
+
+For Jumu'ah, arrive with time to spare, since the khutbah begins before the two rakats and the Dhuhr entry on this page marks the window, not the khutbah itself. Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

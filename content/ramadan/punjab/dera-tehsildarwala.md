@@ -1,0 +1,5 @@
+## Dera Tehsildarwala Ramadan: the odd nights and Laylat al-Qadr
+
+Ramadan 2027 is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted a day earlier in Pakistan. The Ramadan table for Dera Tehsildarwala covers every fast of the month, with Sehri ending before Fajr and Iftar at Maghrib, both set to this town's own times. A family split between Dera Tehsildarwala and Hasilpur, around 4.6 km to the east, should use each town's own Iftar time rather than one shared time for both places.
+
+Set the Sehri alarm from the Sehri entry itself, and finish eating a few minutes before it, because the fast begins when Fajr starts, not when the alarm rings. Eid ul-Fitr follows the end of the month, so the last rows of this table lead straight into the Eid preparations for Dera Tehsildarwala. In Dera Tehsildarwala, the Sehri and Iftar entries on this page are the local ones, with Hasilpur, about 4.6 km to the east, as the nearest comparison.

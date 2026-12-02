@@ -1,0 +1,5 @@
+## Dinga Ramadan: Sehri and Iftar for the whole month
+
+Ramadan 2027 is expected to begin with the first fast on Tuesday 9 February 2027, though it may begin on Monday 8 February if the moon is sighted a day earlier in Pakistan. Fasting in Dinga is easier to plan with a timetable made for the town itself, and this page carries the Sehri and Iftar entries for the whole month. If relatives fast in Amra Kalan, about 5.4 km to the north-west, compare the two towns' Iftar entries before agreeing on a phone call, because each place opens its fast at its own Maghrib.
+
+Laylat al-Qadr is sought on the odd nights of the last ten days, and each of those nights begins at Maghrib, so the Iftar entry marks its start. The duas for Sehri and Iftar are linked from the Ramadan pages, and reading them together as a family turns the timetable into a shared routine. In Dinga, the Sehri and Iftar entries on this page are the local ones, with Amra Kalan, about 5.4 km to the north-west, as the nearest comparison.

@@ -1,0 +1,5 @@
+## Chak One Hundred Twenty-nine -Nine Left Ramadan: a month planned from one page
+
+Ramadan 2027 is expected to start on Tuesday 9 February 2027, but the Ruet-e-Hilal Committee may announce Monday 8 February instead, so the date stays provisional until then. For Chak One Hundred Twenty-nine -Nine Left, the Ramadan timetable on this page lists Sehri and Iftar for each day of the month, calculated for this town in central Punjab rather than borrowed from a larger city. The nearest city page, Chak One Hundred Four -Nine Left, about 3.4 km to the north-east, is a useful second check for anyone driving that way at sunset during Ramadan.
+
+The month is traditionally divided into three Ashras of ten days each, and the timetable marks them so the household can follow the month's progress at a glance. A light Sehri with dates, bread and water is easier to manage before Fajr than a heavy meal eaten in a hurry. If you fast in Chak One Hundred Twenty-nine -Nine Left but travel towards Chak One Hundred Four -Nine Left, about 3.4 km to the north-east, check that town's timetable as well before sunset.

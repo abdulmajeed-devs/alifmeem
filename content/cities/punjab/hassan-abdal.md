@@ -1,0 +1,5 @@
+## Prayer times in Hassan Abdal: Qibla and the prayer windows
+
+The prayer times for Hassan Abdal on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect. If the local mosque's timetable differs by a few minutes, follow the mosque for congregation and use this page for the underlying prayer windows, since mosques add their own small margins.
+
+The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. The namaz guide linked from this page explains the rakats for each prayer in one place, so this page can stay focused on the times themselves. Keep this page bookmarked, and the question of when to pray in Hassan Abdal is answered in a few seconds, every day of the year.

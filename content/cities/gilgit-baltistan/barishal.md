@@ -1,0 +1,5 @@
+## Prayer times in Barishal: Sehri, Jumu'ah and the evening windows
+
+Start with the table at the top of this page: it lists Fajr through Isha for Barishal today, worked out by the Karachi method, and it changes every day, so a time memorised last week will already be a minute or two out. Fajr matters most before dawn, because Sehri ends when it begins, while Maghrib marks both Iftar and the evening prayer. If you are on the road, the nearest city page is Karimabad, roughly 3.1 km west of here, and its Fajr and Maghrib will differ slightly, so use that page once you arrive.
+
+Asr is shown both ways here: the Hanafi time first, with the Shafi'i time alongside it, so follow whichever your household or mosque uses. The Qibla from Barishal is about 253 degrees, roughly west, and the short forbidden windows fall just after Fajr until shortly after sunrise, briefly before Dhuhr, and in the last minutes before sunset. Tahajjud, Ishraq and Chasht sit in the gaps between the five daily prayers, and your mosque's jamaat times may sit a few minutes away from these calculated times.

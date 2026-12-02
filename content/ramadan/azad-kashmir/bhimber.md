@@ -1,0 +1,5 @@
+## Bhimber Ramadan: using the timetable through the month
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February, with Monday 8 February possible after moon sighting, and this page's table lists Sehri and Iftar for Bhimber day by day. The Sehri entry is the time by which eating must stop, because it is tied to Fajr, and Iftar falls at Maghrib; the Jafria column gives the times for Fiqh Jafria. The fast-length column shows each day's length for Bhimber; in February the days are still short up here, and they lengthen gradually.
+
+Because Ramadan falls in February, the days here are still short, and each day adds a minute or two to the fast as the month advances. On a journey, use the Ramadan page of the town where you will be at sunset; Achh is roughly 12.9 km south of here, and its Maghrib opens your fast that evening. The last ten nights are the ones to guard most carefully, with Laylat al-Qadr among the odd nights, each night beginning at Maghrib, and Eid ul-Fitr is announced after the Shawwal moon is sighted, roughly a month after the first fast.

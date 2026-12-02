@@ -1,0 +1,5 @@
+## Prayer times in Mananwala: a calm daily routine around the five prayers
+
+The prayer times for Mananwala on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone. Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer.
+
+The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. The gap between sunrise and Dhuhr is the longest stretch of the day, and it is the natural time for work, study and errands between the morning and midday prayers. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

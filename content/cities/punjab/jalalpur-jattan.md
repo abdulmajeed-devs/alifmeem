@@ -1,0 +1,5 @@
+## Prayer times in Jalalpur Jattan: Iftar and Maghrib on a working day
+
+Jalalpur Jattan sits in northern Punjab, and its prayer times follow the same Karachi method used across the site, with Fajr and Isha calculated at 18 degrees below the horizon. Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. If you are fasting, the Sehri end and the Iftar opening are the two entries that matter most, and both are taken from the Fajr and Maghrib rows on this page.
+
+Tahajjud belongs to the last part of the night, Ishraq begins a little after sunrise, and Chasht runs through the late morning until just before Dhuhr. Keeping one consistent source for prayer times avoids the confusion of three different timetables disagreeing by a few minutes, so bookmark this page and return to it daily. For Jalalpur Jattan, the practical rule is short: trust the local table, follow the mosque for congregation, and keep the alarm set from Fajr.

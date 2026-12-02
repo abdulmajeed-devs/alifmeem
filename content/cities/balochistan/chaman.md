@@ -1,0 +1,5 @@
+## Prayer times in Chaman: finding the Qibla in Chaman
+
+The Qibla from Chaman is about 255 degrees, roughly to the west-south-west, and that single figure is the most useful one to keep when you are praying somewhere new. A compass app on your phone will point the same way, but check it away from metal doors and car bodies, which can pull the needle off. In a room, pick one fixed reference, such as a window or a wall, and use it each time so you do not have to measure again. When in doubt, the direction used by the nearest mosque is a good check.
+
+Followers of Fiqh Jafria in Chaman will find their own Sehri, Iftar, Maghrib and Isha times on this page as well, calculated by the Jafari method, and they differ from the Hanafi times in a small but important way. Jafria Maghrib comes a little later, after the redness has left the eastern sky, and Jafria Iftar follows that Maghrib time rather than the sunset time. Check the Jafria column before breaking a fast or starting Maghrib, and do not mix the two columns in the same evening.

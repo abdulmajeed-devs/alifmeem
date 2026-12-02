@@ -1,0 +1,5 @@
+## Kandwal Ramadan: odd nights and Laylat al-Qadr
+
+Families in Kandwal who coordinate Iftar with relatives in Basra, about 20.7 km to the S, should compare the two towns' Iftar entries, because the time to open the fast belongs to each place. Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. The month's final fasts lead into Eid, and the last rows of the table are worth checking in advance, because the closing days fill up with preparations.
+
+Children fasting for the first time do better with a short, steady routine, and the February timing helps, because the wait between Sehri and Iftar is shorter than in summer. A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. For Kandwal, the plan is short: confirm the first fast, set the Sehri alarm from the table, and open each fast at the Iftar entry for that day.

@@ -1,0 +1,5 @@
+## Prayer times in Kasur: a calm daily routine around the five prayers
+
+Kasur sits in central Punjab, and its prayer times follow the same Karachi method used across the site, with Fajr and Isha calculated at 18 degrees below the horizon. Children learning the prayers benefit from seeing the timetable as a daily rhythm rather than a list of rules, and the five times give the day a shape they can follow. Travelling from Kasur towards Bazidpur means the times change by only a minute or so, but on a longer journey across Punjab the gap grows, so look up the town where you will stop.
+
+Isha closes the day, and the time between Maghrib and Isha is the natural window for dinner and for the family to gather before the night prayer. The Qibla from Kasur faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

@@ -1,0 +1,5 @@
+## Prayer times in Jhawarian: planning around the Jumu'ah break
+
+The prayer times for Jhawarian on this page use the University of Islamic Sciences, Karachi method, the standard most Pakistani timetables follow, with Hanafi Asr shown first. The Qibla from Jhawarian faces roughly to the west, and the direction stays the same all year, so once it is marked at home there is nothing to recalculate. A printed copy of the month's table on the fridge or near the prayer mat saves a daily search, especially for older family members who prefer paper to a phone.
+
+The 30-day timetable below shows how Fajr and Maghrib move across the month, which is useful when planning a regular commitment like a class or a shift. New visitors sometimes use a neighbouring town's times out of habit, but Jhawarian has its own page for a reason, and the nearest alternative, Basra, is 7.1 km away. Used daily, this page is simply the local answer for Jhawarian: today's times first, the month below, and the method stated plainly.

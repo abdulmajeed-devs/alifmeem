@@ -1,0 +1,5 @@
+## Manhala Ramadan: Taraweeh after Isha
+
+Ramadan in Manhala follows the same expected dates as the rest of Pakistan, with the first fast expected on Tuesday 9 February 2027 and the possibility of Monday 8 February if the moon is sighted early. Fasting while travelling has its own rulings, so anyone on a long journey from Manhala during Ramadan should check the guidance on the namaz guide rather than improvising. The Jafria column gives a later Maghrib and a separate Isha for Shia households in Manhala, and the difference from the Hanafi Iftar is shown plainly so nobody has to calculate it.
+
+A printed copy of the timetable suits the kitchen wall, and the print layout on this page is made for that, with one clean row per roza. Keeping water and dates ready before Maghrib means Iftar itself is calm, and the table's Iftar entry is the time to open, not the time to start preparing. The month will pass quickly, and the timetable for Manhala is there to make each fast a little easier to plan than the last.

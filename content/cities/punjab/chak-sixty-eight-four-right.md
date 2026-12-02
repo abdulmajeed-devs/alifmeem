@@ -1,0 +1,5 @@
+## Prayer times in Chak Sixty-eight-Four Right: the Hanafi and Shafi'i Asr times
+
+Checking Chak Sixty-eight-Four Right prayer times here means you are looking at times for this town, in central Punjab, instead of guessing from a timetable printed for somewhere else. The closest other city page is Chak Seventy-five - Five Right, about 5.4 km to the south-east, and its Fajr and Maghrib usually differ by only a minute or two, which is handy if you travel that way for work or family. Three short windows are best avoided for prayer: just after sunrise, around midday before Dhuhr, and just before sunset, and the timetable makes each of them easy to spot.
+
+Isha stretches late into the night, which makes it the easiest prayer to fit around family time, provided it is not left until the last minutes. Every time on the page is calculated by the Karachi method, so Fajr and Isha sit at 18 degrees, and Asr follows the Hanafi position first. From Chak Sixty-eight-Four Right, the closest comparison is Chak Seventy-five - Five Right, about 5.4 km to the south-east, and its times sit within a minute or two of the ones here.

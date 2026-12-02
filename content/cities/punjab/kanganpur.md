@@ -1,0 +1,5 @@
+## Prayer times in Kanganpur: Fajr and Maghrib through the year
+
+In Kanganpur, central Punjab, the prayer windows move with the seasons, so a time that felt right in summer will be wrong by winter, and the 30-day table below is the simple way to stay current. Asr is shown twice here, Hanafi first and Shafi'i second, because the two schools start Asr at different shadow lengths, and households in Kanganpur may follow either one. New visitors sometimes use a neighbouring town's times out of habit, but Kanganpur has its own page for a reason, and the nearest alternative, Alahabad, is 14.1 km away.
+
+In summer the days stretch and Maghrib comes late, which changes the evening routine, while in winter the whole day compresses and Isha arrives early. After Maghrib, the evening is short in winter and long in summer, so the time available for Isha and for rest changes with the season more than people expect. The times will keep moving a little each day, so a quick glance at this page is worth more than a timetable memorised last month.

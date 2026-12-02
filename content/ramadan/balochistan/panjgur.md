@@ -1,0 +1,5 @@
+## Panjgur Ramadan: Iftar at sunset
+
+Iftar in Panjgur is at Maghrib, when the sun has set, and the Iftar entry in the timetable is the time to open the fast, whether you are at home or on the road. If you expect to be travelling at sunset, look up the town where you plan to stop and use its Iftar time, because the sunset time shifts as you move across southern Balochistan. Keep dates and water within reach before Maghrib, so the fast can be opened at the right minute without having to search for them.
+
+Ramadan nights in Panjgur are for more than Taraweeh alone, and the timetable's Isha and Fajr times frame the whole night for prayer and recitation. After Taraweeh, a short rest and then a little Quran before sleep uses the night well, and the last part of the night before Sehri is the best time for Tahajjud. Reading a small portion each night, rather than a large one on a single night, is the habit that usually lasts the month. The Fajr time marks the end of the night's worship, so work backwards from it.

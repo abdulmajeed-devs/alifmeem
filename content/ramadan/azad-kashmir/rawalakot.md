@@ -1,0 +1,5 @@
+## Rawalakot Ramadan: Sehri alarms, Iftar and Taraweeh
+
+The first fast of Ramadan 2027 is expected on Tuesday 9 February, with Monday 8 February possible after moon sighting, and this page's table lists Sehri and Iftar for Rawalakot day by day. The Sehri entry is the time by which eating must stop, because it is tied to Fajr, and Iftar falls at Maghrib; the Jafria column gives the times for Fiqh Jafria. Check the fast-length column as the month goes on: the days lengthen a little each day, so the final fasts run longer than the first ones.
+
+In northern Pakistan the February days are short, so the fasts at the start of Ramadan are gentler than the ones at the end, when the sun stays up a little longer each day. On a journey, use the Ramadan page of the town where you will be at sunset; Khai Gala is roughly 6.3 km east of here, and its Maghrib opens your fast that evening. Keep the Sehri and Iftar duas close at hand, and remember that the Jumu'ah prayer in Ramadan follows the usual Dhuhr time.
