@@ -470,11 +470,59 @@ const win = (w: Window) => `${h12(w.start)} – ${h12(w.end)}`;
 const durShort = (min: number) => `${Math.floor(min / 60)}h ${String(min % 60).padStart(2, '0')}m`;
 const diffLabel = (d: number) => (d === 0 ? 'same time' : `${Math.abs(d)} min ${d > 0 ? 'later' : 'earlier'}`);
 
+/**
+ * Task 1 display name: the plain city name, unless another city page shares
+ * it. Same-name cities in different provinces get a province qualifier
+ * ("Thatta (Sindh)"); a same-province city whose slug carries a suffix gets
+ * its nearest place as qualifier ("Wah Cantt (Taxila)") — the suffix IS the
+ * nearest place, see scripts/build-db.mjs. The plain base city keeps the
+ * plain name. No district/tehsil exists in repo data (GeoNames admin2 is a
+ * numeric code, admin3 empty), so no district is claimed here. Returns the
+ * plain name when no honest qualifier exists (Hattian Bala: the two pages
+ * share name, province and nearest place — that pair is merged in Task 6).
+ */
+export function cityDisplayName(city: Place, all: Place[], near: Place | null): string {
+  const same = all.filter((c) => c.name === city.name);
+  if (same.length === 1) return city.name;
+  const sameProv = same.filter((c) => c.province === city.province);
+  const isBase = sameProv.every((c) => (c.slug ?? '').length >= (city.slug ?? '').length);
+  if (!isBase) {
+    if (near && near.name !== city.name) return `${city.name} (${near.name})`;
+    return city.name;
+  }
+  if (same.some((c) => c.province !== city.province)) return `${city.name} (${PROVINCE_NAMES[city.province]})`;
+  return city.name;
+}
+
+/** Task 1 title tiers: first template that fits 50-60 chars wins. */
+export function cityTitle(name: string): string {
+  const tiers = [
+    `${name} Namaz Time Today & Prayer Timetable | ${SITE_NAME}`,
+    `${name} Namaz Times Today & Timetable | ${SITE_NAME}`,
+    `${name} Prayer Times Today | ${SITE_NAME}`,
+    `${name} Namaz Time Today | ${SITE_NAME}`,
+    `${name} Namaz Times | ${SITE_NAME}`,
+    `${name} Namaz Times Today`,
+  ];
+  return tiers.find((t) => t.length >= 50 && t.length <= 60) ?? tiers[tiers.length - 1];
+}
+
+/** Task 1 meta tiers: first template that fits 140-160 chars wins. */
+export function cityDescription(name: string, day: Day): string {
+  const tiers = [
+    `Prayer times in ${name} today: Fajr ${h12(day.fajr)}, Sunrise ${h12(day.sunrise)}, Maghrib ${h12(day.maghrib)}, Isha ${h12(day.isha)}. See the full 30-day timetable and Ramadan 2027 dates.`,
+    `Prayer times in ${name} today: Fajr ${h12(day.fajr)}, Sunrise ${h12(day.sunrise)}, Maghrib ${h12(day.maghrib)}. See the full 30-day timetable and Ramadan 2027 dates.`,
+    `Prayer times in ${name} today: Fajr ${h12(day.fajr)}, Maghrib ${h12(day.maghrib)}. See the full 30-day timetable and Ramadan 2027 dates.`,
+    `Prayer times in ${name}: Fajr ${h12(day.fajr)}, Maghrib ${h12(day.maghrib)}. See the full 30-day timetable and Ramadan 2027 dates.`,
+  ];
+  return tiers.find((t) => t.length >= 140 && t.length <= 160) ?? tiers[tiers.length - 1];
+}
+
 export function CityPage(p: {
   site: string; city: Place; local: Place | null; facts: Facts; month: { date: YMD; day: Day }[];
   about: string[]; faq: { q: string; a: string }[]; nearby: Place[]; article: string | null; hijriOffset: number;
   year: YearOverview; compare: NearbyRow[]; preview: RamadanPreview | null;
-  ramadan: RamadanCountdown | null;
+  ramadan: RamadanCountdown | null; displayName: string;
 }) {
   const { city, local, facts: f } = p;
   const day = f.day;
@@ -485,10 +533,17 @@ export function CityPage(p: {
   const prayers: [string, number][] = [
     ['Fajr', day.fajr], ['Sunrise', day.sunrise], ['Dhuhr', day.dhuhr], ['Asr', day.asrHanafi], ['Maghrib', day.maghrib], ['Isha', day.isha],
   ];
+  // Task 1: titles carry no daily date and no Fajr time; tiered templates pick
+  // the first that lands in 50-60 chars. Metas carry 2+ city-specific values
+  // plus a CTA and land in 140-160 chars. Never truncated mid-word: whole
+  // templates only, so a page that fits no tier keeps the shortest template
+  // and is logged by the validator (none do today: names run 3-41 chars).
   const title = local
     ? `${local.name} Namaz Time Today (near ${city.name}) – ${SITE_NAME}`
-    : `${city.name} Namaz Time Today, ${fmtDate(f.date, { day: 'numeric', month: 'short', year: 'numeric' })} – Fajr ${h12(day.fajr)}`;
-  const description = `Prayer times in ${target.name} for ${dateLong}: Fajr ${h12(day.fajr)}, Sunrise ${h12(day.sunrise)}, Dhuhr ${h12(day.dhuhr)}, Asr ${h12(day.asrHanafi)}, Maghrib ${h12(day.maghrib)}, Isha ${h12(day.isha)}. Sehri, Iftar and 30-day timetable.`;
+    : cityTitle(p.displayName);
+  const description = local
+    ? `Prayer times in ${target.name} for ${dateLong}: Fajr ${h12(day.fajr)}, Sunrise ${h12(day.sunrise)}, Dhuhr ${h12(day.dhuhr)}, Asr ${h12(day.asrHanafi)}, Maghrib ${h12(day.maghrib)}, Isha ${h12(day.isha)}. Sehri, Iftar and 30-day timetable.`
+    : cityDescription(p.displayName, day);
   return (
     <Layout title={title} description={description} canonical={url} noindex={!!local}
       ld={local ? [] : [
@@ -501,7 +556,7 @@ export function CityPage(p: {
       <div class="container">
         <Crumbs items={[['Pakistan', '/'], [prov, `/${city.province}`], [city.name, local ? `/${city.slug}` : null], ...(local ? [[local.name, null] as [string, null]] : [])]} />
         <header class="page-head">
-          <h1>{local ? `${local.name} Namaz Timings` : `${city.name} Namaz Time Today`}</h1>
+          <h1>{local ? `${local.name} Namaz Timings` : `${p.displayName} Namaz Time Today`}</h1>
           <p class="page-sub">{dateLong} · {hijri(f.date, p.hijriOffset).text}</p>
           {local && <p class="notice">Showing times for your location, {local.name}, about {Math.round(local.near_km ?? 0)} km from {city.name}. <a href={`/${city.slug}`}>See {city.name} times</a></p>}
           <div class="page-actions">

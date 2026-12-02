@@ -12,7 +12,7 @@ import type { Day } from './lib/engine.ts';
 import { qibla } from './lib/geo.ts';
 import { compareNearby, ramadanPreview, yearOverview } from './lib/cityfacts.ts';
 import { PROVINCE_NAMES, Repo, TimesSource, type Place, type Surah } from './lib/repo.ts';
-import { CityPage, HomePage, LayoutRuntime, NotFoundPage, ProvincePage, type RamadanCountdown } from './views.tsx';
+import { CityPage, cityDisplayName, HomePage, LayoutRuntime, NotFoundPage, ProvincePage, type RamadanCountdown } from './views.tsx';
 import { DuaPage, DuasHubPage, EventPage, EventsPage, IslamicDatePage, NamazGuidePage, PANJ, QuranIndexPage, RamadanCityPage, RamadanPage, SitePage, SurahPage } from './pages.tsx';
 import { eventDatesByYear, hijriMonthDays, hijriToGregorian, upcomingEvents, HIJRI_MONTHS } from './lib/islamic.ts';
 import { EVENT_CONTENT, eventContentBySlug, REFS } from './lib/event-content.ts';
@@ -518,6 +518,8 @@ export function createApp(settings: RuntimeSettings, content: SiteContent, pages
       target.near_id ? repo.byId(target.near_id) : null,
       repo.nearbyCities(target),
     ]);
+    const allCities = await repo.allCities();
+    const displayName = cityDisplayName(city, allCities, nearPlace);
     const comparePlaces = nearby.slice(0, 5);
     const t = await TimesSource.load(repo, conv,
       { places: [target], from: date, count: 30 },
@@ -542,7 +544,7 @@ export function createApp(settings: RuntimeSettings, content: SiteContent, pages
     };
     return html(c, <CityPage site={site} city={city} local={local} facts={facts} month={t.days(target, date, 30)}
       about={aboutParagraphs(facts)} faq={faqs(facts)} nearby={nearby} year={year} compare={compare} preview={preview}
-      article={articles.cities.get(city.slug!) ?? null} hijriOffset={conv.hijriOffsetDays} ramadan={countdown} />);
+      article={articles.cities.get(city.slug!) ?? null} hijriOffset={conv.hijriOffsetDays} ramadan={countdown} displayName={displayName} />);
   });
 
   app.notFound((c) => html(c, <NotFoundPage site={site} />, 404));
