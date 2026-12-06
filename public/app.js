@@ -419,7 +419,7 @@
   // --- Ramadan countdown ---
   // Uses absolute timestamps from the server, recomputed from the clock every second,
   // so it stays correct in cached pages, background tabs and after the computer sleeps.
-  // Stages: before Ramadan -> "Ramadan begins in"; during Ramadan -> next Sehri/Iftar; after -> Eid.
+  // Stages: before Ramadan -> Ramadan countdown; during Ramadan -> next Sehri/Iftar; after -> Eid.
   const rEl = document.querySelector('[data-ramadan]');
   if (rEl) {
     const r = JSON.parse(rEl.dataset.ramadan);
@@ -464,7 +464,7 @@
       const now = Date.now();
       let stage, target, text, info;
       if (now < r.begin) {
-        stage = 'before'; target = r.begin; text = 'Ramadan begins in'; info = originalNote;
+        stage = 'before'; target = r.begin; text = 'Ramadan countdown'; info = originalNote;
       } else {
         const i = r.days.findIndex(([, iftar]) => now < iftar);
         if (i === -1) {

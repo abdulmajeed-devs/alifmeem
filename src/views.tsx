@@ -2,6 +2,7 @@ import { createContext, useContext, type Child } from 'hono/jsx';
 import { raw } from 'hono/html';
 import { fmtDate, type Facts } from './lib/content.ts';
 import { h12, hijri, ymdKey, type YMD } from './lib/date.ts';
+import { CALENDARS_PATH, CALENDAR_YEARS, RAMADAN_CALENDAR_PATH, calendarYearPath } from './lib/calendars.ts';
 import type { Day, Window } from './lib/engine.ts';
 import { PROVINCE_NAMES, type Place } from './lib/repo.ts';
 import { RAKATS, type NearbyRow, type RamadanPreview, type YearOverview } from './lib/cityfacts.ts';
@@ -55,9 +56,31 @@ type LayoutProps = {
 
 /** Main navigation, centred in the header on every page. */
 export const NAV: [string, string][] = [
-  ['Upcoming events', '/islamic-events'], ['Read Surah', '/surah'], ['Ramadan countdown', '/ramadan'],
-  ['Islamic date', '/islamic-date'], ['Duas', '/duas'],
+  ['Upcoming events', '/islamic-events'], ['Calendars', CALENDARS_PATH], ['Read Surah', '/surah'],
+  ['Ramadan countdown', '/ramadan'], ['Islamic date', '/islamic-date'], ['Duas', '/duas'],
 ];
+
+function CalendarNavigation(p: { path?: string }) {
+  const current = p.path === RAMADAN_CALENDAR_PATH || p.path === CALENDARS_PATH || p.path?.startsWith(`${CALENDARS_PATH}/`);
+  return (
+    <div class="header-calendar">
+      <a class={current ? 'is-current' : undefined} href={CALENDARS_PATH} aria-current={p.path === CALENDARS_PATH ? 'page' : undefined}>Calendars</a>
+      <button type="button" class={current ? 'is-current' : undefined} popovertarget="calendar-menu">
+        Calendars <Icon d={CHEVRON} size={14} />
+      </button>
+      <div class="calendar-menu" id="calendar-menu" popover="auto">
+        <ul>
+          <li><a href={CALENDARS_PATH} aria-current={p.path === CALENDARS_PATH ? 'page' : undefined}>All calendars</a></li>
+          <li><a href={RAMADAN_CALENDAR_PATH} aria-current={p.path === RAMADAN_CALENDAR_PATH ? 'page' : undefined}>Ramadan 2027 calendar</a></li>
+          {CALENDAR_YEARS.map((year) => {
+            const href = calendarYearPath(year);
+            return <li><a href={href} aria-current={p.path === href ? 'page' : undefined}>{year} Islamic Calendar</a></li>;
+          })}
+        </ul>
+      </div>
+    </div>
+  );
+}
 
 // Chrome prefetches same-site links as soon as the visitor hovers or presses, so pages open instantly.
 const SPECULATION = JSON.stringify({ prefetch: [{ where: { and: [{ href_matches: '/*' }, { not: { href_matches: ['/api/*', '/search*', '/*\?*'] } }] }, eagerness: 'moderate' }] });
@@ -101,7 +124,9 @@ export function Layout(p: LayoutProps) {
               <div class="container header-row">
                 <a class="brand" href="/" aria-label={`${SITE_NAME} home`}><Mark /> {SITE_NAME}</a>
                 <nav class="header-nav" aria-label="Main">
-                  {NAV.map(([label, href]) => <a href={href} aria-current={p.path?.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+                  {NAV.map(([label, href]) => href === CALENDARS_PATH
+                    ? <CalendarNavigation path={p.path} />
+                    : <a href={href} aria-current={p.path === href || p.path?.startsWith(`${href}/`) ? 'page' : undefined}>{label}</a>)}
                 </nav>
                 <div class="header-end">{p.showHeaderSearch !== false && <SearchBox compact />}</div>
               </div>
@@ -198,10 +223,12 @@ const FiveTimes = (p: { day: Day }) => (
   </dl>
 );
 
-const CityCards = (p: { items: { place: Place; day: Day }[]; date?: YMD }) => (
+type CityCard = { place: Place; day: Day; url: string };
+
+const CityCards = (p: { items: CityCard[]; date?: YMD }) => (
   <div class="card-grid city-grid">
-    {p.items.map(({ place, day }) => (
-      <a class="city-card" href={`/${place.slug}`} data-date={p.date ? ymdKey(p.date) : undefined}
+    {p.items.map(({ place, day, url }) => (
+      <a class="city-card" href={url} data-date={p.date ? ymdKey(p.date) : undefined}
         data-times={JSON.stringify([day.fajr, day.dhuhr, day.asrHanafi, day.maghrib, day.isha])}>
         <div class="card arch arch-sm">
           <ArchTop />
@@ -247,7 +274,7 @@ export function Faq(p: { list: { q: string; a: string }[] }) {
 
 // ---------------- Home ----------------
 export function HomePage(p: {
-  site: string; date: YMD; hijriOffset: number; majors: { place: Place; day: Day }[];
+  site: string; date: YMD; hijriOffset: number; majors: CityCard[];
   popular: Place[]; provinces: { slug: string; name: string; count: number }[]; cityCount: number;
   explore: { hijri: string; nextEvent: { name: string; days: number } | null; ramadanDays: number | null; ramadanYear: number | null };
   surahs: { slug: string; name: string; meaning: string }[]; duas: { slug: string; title: string }[];
@@ -316,10 +343,10 @@ export function HomePage(p: {
             ))}
           </div>
         </Section>
-        <Section title="Popular cities">
+        {!!p.popular.length && <Section title="Popular cities">
           <ul class="name-list">{p.popular.map((x) => <li><a href={`/${x.slug}`}>{x.name}</a></li>)}</ul>
-        </Section>
-        <Section title="Cities A to Z" id="a-z" lead={`All ${p.cityCount} city pages by first letter. Pick a letter to list its cities.`}>
+        </Section>}
+        {!!p.az.letters.length && <Section title="Cities A to Z" id="a-z" lead="Pick a letter to browse published city pages.">
           <nav class="letter-bar az-bar" aria-label="Cities by first letter" data-az>
             {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map((L) => p.az.letters.includes(L)
               ? <a href={`/?letter=${L.toLowerCase()}#a-z`} data-letter={L} aria-current={L === p.az.letter ? 'true' : undefined} aria-label={`Cities starting with ${L}`}>{L}</a>
@@ -329,7 +356,7 @@ export function HomePage(p: {
             <p class="az-head"><strong>{p.az.letter}</strong> · {p.az.cities.length} {p.az.cities.length === 1 ? 'city' : 'cities'}</p>
             <ul class="name-list">{p.az.cities.map((x) => <li><a href={x.url}>{x.name}{x.note ? <span class="muted"> · {x.note}</span> : ''}</a></li>)}</ul>
           </div>
-        </Section>
+        </Section>}
         <div class="split">
           <Section title="Popular surahs">
             <ul class="link-list">{p.surahs.map((x) => <li><a href={`/surah/${x.slug}`}>Surah {x.name}</a><span class="muted"> · {x.meaning}</span></li>)}</ul>
@@ -361,7 +388,7 @@ export function HomePage(p: {
 
 // ---------------- Province ----------------
 export function ProvincePage(p: {
-  site: string; slug: string; name: string; date: YMD; majors: { place: Place; day: Day }[];
+  site: string; slug: string; name: string; date: YMD; majors: CityCard[];
   all: Place[]; nearNames: Map<number, string>; article: string | null;
 }) {
   const groups = new Map<string, Place[]>();
@@ -384,7 +411,7 @@ export function ProvincePage(p: {
         </header>
         <Section title={`Major cities in ${p.name}`}><CityCards items={p.majors} /></Section>
         {p.article && <Section><div class="prose" dangerouslySetInnerHTML={{ __html: p.article }} /></Section>}
-        <Section title={`All cities in ${p.name} (A–Z)`} id="a-z">
+        {!!letters.length && <Section title={`All cities in ${p.name} (A–Z)`} id="a-z">
           <nav class="letter-bar" aria-label="Jump to letter">
             {letters.map((L) => <a href={`#letter-${L}`}>{L}</a>)}
           </nav>
@@ -394,7 +421,7 @@ export function ProvincePage(p: {
               <NameList places={groups.get(L)!} nearNames={p.nearNames} />
             </div>
           ))}
-        </Section>
+        </Section>}
       </div>
     </Layout>
   );
@@ -411,7 +438,7 @@ export function RamadanTimer(p: { r: RamadanCountdown }) {
   const startText = fmtDate(start, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   return (
     <div class="ramadan" id="ramadan" data-ramadan={JSON.stringify(p.r)}>
-      <p class="ramadan-label" data-r-label>Ramadan begins in</p>
+      <p class="ramadan-label" data-r-label>Ramadan countdown</p>
       <div class="ramadan-clock" data-r-clock aria-live="off">
         {(['days', 'hours', 'min', 'sec'] as const).map((u) => (
           <div class="ramadan-unit"><span class="ramadan-num" data-r={u}>--</span><span class="ramadan-unit-label">{u}</span></div>
@@ -633,7 +660,7 @@ export function CityPage(p: {
               <div><dt>{p.preview.period.announced ? 'First fast' : 'Expected first fast'}</dt><dd>{fmtDate(p.preview.period.start, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}{p.preview.period.alternative ? ` (or ${fmtDate(p.preview.period.alternative, { weekday: 'short', day: 'numeric', month: 'short' })} after moon sighting)` : ''}</dd></div>
               <div><dt>First day Sehri and Iftar</dt><dd>Hanafi {h12(p.preview.first.sehriEnd)} and {h12(p.preview.first.iftar)} · Jafria {h12(p.preview.first.jafria.sehriEnd)} and {h12(p.preview.first.jafria.iftar)}</dd></div>
               <div><dt>Longest and shortest fast</dt><dd>{durShort(p.preview.longest.min)} on {fmtDate(p.preview.longest.date, { day: 'numeric', month: 'short' })} · {durShort(p.preview.shortest.min)} on {fmtDate(p.preview.shortest.date, { day: 'numeric', month: 'short' })}</dd></div>
-              <div><dt>Eid ul-Fitr</dt><dd>{fmtDate(p.preview.period.eid, { weekday: 'long', day: 'numeric', month: 'long' })} (expected)</dd></div>
+              <div><dt>Eid ul-Fitr</dt><dd>{fmtDate(p.preview.period.eid, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })} ({p.preview.period.eidAnnounced ? 'announced' : 'expected'})</dd></div>
             </dl>
             <p class="note-line"><a href={`/ramadan/${city.slug}`}>Full {city.name} Ramadan timetable</a> · <a href="/duas/iftar">Iftar dua</a> · <a href="/ramadan">Ramadan countdown</a></p>
           </Section>

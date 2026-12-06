@@ -18,8 +18,6 @@ export type EventContent = {
   name: string;          // display name
   search: string;        // the words people type, used in the title
   aka: string;           // other names
-  titleTail: string;
-  label: string;         // countdown label before it starts
   live: string;          // while it is happening
   passed: string;        // after it ends, until the page rolls to next year
   holiday: string;       // public holiday status in Pakistan
@@ -86,8 +84,7 @@ export const EVENT_CONTENT: EventContent[] = [
   {
     id: 'shab-e-barat', slug: 'shab-e-barat', name: 'Shab-e-Barat', search: 'Shab e Barat',
     aka: "Laylat al-Bara'ah, the night of the middle of Sha'ban (Nisf Sha'ban)",
-    titleTail: 'Countdown & Importance',
-    label: 'Shab-e-Barat begins in', live: 'Shab-e-Barat is tonight', passed: "This year's Shab-e-Barat has passed",
+    live: 'Shab-e-Barat is tonight', passed: "This year's Shab-e-Barat has passed",
     holiday: "Not a public holiday. It is on the federal list of optional holidays, which Muslim employees may take with their head of office's approval.",
     intro: [
       "Shab-e-Barat is the night of the 15th of Sha'ban, the eighth month of the Islamic calendar. Because the Islamic day begins at sunset, it is observed from Maghrib on the evening of 14 Sha'ban until Fajr. In Arabic it is called Laylat al-Bara'ah, or the night of the middle of Sha'ban.",
@@ -121,8 +118,7 @@ export const EVENT_CONTENT: EventContent[] = [
   {
     id: 'shab-e-miraj', slug: 'shab-e-miraj', name: 'Shab-e-Miraj', search: 'Shab e Meraj',
     aka: "Isra and Mi'raj, Laylat al-Mi'raj, Shab-e-Meraj",
-    titleTail: 'Countdown & Significance',
-    label: 'Shab-e-Miraj begins in', live: 'Shab-e-Miraj is tonight', passed: "This year's Shab-e-Miraj has passed",
+    live: 'Shab-e-Miraj is tonight', passed: "This year's Shab-e-Miraj has passed",
     holiday: 'Not a public holiday. It is on the federal list of optional holidays, and Sindh has announced a provincial holiday in some years.',
     intro: [
       "Shab-e-Miraj commemorates the Isra and Mi'raj: the night journey of the Prophet Muhammad ﷺ from al-Masjid al-Haram in Makkah to al-Masjid al-Aqsa in Jerusalem, and his ascension through the heavens. In Pakistan it is observed on the night of 27 Rajab, from Maghrib on the evening of the 26th.",
@@ -154,8 +150,7 @@ export const EVENT_CONTENT: EventContent[] = [
   {
     id: 'laylat-al-qadr', slug: 'shab-e-qadr', name: 'Shab-e-Qadr', search: 'Shab e Qadr',
     aka: 'Laylat al-Qadr, Lailatul Qadr, the Night of Decree',
-    titleTail: 'Laylatul Qadr Countdown',
-    label: 'The 27th night begins in', live: 'Tonight is the 27th night of Ramadan', passed: "This year's 27th night has passed",
+    live: 'Tonight is the 27th night of Ramadan', passed: "This year's 27th night has passed",
     holiday: 'Not a public or optional holiday. It falls in the last ten days of Ramadan.',
     intro: [
       'Laylat al-Qadr, called Shab-e-Qadr in Urdu, is the night on which the Quran was first revealed. It falls in the last ten nights of Ramadan, and the Quran calls it better than a thousand months. In Pakistan the 27th night is the most widely observed, and many mosques complete the Quran in Taraweeh that night.',
@@ -184,8 +179,7 @@ export const EVENT_CONTENT: EventContent[] = [
   {
     id: 'eid-ul-fitr', slug: 'eid-ul-fitr', name: 'Eid ul-Fitr', search: 'Eid ul Fitr',
     aka: 'Chhoti Eid, Meethi Eid, Eid al-Fitr',
-    titleTail: 'Countdown & Holidays',
-    label: 'Eid ul-Fitr begins in', live: 'Eid Mubarak! Today is Eid ul-Fitr', passed: "This year's Eid ul-Fitr has passed",
+    live: 'Eid Mubarak! Today is Eid ul-Fitr', passed: "This year's Eid ul-Fitr has passed",
     holiday: 'Federal public holidays, notified by the Cabinet Division after moon sighting: two days in 2026.',
     intro: [
       'Eid ul-Fitr is the festival that ends Ramadan, held on 1 Shawwal once the new moon is sighted. In Pakistan it is also called Chhoti Eid or Meethi Eid, for the sheer khurma and sweets made in every home. The night before is Chand Raat, when the moon is sighted and markets stay open late.',
@@ -214,8 +208,7 @@ export const EVENT_CONTENT: EventContent[] = [
   {
     id: 'day-of-arafah', slug: 'day-of-arafah', name: 'Day of Arafah', search: 'Day of Arafah',
     aka: 'Youm-e-Arafah, Arafat day, 9 Dhu al-Hijjah',
-    titleTail: 'Youm e Arafah Fasting',
-    label: 'The Day of Arafah begins in', live: 'Today is the Day of Arafah', passed: "This year's Day of Arafah has passed",
+    live: 'Today is the Day of Arafah', passed: "This year's Day of Arafah has passed",
     holiday: 'Not a public or optional holiday; it is the day before the Eid ul-Adha holidays.',
     intro: [
       'The Day of Arafah, 9 Dhu al-Hijjah, is the most important day of Hajj. Pilgrims gather on the plain of Arafat near Makkah from midday to sunset, and standing there (wuquf) is the one rite without which Hajj is not valid. It is the day before Eid ul-Adha.',
@@ -243,8 +236,7 @@ export const EVENT_CONTENT: EventContent[] = [
   {
     id: 'eid-ul-adha', slug: 'eid-ul-adha', name: 'Eid ul-Adha', search: 'Eid ul Adha',
     aka: 'Bakra Eid, Eid ul-Azha, Barri Eid, Eid al-Adha',
-    titleTail: 'Bakra Eid Countdown',
-    label: 'Eid ul-Adha begins in', live: 'Eid Mubarak! Today is Eid ul-Adha', passed: "This year's Eid ul-Adha has passed",
+    live: 'Eid Mubarak! Today is Eid ul-Adha', passed: "This year's Eid ul-Adha has passed",
     holiday: 'Federal public holidays, notified by the Cabinet Division after moon sighting: three days in 2026.',
     intro: [
       'Eid ul-Adha, the festival of sacrifice, falls on 10 Dhu al-Hijjah, the day after Arafah, while pilgrims complete the Hajj. In Pakistan it is called Bakra Eid, Barri Eid or Eid ul-Azha. After the Eid prayer, families sacrifice a goat, sheep, cow or camel and share the meat with relatives and the poor.',
@@ -273,8 +265,7 @@ export const EVENT_CONTENT: EventContent[] = [
   {
     id: 'islamic-new-year', slug: 'islamic-new-year', name: 'Islamic New Year', search: 'Islamic New Year',
     aka: '1 Muharram, the Hijri New Year',
-    titleTail: '1 Muharram Countdown',
-    label: 'The new Hijri year begins in', live: 'Today is 1 Muharram, the Islamic New Year', passed: 'This Islamic New Year has passed',
+    live: 'Today is 1 Muharram, the Islamic New Year', passed: 'This Islamic New Year has passed',
     holiday: 'Not a public or optional holiday. The 9th and 10th of Muharram (Ashura) are public holidays.',
     intro: [
       'The Islamic New Year begins on 1 Muharram, the first month of the Hijri calendar. The calendar counts its years from the Hijrah, the Prophet\'s ﷺ migration from Makkah to Madinah in 622 CE, which is why years are written with AH, after the Hijrah.',
@@ -302,8 +293,7 @@ export const EVENT_CONTENT: EventContent[] = [
   {
     id: 'ashura', slug: 'ashura', name: 'Ashura', search: 'Ashura',
     aka: 'Youm-e-Ashur, Ashoora, the 10th of Muharram',
-    titleTail: '9th & 10th Muharram Countdown',
-    label: 'Ashura (10 Muharram) begins in', live: 'Today is Ashura, the 10th of Muharram', passed: "This year's Ashura has passed",
+    live: 'Today is Ashura, the 10th of Muharram', passed: "This year's Ashura has passed",
     holiday: 'The 9th and 10th of Muharram are federal public holidays (two days).',
     intro: [
       'Ashura is the 10th of Muharram. In Pakistan the 9th and 10th of Muharram are public holidays. Shia Muslims hold majalis and processions to mourn the martyrdom of Imam Husain ibn Ali (may Allah be pleased with him), the Prophet\'s ﷺ grandson, who was killed with his family and companions at Karbala in 61 AH. Muslims of every school remember the sacrifice of the Prophet\'s family on this day.',
@@ -332,8 +322,7 @@ export const EVENT_CONTENT: EventContent[] = [
   {
     id: 'eid-milad-un-nabi', slug: 'eid-milad-un-nabi', name: 'Eid Milad-un-Nabi', search: '12 Rabi ul Awal',
     aka: "12 Rabi' al-Awwal, Mawlid an-Nabi, Milad Sharif",
-    titleTail: 'Eid Milad un Nabi Countdown',
-    label: '12 Rabi\' al-Awwal begins in', live: 'Today is 12 Rabi\' al-Awwal, Eid Milad-un-Nabi', passed: "This year's 12 Rabi' al-Awwal has passed",
+    live: 'Today is 12 Rabi\' al-Awwal, Eid Milad-un-Nabi', passed: "This year's 12 Rabi' al-Awwal has passed",
     holiday: 'A federal public holiday.',
     intro: [
       'Eid Milad-un-Nabi marks the birth of the Prophet Muhammad ﷺ. In Pakistan it is observed on 12 Rabi\' al-Awwal and is a public holiday. Streets and mosques are lit up, naat and durood gatherings are held, and many cities have processions and seerah conferences.',

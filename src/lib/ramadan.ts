@@ -9,8 +9,11 @@ export type RamadanPeriod = {
   eid: YMD;                // Eid al-Fitr (1 Shawwal)
   days: number;            // fasts: 29 or 30
   announced: boolean;      // true once Ruet-e-Hilal has announced (RAMADAN_START set)
+  eidAnnounced: boolean;   // Ramadan's start announcement does not confirm Eid
   alternative: YMD | null; // the other possible first fast while not announced
 };
+
+type RamadanSettings = { RAMADAN_START?: string; RAMADAN_EID?: string };
 
 /**
  * Pakistan's expected first fast where it is likely to differ from the Umm al-Qura date.
@@ -32,30 +35,47 @@ function calendarPeriods(from: YMD, offset: number): RamadanPeriod[] {
     const h = hijri(d, offset);
     if (h.m === 9 && h.d === 1) start = d;
     if (start && h.m === 10 && h.d === 1) {
-      out.push({ start, eid: d, days: diffDays(start, d), announced: false, alternative: null });
+      out.push({ start, eid: d, days: diffDays(start, d), announced: false, eidAnnounced: false, alternative: null });
       start = null;
     }
   }
   return out;
 }
 
-/** The current Ramadan if one is running (until Eid day), otherwise the next one. */
-export function ramadanPeriod(today: YMD, offset: number, env: { RAMADAN_START?: string; RAMADAN_EID?: string } = {}): RamadanPeriod | null {
-  const periods = calendarPeriods(today, offset);
+function announcedPeriod(periods: RamadanPeriod[], env: RamadanSettings): RamadanPeriod | null {
   const announcedStart = parseYmd(env.RAMADAN_START);
-  if (announcedStart) {
-    const cal = periods.find((p) => Math.abs(diffDays(p.start, announcedStart)) <= 3);
-    const eid = parseYmd(env.RAMADAN_EID) ?? (cal ? addDays(announcedStart, cal.days) : addDays(announcedStart, 30));
-    if (key(eid) > key(today)) return { start: announcedStart, eid, days: diffDays(announcedStart, eid), announced: true, alternative: null };
-  }
-  const cal = periods.find((p) => key(p.eid) > key(today)) ?? null;
-  const expected = cal && parseYmd(PAKISTAN_EXPECTED[ymd(cal.start)]);
-  if (cal && expected) {
-    // Same number of fasts, shifted with the start; the calendar date stays as the alternative.
-    const shift = diffDays(cal.start, expected);
-    return { start: expected, eid: addDays(cal.eid, shift), days: cal.days, announced: false, alternative: cal.start };
-  }
-  return cal;
+  if (!announcedStart) return null;
+  const cal = periods.find((p) => Math.abs(diffDays(p.start, announcedStart)) <= 3);
+  const announcedEid = parseYmd(env.RAMADAN_EID);
+  const announcedDays = announcedEid ? diffDays(announcedStart, announcedEid) : 0;
+  const eidAnnounced = announcedDays === 29 || announcedDays === 30;
+  const eid = eidAnnounced ? announcedEid! : addDays(announcedStart, cal?.days ?? 30);
+  return { start: announcedStart, eid, days: diffDays(announcedStart, eid), announced: true, eidAnnounced, alternative: null };
+}
+
+function expectedPeriod(cal: RamadanPeriod): RamadanPeriod {
+  const expected = parseYmd(PAKISTAN_EXPECTED[ymd(cal.start)]);
+  if (!expected) return cal;
+  const shift = diffDays(cal.start, expected);
+  return { ...cal, start: expected, eid: addDays(cal.eid, shift), alternative: cal.start };
+}
+
+/** The current Ramadan if one is running (until Eid day), otherwise the next one. */
+export function ramadanPeriod(today: YMD, offset: number, env: RamadanSettings = {}): RamadanPeriod | null {
+  const periods = calendarPeriods(today, offset);
+  const announced = announcedPeriod(periods, env);
+  if (announced && key(announced.eid) > key(today)) return announced;
+  // Apply Pakistan's expected shift BEFORE choosing the current period. Otherwise
+  // the last Pakistani fast can incorrectly display next year's Ramadan.
+  return periods.map(expectedPeriod).find((p) => key(p.eid) > key(today)) ?? null;
+}
+
+/** The Ramadan that starts in a given Gregorian year, including after its Eid. */
+export function ramadanPeriodForYear(year: number, offset: number, env: RamadanSettings = {}): RamadanPeriod | null {
+  const periods = calendarPeriods({ y: year, m: 1, d: 1 }, offset);
+  const announced = announcedPeriod(periods, env);
+  if (announced?.start.y === year) return announced;
+  return periods.map(expectedPeriod).find((p) => p.start.y === year) ?? null;
 }
 
 /** Minutes since PKT midnight on a date -> UTC epoch milliseconds. */

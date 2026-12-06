@@ -2,6 +2,8 @@
 import type { Child } from 'hono/jsx';
 import { fmtDate } from './lib/content.ts';
 import { addDays, h12, hijri, ymdKey, type YMD } from './lib/date.ts';
+import { CALENDARS_PATH, CALENDAR_YEARS, RAMADAN_CALENDAR_PATH, RAMADAN_CALENDAR_YEAR, calendarYearPath, type CalendarYear } from './lib/calendars.ts';
+import type { calendarEventGuide } from './lib/calendar-events.ts';
 import type { Day } from './lib/engine.ts';
 import { HIJRI_MONTHS, type IslamicEvent } from './lib/islamic.ts';
 import { eventContentById, REFS, type EventContent, type EventFacts } from './lib/event-content.ts';
@@ -34,6 +36,7 @@ function PageHead(p: { crumbs: [string, string | null][]; title: string; sub?: C
 // ---------------- Upcoming events ----------------
 /** Page for an event: its own page, or the Ramadan page for the start of Ramadan. */
 export const eventHref = (id: string) => (id === 'ramadan' ? '/ramadan' : eventContentById.has(id) ? `/islamic-events/${eventContentById.get(id)!.slug}` : null);
+const eventDate = (e: IslamicEvent) => e.night ? prevDay(e.date) : e.date;
 
 export function EventsPage(p: { site: string; today: YMD; offset: number; events: IslamicEvent[] }) {
   const url = `${p.site}/islamic-events`;
@@ -44,32 +47,38 @@ export function EventsPage(p: { site: string; today: YMD; offset: number; events
   ];
   return (
     <Layout title={`Upcoming Islamic Events ${p.today.y}–${p.today.y + 1} in Pakistan – Dates and Countdown`}
-      description={`Expected dates of upcoming Islamic events in Pakistan${next ? `, starting with ${next.name} on ${longDate(next.date)}` : ''}: Ramadan, Eid ul-Fitr, Eid ul-Adha, Ashura, Shab-e-Barat and more.`}
+      description={`Expected dates of upcoming Islamic events in Pakistan${next ? `, starting with ${next.name} on ${longDate(eventDate(next))}` : ''}: Ramadan, Eid ul-Fitr, Eid ul-Adha, Ashura, Shab-e-Barat and more.`}
       canonical={url} path="/islamic-events" ld={[crumbsLd([['Pakistan', `${p.site}/`], ['Upcoming events', url]]), faqLd(faq)]}>
       <div class="container">
         <PageHead crumbs={[['Home', '/'], ['Upcoming events', null]]} title="Upcoming Islamic events"
           sub={<>Expected dates for Pakistan over the next twelve months · today is {hijri(p.today, p.offset).text}</>} />
         <Section>
           <ol class="event-list">
-            {p.events.map((e) => (
-              <li class={e === next ? 'event is-next' : 'event'}>
+            {p.events.map((e) => {
+              const date = eventDate(e);
+              const name = e.id === 'ramadan' ? `Ramadan ${date.y} (first fast)`
+                : e.id === 'laylat-al-qadr' ? `Laylat al-Qadr ${date.y} (27th night)` : `${e.name} ${date.y}`;
+              const href = eventHref(e.id);
+              const days = e.daysUntil - Number(e.night);
+              return <li class={e === next ? 'event is-next' : 'event'}>
                 <div class="event-when">
-                  <span class="event-day">{e.date.d}</span>
-                  <span class="event-month">{fmtDate(e.date, { month: 'short', year: 'numeric' })}</span>
+                  <span class="event-day">{date.d}</span>
+                  <span class="event-month">{fmtDate(date, { month: 'short', year: 'numeric' })}</span>
                 </div>
                 <div class="event-body">
-                  <h2 class="event-name">{eventHref(e.id) ? <a href={eventHref(e.id)!}>{e.name}</a> : e.name}</h2>
+                  <h2 class="event-name">{href ? <a href={href}>{name}</a> : name}</h2>
                   <p class="event-meta">
-                    {e.night ? <>Night of {longDate(prevDay(e.date))} (evening)</> : longDate(e.date)}
-                    <span aria-hidden="true"> · </span>{e.hijri.d} {HIJRI_MONTHS[e.hijri.m - 1]}
+                    {e.night && 'Evening of '}<time datetime={ymdKey(date)}>{longDate(date)}</time>
+                    <span aria-hidden="true"> · </span>{e.hijri.d} {HIJRI_MONTHS[e.hijri.m - 1]} {e.hijriYear} AH
                   </p>
                   <p class="event-about">{e.about}</p>
                 </div>
-                <span class="event-count">{inDays(e.daysUntil)}</span>
-              </li>
-            ))}
+                <span class="event-count">{days < 0 ? 'Last night' : days === 0 && e.night ? 'Tonight' : inDays(days)}</span>
+              </li>;
+            })}
           </ol>
           <p class="muted small note-line">Dates follow the Umm al-Qura calendar and may move by a day in Pakistan after moon sighting.</p>
+          <p class="note-line"><a href={RAMADAN_CALENDAR_PATH}>Ramadan 2027 calendar</a> · <a href={CALENDARS_PATH}>Islamic calendars 2020–2027</a></p>
         </Section>
         <Section title="Frequently asked questions"><Faq list={faq} /></Section>
       </div>
@@ -91,7 +100,9 @@ export function EventPage(p: {
   const nightOf = (d: YMD) => `the night of ${longDate(prevDay(d))}`;
   const when = e.night ? nightOf(e.date) : longDate(e.date);
   const alt = e.alternative ? (e.night ? nightOf(e.alternative) : longDate(e.alternative)) : null;
-  const year = e.date.y;
+  const year = eventDate(e).y;
+  const countdownLabel = `${c.name} countdown`;
+  const daysUntil = e.daysUntil - Number(e.night);
   const extra: Record<string, string> = {};
   if (e.id === 'ashura') extra.ninth = longDate(prevDay(e.date));
   if (e.id === 'eid-ul-fitr') extra.chandRaat = `the evening of ${longDate(prevDay(e.date))}`;
@@ -105,22 +116,22 @@ export function EventPage(p: {
   const dateShort = (d: YMD) => fmtDate(d, { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
   const rows = [{ hijriYear: e.hijriYear, date: e.date, alternative: e.alternative }, ...p.future];
   return (
-    <Layout title={`${c.search} ${year} Date in Pakistan – ${c.titleTail}`}
+    <Layout title={`${c.search} ${year} Date in Pakistan with countdown`}
       description={`${c.name} ${year} (${e.hijri.d} ${month} ${e.hijriYear} AH) is ${e.announced ? '' : 'expected '}in Pakistan on ${when}. Live countdown, why Muslims observe it and how it is marked in Pakistan, with Quran and hadith references.`}
       canonical={url} path="/islamic-events" ld={[crumbsLd([['Pakistan', `${p.site}/`], ['Upcoming events', `${p.site}/islamic-events`], [c.name, url]]), faqLd(faq)]}>
       <div class="container">
-        <PageHead crumbs={[['Home', '/'], ['Upcoming events', '/islamic-events'], [c.name, null]]} title={`${c.name} ${year} in Pakistan`}
-          sub={<>{e.hijri.d} {month} {e.hijriYear} AH · also called {c.aka}</>} />
-        <section class="card arch arch-xl ramadan-hero event-hero" aria-label={`${c.name} countdown`}>
+        <PageHead crumbs={[['Home', '/'], ['Upcoming events', '/islamic-events'], [c.name, null]]} title={`${c.name} ${year} in Pakistan with countdown`}
+          sub={<><strong>{e.announced ? 'Announced: ' : 'Expected: '}{when}</strong>{alt && <>, or {alt} if the moon is sighted a day earlier</>}
+            <br />{e.hijri.d} {month} {e.hijriYear} AH · also called {c.aka}</>} />
+        <section class="card arch arch-xl ramadan-hero event-hero" aria-label={countdownLabel}>
           <ArchTop />
-          <div class="event-timer" data-event-timer={JSON.stringify({ start: p.timer.start, end: p.timer.end, label: c.label, live: c.live, passed: c.passed })}>
-            <p class="ramadan-label" data-e-label>{c.label}</p>
+          <div class="event-timer" data-event-timer={JSON.stringify({ start: p.timer.start, end: p.timer.end, label: countdownLabel, live: c.live, passed: c.passed })}>
+            <p class="ramadan-label" data-e-label>{countdownLabel}</p>
             <div class="ramadan-clock" aria-hidden="true">
               {(['days', 'hours', 'min', 'sec'] as const).map((u) => (
                 <div class="ramadan-unit"><span class="ramadan-num" data-e={u}>--</span><span class="ramadan-unit-label">{u}</span></div>
               ))}
             </div>
-            <p class="event-when-line"><strong>{e.announced ? 'Announced: ' : 'Expected: '}{when}</strong>{alt && <>, or {alt} if the moon is sighted a day earlier</>}</p>
             <p class="ramadan-note">{e.night
               ? <>The night begins at Maghrib in Islamabad ({p.startText}) and lasts until Fajr. <a href="/islamabad/islamabad">Times for your city</a>.</>
               : <>Counting down to the start of the day, 12:00 AM Pakistan time.</>} Dates are confirmed by Pakistan's Central Ruet-e-Hilal Committee.</p>
@@ -129,7 +140,7 @@ export function EventPage(p: {
           <dl class="event-facts">
             <div><dt>Hijri date</dt><dd>{e.hijri.d} {month} {e.hijriYear}</dd></div>
             <div><dt>{e.night ? 'Night of' : 'Date'}</dt><dd>{dateShort(e.night ? prevDay(e.date) : e.date)}</dd></div>
-            <div><dt>Days left</dt><dd>{e.daysUntil === 0 ? 'Today' : e.daysUntil}</dd></div>
+            <div><dt>Days left</dt><dd>{daysUntil < 0 ? 'Last night' : daysUntil === 0 ? (e.night ? 'Tonight' : 'Today') : daysUntil}</dd></div>
           </dl>
         </section>
 
@@ -216,6 +227,7 @@ export function IslamicDatePage(p: {
           <p class="date-hero-hijri">{h.d} {HIJRI_MONTHS[h.m - 1]} {h.y} <abbr title="Anno Hegirae">AH</abbr></p>
           <p class="date-hero-greg">{longDate(p.today)}</p>
           <p class="muted small">Umm al-Qura calendar. The Hijri date changes at Maghrib, and Pakistan's date can be one day behind after moon sighting.</p>
+          <p class="note-line"><a href={CALENDARS_PATH}>Islamic calendars 2020–2027</a></p>
         </section>
 
         <Section title="Date converter" id="convert">
@@ -274,12 +286,170 @@ const fastLen = (d: Day) => d.iftar - d.sehriEnd;
 const ODD_NIGHTS = new Set([21, 23, 25, 27, 29]);
 
 function expectedLine(period: RamadanPeriod) {
-  return period.announced
-    ? <>First fast: {longDate(period.start)} (announced) · Eid ul-Fitr: {longDate(period.eid)}</>
-    : <>Expected first fast: {longDate(period.start)}{period.alternative ? <> (or {fmtDate(period.alternative, { weekday: 'short', day: 'numeric', month: 'short' })} after moon sighting)</> : ''} · Eid ul-Fitr: {longDate(period.eid)}</>;
+  return <>{period.announced
+    ? <>First fast: {longDate(period.start)} (announced)</>
+    : <>Expected first fast: {longDate(period.start)}{period.alternative ? <> (or {fmtDate(period.alternative, { weekday: 'short', day: 'numeric', month: 'short' })} after moon sighting)</> : ''}</>}
+    {' · '}{period.eidAnnounced ? 'Eid ul-Fitr' : 'Expected Eid ul-Fitr'}: {longDate(period.eid)}</>;
 }
 
-export type CityFirstDay = { city: Place; first: Day; longest: number };
+// ---------------- Calendar archive and national Ramadan calendar ----------------
+const archiveDateFormat = new Intl.DateTimeFormat('en-GB', {
+  weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC',
+});
+
+export function CalendarArchivePage(p: { site: string }) {
+  const url = `${p.site}${CALENDARS_PATH}`;
+  const title = 'Islamic Calendars 2020–2027';
+  return (
+    <Layout title={title} description="Look up every Hijri and Gregorian date from 2020 to 2027 in eight yearly calendars grouped by Islamic month."
+      canonical={url} path={CALENDARS_PATH} ld={[crumbsLd([['Home', `${p.site}/`], ['Calendars', url]])]}>
+      <div class="container">
+        <PageHead crumbs={[['Home', '/'], ['Calendars', null]]} title={title}
+          sub="Choose a year to browse Gregorian dates by Hijri month." />
+        <p class="note-line"><a href={RAMADAN_CALENDAR_PATH}>Ramadan 2027 calendar for Pakistan</a> · <a href="/islamic-date">Islamic date today and date converter</a></p>
+        <Section>
+          <ul class="name-list">{CALENDAR_YEARS.map((year) => (
+            <li><a href={calendarYearPath(year)}>{year} Islamic Calendar</a></li>
+          ))}</ul>
+        </Section>
+      </div>
+    </Layout>
+  );
+}
+
+export function CalendarYearPage(p: { site: string; calendar: CalendarYear; guide: ReturnType<typeof calendarEventGuide> }) {
+  const { year, months } = p.calendar;
+  const { intro, events, contextSource } = p.guide;
+  const isCurrentCalendar = year === RAMADAN_CALENDAR_YEAR;
+  const path = calendarYearPath(year);
+  const url = `${p.site}${path}`;
+  const title = `Islamic Calendar ${year} in Pakistan`;
+  return (
+    <Layout title={title} description={`Pakistan’s ${year} Islamic calendar with Ramadan, Eid, Ashura and 12 Rabi ul Awal dates, plus daily Hijri and Gregorian dates from January to December.`}
+      canonical={url} path={path} ld={[crumbsLd([['Home', `${p.site}/`], ['Calendars', `${p.site}${CALENDARS_PATH}`], [`${year} Islamic calendar`, url]])]}>
+      <div class="container">
+        <PageHead crumbs={[['Home', '/'], ['Calendars', CALENDARS_PATH], [String(year), null]]} title={title}
+          sub={<>{intro}{contextSource && <> <a href={contextSource}>Read the contemporary report</a>.</>}</>} />
+        <p class="note-line">
+          <a href="#hijri-dates">Daily Hijri dates</a> · <a href="#other-calendars">Other calendar years</a>
+          {isCurrentCalendar && <> · <a href={RAMADAN_CALENDAR_PATH}>Ramadan 2027 fasting calendar</a></>}
+        </p>
+
+        <Section title={`Major Islamic events in ${year}`} id="major-events">
+          <ol class="event-list">
+            {events.map((event) => {
+              const href = isCurrentCalendar ? eventHref(event.id) : null;
+              return (
+                <li class="event">
+                  <div class="event-when" aria-hidden="true">
+                    <span class="event-day">{event.date.d}</span>
+                    <span class="event-month">{fmtDate(event.date, { month: 'short' })}</span>
+                  </div>
+                  <div class="event-body">
+                    <h3 class="event-name">{href ? <a href={href}>{event.name}</a> : event.name}</h3>
+                    <p class="event-meta">
+                      {event.night && 'Evening of '}<time datetime={ymdKey(event.date)}>{longDate(event.date)}</time>
+                      {' · '}{event.hijriDay} {HIJRI_MONTHS[event.hijriMonth - 1]} {event.hijriYear} AH
+                    </p>
+                    <p class="event-about">{event.about}</p>
+                    <p class="muted small">
+                      {event.status}{event.alternative && <> · or {event.night && 'the evening of '}<time datetime={ymdKey(event.alternative)}>{shortDate(event.alternative)}</time></>}
+                      {event.source && <> · <a href={event.source} aria-label={`Date source for ${event.name}`}>Date source</a></>}
+                    </p>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+          {isCurrentCalendar && <p class="note-line"><a href="/islamic-events">See upcoming Islamic events and countdowns</a></p>}
+        </Section>
+
+        <Section title="Other Islamic calendars" id="other-calendars">
+          <ul class="name-list">{CALENDAR_YEARS.filter((otherYear) => otherYear !== year).map((otherYear) => (
+            <li><a href={calendarYearPath(otherYear)}>{otherYear} Islamic Calendar</a></li>
+          ))}</ul>
+        </Section>
+
+        <Section title={`Daily Hijri dates for ${year}`} id="hijri-dates"
+          lead="The daily tables use Umm al-Qura adjusted for Pakistan. Dates announced after local moon sighting can differ from these calculations.">
+          <div class="calendar-months">
+            {months.map((month) => (
+              <table class="month calendar-month">
+                <caption>{HIJRI_MONTHS[month.month - 1]} {month.year} AH</caption>
+                <thead><tr><th scope="col">Hijri day</th><th scope="col">Gregorian date</th></tr></thead>
+                <tbody>
+                  {month.days.map(({ date, hijriDay }) => (
+                    <tr><td>{hijriDay}</td><td><time datetime={ymdKey(date)}>
+                      {archiveDateFormat.format(Date.UTC(date.y, date.m - 1, date.d))}
+                    </time></td></tr>
+                  ))}
+                </tbody>
+              </table>
+            ))}
+          </div>
+        </Section>
+      </div>
+    </Layout>
+  );
+}
+
+export function RamadanCalendarPage(p: { site: string; period: RamadanPeriod; cities: Place[]; preceding: IslamicEvent[] }) {
+  const url = `${p.site}${RAMADAN_CALENDAR_PATH}`;
+  const title = 'Ramadan 2027 Calander In pakistan';
+  const { period } = p;
+  const lastFast = prevDay(period.eid);
+  return (
+    <Layout title={title} description="Ramadan calendar 2027 for Pakistan with every fasting date, the last ten nights, Chand Raat, Eid ul-Fitr and links to local Sehri and Iftar timetables."
+      canonical={url} path={RAMADAN_CALENDAR_PATH} ld={[crumbsLd([['Home', `${p.site}/`], ['Calendars', `${p.site}${CALENDARS_PATH}`], ['Ramadan 2027 calendar', url]])]}>
+      <div class="container">
+        <PageHead crumbs={[['Home', '/'], ['Calendars', CALENDARS_PATH], ['Ramadan 2027 calendar', null]]} title={title} sub={expectedLine(period)} />
+        <p class="note-line"><a href="/ramadan">Ramadan countdown</a> · <a href={calendarYearPath(RAMADAN_CALENDAR_YEAR)}>2027 Islamic calendar</a></p>
+        <Section title="Ramadan 2027 fasting dates">
+          <p>Ramadan 1448 AH spans {period.days} days on this calendar. The {period.eidAnnounced ? 'last fast falls' : 'last fast is expected'} on {longDate(lastFast)}. Pakistan’s Central Ruet-e-Hilal Committee confirms the first fast and Eid separately after moon sighting.</p>
+          <div class="table-scroll">
+            <table class="month">
+              <thead><tr><th scope="col">Fast</th><th scope="col">Date in Pakistan</th></tr></thead>
+              <tbody>
+                {Array.from({ length: period.days }, (_, index) => {
+                  const date = addDays(period.start, index);
+                  return <tr><td>{index + 1} Ramadan</td><td><time datetime={ymdKey(date)}>{longDate(date)}</time></td></tr>;
+                })}
+              </tbody>
+            </table>
+          </div>
+        </Section>
+
+        <Section title="Last ten nights, Chand Raat and Eid">
+          <p>Each listed night begins at local Maghrib on the date shown. Laylat al-Qadr is sought on the odd nights of the last ten nights, including the 27th night.</p>
+          <dl class="facts">
+            {[...ODD_NIGHTS].map((night) => (
+              <div><dt>{ord(night)} night of Ramadan</dt><dd>{longDate(addDays(period.start, night - 2))}</dd></div>
+            ))}
+            <div><dt>{period.eidAnnounced ? 'Chand Raat' : 'Expected Chand Raat'}</dt><dd>Evening of {longDate(lastFast)}</dd></div>
+            <div><dt>{period.eidAnnounced ? 'Eid ul-Fitr' : 'Expected Eid ul-Fitr'}</dt><dd>{longDate(period.eid)}</dd></div>
+          </dl>
+        </Section>
+
+        <Section title="Ramadan from late winter to early spring">
+          <p>In Pakistan, Ramadan 2027 begins in February and continues into March. As daylight grows longer, Sehri generally ends earlier and Iftar comes later. Use your city timetable for the daily change. <a href="https://www.ndma.gov.pk/storage/publications/October2024/GyCDL3UasaOBmN4NVkB5.pdf">Pakistan seasonal reference</a>.</p>
+          {!!p.preceding.length && <><h3>Winter observances before Ramadan</h3><ul class="link-list">
+            {p.preceding.map((event) => (
+              <li><a href={eventHref(event.id)!}>{event.name} {eventDate(event).y}</a> · {event.announced ? 'Evening of' : 'Expected evening of'} {longDate(eventDate(event))}</li>
+            ))}
+          </ul></>}
+        </Section>
+
+        <Section title="Sehri and Iftar by city">
+          <p>Choose a city for daily Sehri and Iftar times in Pakistan Standard Time, including Hanafi and Fiqh Jafria times.</p>
+          <ul class="name-list">{p.cities.map((city) => <li><a href={`/ramadan/${city.slug}`}>{city.name}</a></li>)}</ul>
+          <p class="note-line"><a href="/ramadan#city-ramadan-timetables">All city Ramadan timetables</a></p>
+        </Section>
+      </div>
+    </Layout>
+  );
+}
+
+export type CityFirstDay = { city: Place; first: Day; longest: number; linked: boolean };
 
 export function RamadanPage(p: {
   site: string; today: YMD; period: RamadanPeriod; countdown: RamadanCountdown; cities: CityFirstDay[]; allCities: Place[];
@@ -294,46 +464,47 @@ export function RamadanPage(p: {
     { q: `When will Ramadan ${yr} start in Pakistan?`, a: p.period.announced
       ? `The first fast is on ${longDate(p.period.start)}, as announced by the Ruet-e-Hilal Committee.`
       : `The first fast in Pakistan is expected on ${longDate(p.period.start)}${p.period.alternative ? `. It could be ${longDate(p.period.alternative)} if the crescent is sighted a day earlier` : ''}. Pakistan's Central Ruet-e-Hilal Committee decides after moon sighting on the evening of 29 Sha'ban.` },
-    { q: `When is Eid ul-Fitr ${yr} in Pakistan?`, a: `Eid ul-Fitr is expected on ${longDate(p.period.eid)}, subject to moon sighting.` },
+    { q: `When is Eid ul-Fitr ${p.period.eid.y} in Pakistan?`, a: `Eid ul-Fitr is ${p.period.eidAnnounced ? '' : 'expected '}on ${longDate(p.period.eid)}${p.period.eidAnnounced ? ', as announced by the Ruet-e-Hilal Committee' : ', subject to moon sighting'}.` },
     { q: `Which Pakistani city has the longest fast in Ramadan ${yr}?`, a: `Among the major cities, ${longest.city.name} has the longest fast at about ${durHM(longest.longest)}, and ${shortest.city.name} the shortest at about ${durHM(shortest.longest)}, on the longest day of the month.` },
     { q: 'What is the difference between Hanafi and Fiqh Jafria Sehri and Iftar times?', a: 'Fiqh Jafria timetables in Pakistan end Sehri about 10 minutes before Fajr as a precaution and open the fast about 15–17 minutes after sunset, when the reddish glow has passed. Each city timetable shows both.' },
-    { q: 'When is Laylat al-Qadr?', a: `It is sought in the odd nights of the last ten days. The 27th night, most widely observed in Pakistan, is expected on the evening of ${longDate(prevDay(qadrYmd))}.` },
+    { q: 'When is Laylat al-Qadr?', a: `It is sought in the odd nights of the last ten days. The 27th night, most widely observed in Pakistan, ${p.period.announced ? 'begins' : 'is expected to begin'} on the evening of ${longDate(prevDay(qadrYmd))}.` },
   ];
   return (
-    <Layout title={`Ramadan ${yr} in Pakistan – Countdown, Expected Date, Sehri and Iftar Timetables`}
-      description={`Ramadan ${yr} countdown for Pakistan. Expected first fast ${longDate(p.period.start)}, Eid ul-Fitr ${longDate(p.period.eid)}, and Sehri and Iftar timetables (Hanafi and Fiqh Jafria) for every city.`}
+    <Layout title={`Ramadan ${yr} in Pakistan with countdown`}
+      description={`Ramadan ${yr} countdown for Pakistan. ${p.period.announced ? 'First fast' : 'Expected first fast'} ${longDate(p.period.start)}, ${p.period.eidAnnounced ? 'Eid ul-Fitr' : 'expected Eid ul-Fitr'} ${longDate(p.period.eid)}, and Sehri and Iftar timetables (Hanafi and Fiqh Jafria) for every city.`}
       canonical={url} path="/ramadan" ld={[crumbsLd([['Pakistan', `${p.site}/`], ['Ramadan countdown', url]]), faqLd(faq)]}>
       <div class="container">
-        <PageHead crumbs={[['Home', '/'], ['Ramadan countdown', null]]} title={`Ramadan ${yr} countdown`} sub={expectedLine(p.period)} />
+        <PageHead crumbs={[['Home', '/'], ['Ramadan countdown', null]]} title={`Ramadan ${yr} in Pakistan with countdown`} sub={expectedLine(p.period)} />
         <section class="card arch arch-xl ramadan-hero"><ArchTop /><RamadanTimer r={p.countdown} /></section>
+        <p class="note-line"><a href={RAMADAN_CALENDAR_PATH}>Ramadan 2027 calendar for Pakistan</a></p>
 
         <Section title={`Ramadan ${yr} at a glance`}>
           <dl class="facts">
             <div><dt>Moon sighting</dt><dd>Evening of {longDate(prevDay(p.period.start))} (29 Sha'ban)</dd></div>
             <div><dt>{p.period.announced ? 'First fast' : 'Expected first fast'}</dt><dd>{longDate(p.period.start)}</dd></div>
             <div><dt>Laylat al-Qadr (27th night)</dt><dd>Evening of {longDate(prevDay(qadrYmd))}</dd></div>
-            <div><dt>Eid ul-Fitr</dt><dd>{longDate(p.period.eid)}</dd></div>
+            <div><dt>{p.period.eidAnnounced ? 'Eid ul-Fitr' : 'Expected Eid ul-Fitr'}</dt><dd>{longDate(p.period.eid)}</dd></div>
             <div><dt>Longest fast (major cities)</dt><dd>{longest.city.name}, about {durHM(longest.longest)}</dd></div>
             <div><dt>Shortest fast (major cities)</dt><dd>{shortest.city.name}, about {durHM(shortest.longest)}</dd></div>
           </dl>
         </Section>
 
-        <Section title="First-day Sehri and Iftar in major cities" lead="Open a city for its full 30-day Ramadan timetable with Hanafi and Fiqh Jafria times.">
+        <Section title="First-day Sehri and Iftar in major cities" lead={`Open a city for its full ${p.period.days}-day Ramadan timetable with Hanafi and Fiqh Jafria times.`}>
           <div class="table-scroll">
             <table class="month numeric-columns">
               <thead><tr><th>City</th><th>Sehri ends</th><th>Iftar</th><th>Sehri (Jafria)</th><th>Iftar (Jafria)</th></tr></thead>
               <tbody>
                 {p.cities.map((c) => (
-                  <tr><td><a href={`/ramadan/${c.city.slug}`}>{c.city.name}</a></td><td>{h12(c.first.sehriEnd)}</td><td>{h12(c.first.iftar)}</td><td>{h12(c.first.jafria.sehriEnd)}</td><td>{h12(c.first.jafria.iftar)}</td></tr>
+                  <tr><td>{c.linked ? <a href={`/ramadan/${c.city.slug}`}>{c.city.name}</a> : c.city.name}</td><td>{h12(c.first.sehriEnd)}</td><td>{h12(c.first.iftar)}</td><td>{h12(c.first.jafria.sehriEnd)}</td><td>{h12(c.first.jafria.iftar)}</td></tr>
                 ))}
               </tbody>
             </table>
           </div>
         </Section>
 
-        <Section title="Ramadan timetables for every city">
+        {!!p.allCities.length && <Section title="City Ramadan timetables" id="city-ramadan-timetables">
           <ul class="name-list">{p.allCities.map((c) => <li><a href={`/ramadan/${c.slug}`}>{c.name}</a></li>)}</ul>
-        </Section>
+        </Section>}
         <Section title="Frequently asked questions"><Faq list={faq} /></Section>
       </div>
     </Layout>
@@ -342,7 +513,7 @@ export function RamadanPage(p: {
 
 export function RamadanCityPage(p: {
   site: string; today: YMD; period: RamadanPeriod; city: Place; countdown: RamadanCountdown;
-  rows: { date: YMD; day: Day }[]; nearby: Place[]; indexable: boolean; hijriOffset: number;
+  rows: { date: YMD; day: Day }[]; nearby: Place[]; hijriOffset: number;
   article?: string;
 }) {
   const c = p.city;
@@ -357,13 +528,13 @@ export function RamadanCityPage(p: {
       : `The first fast is expected on ${longDate(p.period.start)}${p.period.alternative ? `, or ${longDate(p.period.alternative)} if the moon is sighted a day earlier` : ''}. The date is the same across Pakistan and is confirmed by the Ruet-e-Hilal Committee.` },
     { q: `What is the Sehri and Iftar time on the first roza in ${c.name}?`, a: `Sehri ends at ${h12(first.sehriEnd)} and Iftar is at ${h12(first.iftar)} (Hanafi). By Fiqh Jafria, Sehri ends at ${h12(first.jafria.sehriEnd)} and Iftar is at ${h12(first.jafria.iftar)}.` },
     { q: `How long is the longest fast in ${c.name} this Ramadan?`, a: `About ${durHM(fastLen(longest.day))} on ${longDate(longest.date)}; the shortest is about ${durHM(fastLen(shortest.day))} on ${longDate(shortest.date)}.` },
-    { q: `When is Eid ul-Fitr ${yr} in ${c.name}?`, a: `Eid ul-Fitr is expected on ${longDate(p.period.eid)}, subject to moon sighting.` },
+    { q: `When is Eid ul-Fitr ${p.period.eid.y} in ${c.name}?`, a: `Eid ul-Fitr is ${p.period.eidAnnounced ? '' : 'expected '}on ${longDate(p.period.eid)}${p.period.eidAnnounced ? ', as announced by the Ruet-e-Hilal Committee' : ', subject to moon sighting'}.` },
     { q: 'How are these Sehri and Iftar times calculated?', a: 'Hanafi times use the University of Islamic Sciences, Karachi method: Sehri ends at Fajr (sun 18° below the horizon) and Iftar is at sunset. Fiqh Jafria times end Sehri 10 minutes before Fajr and open the fast when the sun is 4.5° below the horizon. Follow your local mosque if it announces different times.' },
   ];
   return (
     <Layout title={`${c.name} Ramadan Calendar ${yr} – Sehri and Iftar Time Table`}
-      description={`${c.name} Ramadan ${yr} timetable: Sehri and Iftar for all ${p.rows.length} fasts, Hanafi and Fiqh Jafria. First roza expected ${longDate(p.period.start)}: Sehri ${h12(first.sehriEnd)}, Iftar ${h12(first.iftar)}.`}
-      canonical={url} noindex={!p.indexable} path="/ramadan" ld={[
+      description={`${c.name} Ramadan ${yr} timetable: Sehri and Iftar for all ${p.rows.length} fasts, Hanafi and Fiqh Jafria. First roza ${p.period.announced ? 'on' : 'expected'} ${longDate(p.period.start)}: Sehri ${h12(first.sehriEnd)}, Iftar ${h12(first.iftar)}.`}
+      canonical={url} path="/ramadan" ld={[
         crumbsLd([['Pakistan', `${p.site}/`], ['Ramadan', `${p.site}/ramadan`], [`${c.name} Ramadan calendar`, url]]),
         faqLd(faq),
       ]}>
@@ -412,7 +583,7 @@ export function RamadanCityPage(p: {
               </tbody>
             </table>
           </div>
-          <p class="muted small note-line">• Odd nights of the last ten days begin at Maghrib on the evening before the marked fast. {p.period.announced ? '' : 'Dates move by a day if Ramadan starts on the alternative date.'} Hanafi: Karachi method; Fiqh Jafria: Sehri 10 min before Fajr, Iftar at 4.5°.</p>
+          <p class="muted small note-line">• Odd nights of the last ten days begin at Maghrib on the evening before the marked fast. {p.period.announced ? '' : 'Dates depend on Pakistan’s moon-sighting announcement.'} {p.period.eidAnnounced ? '' : 'The final number of fasts depends on the Shawwal moon sighting.'} Hanafi: Karachi method; Fiqh Jafria: Sehri 10 min before Fajr, Iftar at 4.5°.</p>
         </Section>
 
         {p.article && <Section><article class="prose" dangerouslySetInnerHTML={{ __html: p.article }} /></Section>}

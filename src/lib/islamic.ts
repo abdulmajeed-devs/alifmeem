@@ -92,7 +92,7 @@ export function upcomingEvents(today: YMD, offset: number, ramadan: RamadanPerio
     out.push(
       { id: 'ramadan', name: 'Ramadan begins (first fast)', about: ramadan.announced ? 'Announced by the Ruet-e-Hilal Committee.' : `Expected date in Pakistan${ramadan.alternative ? ' (the Umm al-Qura calendar gives a day earlier)' : ''}; confirmed after moon sighting on 29 Sha'ban.`, hijri: { d: 1, m: 9 }, hijriYear: hy, date: ramadan.start, alternative: ramadan.alternative, announced: ramadan.announced, night: false, daysUntil: diffDays(today, ramadan.start) },
       { id: 'laylat-al-qadr', name: 'Laylat al-Qadr (27th night)', about: 'Sought in the odd nights of the last ten days; the 27th is most widely observed in Pakistan.', hijri: { d: 27, m: 9 }, hijriYear: hy, date: qadr, alternative: alt(qadr), announced: ramadan.announced, night: true, daysUntil: diffDays(today, qadr) },
-      { id: 'eid-ul-fitr', name: 'Eid ul-Fitr', about: '1 Shawwal, the end of Ramadan; public holidays in Pakistan.', hijri: { d: 1, m: 10 }, hijriYear: hy, date: ramadan.eid, alternative: alt(ramadan.eid), announced: ramadan.announced, night: false, daysUntil: diffDays(today, ramadan.eid) },
+      { id: 'eid-ul-fitr', name: 'Eid ul-Fitr', about: '1 Shawwal, the end of Ramadan; public holidays in Pakistan.', hijri: { d: 1, m: 10 }, hijriYear: hy, date: ramadan.eid, alternative: ramadan.eidAnnounced ? null : alt(ramadan.eid), announced: ramadan.eidAnnounced, night: false, daysUntil: diffDays(today, ramadan.eid) },
     );
   }
   return out.filter((e) => e.daysUntil >= 0).sort((a, b) => a.daysUntil - b.daysUntil);
