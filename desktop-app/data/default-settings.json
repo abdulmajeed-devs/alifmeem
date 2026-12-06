@@ -1,0 +1,11 @@
+{
+  "place": null,
+  "asr": "hanafi",
+  "overlay": true,
+  "fixed_opacity": false,
+  "stop_from_tray": false,
+  "volume": 60,
+  "azan_enabled": false,
+  "recording": "azan_ringtone",
+  "reminder": "five_minutes_before"
+}
